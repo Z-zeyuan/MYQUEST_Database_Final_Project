@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "Pennsylvania College of Technology", "year_founded": 1941, "setting": "urban", "university_data": null, "suburban": null}}

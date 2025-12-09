@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: Crown College The Basics About Crown College Crown College is a private institution that was founded in 1916. It has a total undergraduate enrollment of 1,061, its setting is rural, and the campus size is 215 acres.
+Candidate Sentence: It utilizes a semester-based academic calendar. Crown College's ranking in the 2011 edition of Best Colleges is Regional Colleges (Midwest), 46.
+
+year_founded
+Candidate Sentence: Crown College The Basics About Crown College Crown College is a private institution that was founded in 1916. It has a total undergraduate enrollment of 1,061, its setting is rural, and the campus size is 215 acres.
+Candidate Sentence: It utilizes a semester-based academic calendar. Crown College's ranking in the 2011 edition of Best Colleges is Regional Colleges (Midwest), 46.
+
+rank
+Candidate Sentence: Crown College The Basics About Crown College Crown College is a private institution that was founded in 1916. It has a total undergraduate enrollment of 1,061, its setting is rural, and the campus size is 215 acres.
+Candidate Sentence: It utilizes a semester-based academic calendar. Crown College's ranking in the 2011 edition of Best Colleges is Regional Colleges (Midwest), 46.

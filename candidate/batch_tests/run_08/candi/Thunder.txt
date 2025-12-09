@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: On July 6, 2018, Paul George re-signed with the Thunder
+Candidate Sentence: In return, they received Danilo Gallinari, Shai Gilgeous-Alexander, and a record collection of future first-round draft picks. It was reported after the trade was announced that George had privately requested the trade to the Clippers as a result of superstar free agent Kawhi Leonard convincing George to team up with him on the Clippers
+
+setting
+Candidate Sentence: On July 6, 2018, Paul George re-signed with the Thunder
+Candidate Sentence: In return, they received Danilo Gallinari, Shai Gilgeous-Alexander, and a record collection of future first-round draft picks. It was reported after the trade was announced that George had privately requested the trade to the Clippers as a result of superstar free agent Kawhi Leonard convincing George to team up with him on the Clippers
+
+rank
+Candidate Sentence: On July 6, 2018, Paul George re-signed with the Thunder
+Candidate Sentence: In return, they received Danilo Gallinari, Shai Gilgeous-Alexander, and a record collection of future first-round draft picks. It was reported after the trade was announced that George had privately requested the trade to the Clippers as a result of superstar free agent Kawhi Leonard convincing George to team up with him on the Clippers

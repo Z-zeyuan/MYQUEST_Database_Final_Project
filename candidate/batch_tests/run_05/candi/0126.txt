@@ -1,0 +1,15 @@
+university_name
+Candidate Sentence: Hamline University Hamline University The Basics About Hamline University Hamline University is a private institution that was founded in 1854. It has a total undergraduate enrollment of 1,921, its setting is urban, and the campus size is 60 acres.
+Candidate Sentence: It utilizes a 4-1-4-based academic calendar. Hamline University's ranking in the 2011 edition of Best Colleges is Regional Universities (Midwest), 9
+
+academic_calendar
+Candidate Sentence: Hamline University Hamline University The Basics About Hamline University Hamline University is a private institution that was founded in 1854. It has a total undergraduate enrollment of 1,921, its setting is urban, and the campus size is 60 acres.
+Candidate Sentence: It utilizes a 4-1-4-based academic calendar. Hamline University's ranking in the 2011 edition of Best Colleges is Regional Universities (Midwest), 9
+
+setting
+Candidate Sentence: Hamline University Hamline University The Basics About Hamline University Hamline University is a private institution that was founded in 1854. It has a total undergraduate enrollment of 1,921, its setting is urban, and the campus size is 60 acres.
+Candidate Sentence: It utilizes a 4-1-4-based academic calendar. Hamline University's ranking in the 2011 edition of Best Colleges is Regional Universities (Midwest), 9
+
+year_founded
+Candidate Sentence: Hamline University Hamline University The Basics About Hamline University Hamline University is a private institution that was founded in 1854. It has a total undergraduate enrollment of 1,921, its setting is urban, and the campus size is 60 acres.
+Candidate Sentence: It utilizes a 4-1-4-based academic calendar. Hamline University's ranking in the 2011 edition of Best Colleges is Regional Universities (Midwest), 9

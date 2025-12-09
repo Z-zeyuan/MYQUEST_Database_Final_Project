@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "Cornell College", "year_founded": 1853, "setting": "rural", "university_data": null, "suburban": null}}

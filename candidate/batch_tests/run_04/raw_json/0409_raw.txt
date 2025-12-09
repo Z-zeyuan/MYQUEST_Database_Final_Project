@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "Piedmont College", "rank": 69, "university_data": {"type": "private", "founded": 1897, "undergraduate_enrollment": 1268, "setting": "rural", "campus_size_acres": 300, "academic_calendar": "semester-based", "ranking_year": 2011, "ranking_category": "Regional Universities (South)", "tuition_fees": 18000}}}

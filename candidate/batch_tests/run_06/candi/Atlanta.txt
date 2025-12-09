@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: Atlanta has more festivals than any city in the southeastern United States
+Candidate Sentence: The City of Atlanta annexed the CDC into its territory effective January 1, 2018. Atlanta also plays an important role in the federal judiciary system, containing the United States Court of Appeals for the Eleventh Circuit and the United States District Court for the Northern District of Georgia. Historically, Atlanta has been a stronghold for the Democratic Party. Although municipal elections are officially nonpartisan, nearly all of the city's elected officials are registered Democrats
+
+academic_calendar
+Candidate Sentence: Atlanta has more festivals than any city in the southeastern United States
+Candidate Sentence: The City of Atlanta annexed the CDC into its territory effective January 1, 2018. Atlanta also plays an important role in the federal judiciary system, containing the United States Court of Appeals for the Eleventh Circuit and the United States District Court for the Northern District of Georgia. Historically, Atlanta has been a stronghold for the Democratic Party. Although municipal elections are officially nonpartisan, nearly all of the city's elected officials are registered Democrats
+
+total_undergraduate_enrollment
+Candidate Sentence: Atlanta has more festivals than any city in the southeastern United States
+Candidate Sentence: The City of Atlanta annexed the CDC into its territory effective January 1, 2018. Atlanta also plays an important role in the federal judiciary system, containing the United States Court of Appeals for the Eleventh Circuit and the United States District Court for the Northern District of Georgia. Historically, Atlanta has been a stronghold for the Democratic Party. Although municipal elections are officially nonpartisan, nearly all of the city's elected officials are registered Democrats

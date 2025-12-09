@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "North Carolina Wesleyan College", "rank": 49, "university_data": {"founded": 1956, "undergraduate_enrollment": 1449, "setting": "suburban", "campus_size_acres": 200, "academic_calendar": "semester-based", "ranking_category": "Regional Colleges (South)", "tuition_and_fees": 23050, "foundation": "liberal arts"}}}

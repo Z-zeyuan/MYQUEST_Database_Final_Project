@@ -1,0 +1,5 @@
+university_name
+Candidate Sentence: Brigham Young University--Idaho The Basics About BYU Idaho BYU Idaho is a private institution that was founded in 1888. It has a total undergraduate enrollment of N/A and its setting is urban.
+
+rank
+Candidate Sentence: Brigham Young University--Idaho The Basics About BYU Idaho BYU Idaho is a private institution that was founded in 1888. It has a total undergraduate enrollment of N/A and its setting is urban.

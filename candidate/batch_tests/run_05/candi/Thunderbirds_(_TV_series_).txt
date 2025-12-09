@@ -1,0 +1,15 @@
+university_name
+Candidate Sentence: While stationed in Arizona , Lionel had made reference to Thunderbird Field , a nearby United States Army Air Forces base . Drawn to the " punchiness " of " Thunderbirds " , Anderson dropped his working title of " International Rescue " and renamed both the series and IR 's rescue vehicles , which had previously been designated Rescues 1 to 5
+Candidate Sentence: In February that year , it had been reported that Grade had been unable to sell the series in the United States due to disagreements over timeslots . In July , he cancelled Thunderbirds after failing in his second attempt to secure an American buyer . The three major US networks of the time – NBC , CBS and ABC – had all bid for the series , with Grade repeatedly increasing the price
+
+academic_calendar
+Candidate Sentence: While stationed in Arizona , Lionel had made reference to Thunderbird Field , a nearby United States Army Air Forces base . Drawn to the " punchiness " of " Thunderbirds " , Anderson dropped his working title of " International Rescue " and renamed both the series and IR 's rescue vehicles , which had previously been designated Rescues 1 to 5
+Candidate Sentence: In February that year , it had been reported that Grade had been unable to sell the series in the United States due to disagreements over timeslots . In July , he cancelled Thunderbirds after failing in his second attempt to secure an American buyer . The three major US networks of the time – NBC , CBS and ABC – had all bid for the series , with Grade repeatedly increasing the price
+
+setting
+Candidate Sentence: While stationed in Arizona , Lionel had made reference to Thunderbird Field , a nearby United States Army Air Forces base . Drawn to the " punchiness " of " Thunderbirds " , Anderson dropped his working title of " International Rescue " and renamed both the series and IR 's rescue vehicles , which had previously been designated Rescues 1 to 5
+Candidate Sentence: In February that year , it had been reported that Grade had been unable to sell the series in the United States due to disagreements over timeslots . In July , he cancelled Thunderbirds after failing in his second attempt to secure an American buyer . The three major US networks of the time – NBC , CBS and ABC – had all bid for the series , with Grade repeatedly increasing the price
+
+year_founded
+Candidate Sentence: While stationed in Arizona , Lionel had made reference to Thunderbird Field , a nearby United States Army Air Forces base . Drawn to the " punchiness " of " Thunderbirds " , Anderson dropped his working title of " International Rescue " and renamed both the series and IR 's rescue vehicles , which had previously been designated Rescues 1 to 5
+Candidate Sentence: In February that year , it had been reported that Grade had been unable to sell the series in the United States due to disagreements over timeslots . In July , he cancelled Thunderbirds after failing in his second attempt to secure an American buyer . The three major US networks of the time – NBC , CBS and ABC – had all bid for the series , with Grade repeatedly increasing the price

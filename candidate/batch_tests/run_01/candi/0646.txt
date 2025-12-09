@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: University of California--Davis The Basics About UC Davis UC Davis is a public institution that was founded in 1905. It has a total undergraduate enrollment of 24,655, its setting is urban, and the campus size is 5,200 acres.
+Candidate Sentence: UCD is all about the students, from the town to the classes, Davis is the epitome of what everyones college experience should be like
+
+year_founded
+Candidate Sentence: University of California--Davis The Basics About UC Davis UC Davis is a public institution that was founded in 1905. It has a total undergraduate enrollment of 24,655, its setting is urban, and the campus size is 5,200 acres.
+Candidate Sentence: UCD is all about the students, from the town to the classes, Davis is the epitome of what everyones college experience should be like
+
+rank
+Candidate Sentence: University of California--Davis The Basics About UC Davis UC Davis is a public institution that was founded in 1905. It has a total undergraduate enrollment of 24,655, its setting is urban, and the campus size is 5,200 acres.
+Candidate Sentence: UCD is all about the students, from the town to the classes, Davis is the epitome of what everyones college experience should be like

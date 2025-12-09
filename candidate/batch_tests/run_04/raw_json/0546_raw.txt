@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "St. Norbert College", "rank": 127, "university_data": {"type": "private", "founded": 1898, "undergraduate_enrollment": 2113, "setting": "suburban", "campus_size_acres": 93, "academic_calendar": "semester-based", "ranking_category": "National Liberal Arts Colleges", "tuition_fees": 28043}}}

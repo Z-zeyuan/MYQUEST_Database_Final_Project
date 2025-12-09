@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "Georgia Institute of Technology", "setting": "Midtown", "year_founded": 1885, "university_data": null, "rural": null}}

@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: George Mason University The Basics About George Mason University George Mason University is a public institution that was founded in 1972. It has a total undergraduate enrollment of 19,702, its setting is suburban, and the campus size is 806 acres.
+Candidate Sentence: It utilizes a semester-based academic calendar. George Mason University's ranking in the 2011 edition of Best Colleges is National Universities, 143
+
+academic_calendar
+Candidate Sentence: George Mason University The Basics About George Mason University George Mason University is a public institution that was founded in 1972. It has a total undergraduate enrollment of 19,702, its setting is suburban, and the campus size is 806 acres.
+Candidate Sentence: It utilizes a semester-based academic calendar. George Mason University's ranking in the 2011 edition of Best Colleges is National Universities, 143
+
+total_undergraduate_enrollment
+Candidate Sentence: George Mason University The Basics About George Mason University George Mason University is a public institution that was founded in 1972. It has a total undergraduate enrollment of 19,702, its setting is suburban, and the campus size is 806 acres.
+Candidate Sentence: It utilizes a semester-based academic calendar. George Mason University's ranking in the 2011 edition of Best Colleges is National Universities, 143

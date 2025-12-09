@@ -1,0 +1,18 @@
+{
+  "attributes": {
+    "university_name": "New College of Florida",
+    "rank": 99,
+    "university_data": {
+      "type": "public",
+      "founded": 2001,
+      "undergraduate_enrollment": 825,
+      "setting": "suburban",
+      "campus_size_acres": 114,
+      "academic_calendar": "4-1-4-based",
+      "ranking_year": 2011,
+      "ranking_category": "National Liberal Arts Colleges",
+      "in_state_tuition_fees": 4784,
+      "out_of_state_tuition_fees": 26386
+    }
+  }
+}

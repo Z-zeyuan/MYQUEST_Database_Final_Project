@@ -1,0 +1,8 @@
+university_name
+Candidate Sentence: New College of Florida New College of Florida The Basics About New College of Florida New College of Florida is a public institution that was founded in 2001. It has a total undergraduate enrollment of 825, its setting is suburban, and the campus size is 114 acres.
+
+setting
+Candidate Sentence: New College of Florida New College of Florida The Basics About New College of Florida New College of Florida is a public institution that was founded in 2001. It has a total undergraduate enrollment of 825, its setting is suburban, and the campus size is 114 acres.
+
+rank
+Candidate Sentence: New College of Florida New College of Florida The Basics About New College of Florida New College of Florida is a public institution that was founded in 2001. It has a total undergraduate enrollment of 825, its setting is suburban, and the campus size is 114 acres.

@@ -1,0 +1,8 @@
+[university_name]: George Mason University  
+Key sentence 1: George Mason University is a public institution that was founded in 1972.
+
+[setting]: suburban  
+Key sentence 1: It has a total undergraduate enrollment of 19,702, its setting is suburban, and the campus size is 806 acres.
+
+[total_undergraduate_enrollment]: 19,702  
+Key sentence 1: It has a total undergraduate enrollment of 19,702, its setting is suburban, and the campus size is 806 acres.

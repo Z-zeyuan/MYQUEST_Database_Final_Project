@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: Rollins College The Basics About Rollins College Rollins College is a private institution that was founded in 1885. It has a total undergraduate enrollment of 1,773, its setting is suburban, and the campus size is 70 acres.
+Candidate Sentence: Beneath Spanish moss and inside the arched doorways of Spanish-Mediterranean buildings, students experience small classes led by faculty nationally recognized for innovative teaching and scholarship. Data demonstrate that our students excel in writing, collaboration, discussion, and community-based learning
+
+year_founded
+Candidate Sentence: Rollins College The Basics About Rollins College Rollins College is a private institution that was founded in 1885. It has a total undergraduate enrollment of 1,773, its setting is suburban, and the campus size is 70 acres.
+Candidate Sentence: Beneath Spanish moss and inside the arched doorways of Spanish-Mediterranean buildings, students experience small classes led by faculty nationally recognized for innovative teaching and scholarship. Data demonstrate that our students excel in writing, collaboration, discussion, and community-based learning
+
+setting
+Candidate Sentence: Rollins College The Basics About Rollins College Rollins College is a private institution that was founded in 1885. It has a total undergraduate enrollment of 1,773, its setting is suburban, and the campus size is 70 acres.
+Candidate Sentence: Beneath Spanish moss and inside the arched doorways of Spanish-Mediterranean buildings, students experience small classes led by faculty nationally recognized for innovative teaching and scholarship. Data demonstrate that our students excel in writing, collaboration, discussion, and community-based learning

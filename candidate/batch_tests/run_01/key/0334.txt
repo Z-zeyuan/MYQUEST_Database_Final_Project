@@ -1,0 +1,8 @@
+[university_name]: [Mount Vernon Nazarene University]  
+Key sentence 1: [Mount Vernon Nazarene University is a private institution that was founded in 1968.]
+
+[year_founded]:   
+Key sentence 1: [Mount Vernon Nazarene University is a private institution that was founded in 1968.]
+
+[rank]:   
+Key sentence 1: [Mount Vernon Nazarene University's ranking in the 2011 edition of Best Colleges is Regional Colleges (Midwest), 26.]

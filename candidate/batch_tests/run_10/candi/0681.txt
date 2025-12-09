@@ -1,0 +1,19 @@
+university_name
+Candidate Sentence: We have some of the best traditions that have been going on since the university was established. I can't really think of anything I would want to change at the university.
+Candidate Sentence: University of Kansas The Basics About KU KU is a public institution that was founded in 1866. It has a total undergraduate enrollment of 21,066, its setting is urban, and the campus size is 1,000 acres.
+
+academic_calendar
+Candidate Sentence: We have some of the best traditions that have been going on since the university was established. I can't really think of anything I would want to change at the university.
+Candidate Sentence: University of Kansas The Basics About KU KU is a public institution that was founded in 1866. It has a total undergraduate enrollment of 21,066, its setting is urban, and the campus size is 1,000 acres.
+
+campus_size
+Candidate Sentence: We have some of the best traditions that have been going on since the university was established. I can't really think of anything I would want to change at the university.
+Candidate Sentence: University of Kansas The Basics About KU KU is a public institution that was founded in 1866. It has a total undergraduate enrollment of 21,066, its setting is urban, and the campus size is 1,000 acres.
+
+year_founded
+Candidate Sentence: We have some of the best traditions that have been going on since the university was established. I can't really think of anything I would want to change at the university.
+Candidate Sentence: University of Kansas The Basics About KU KU is a public institution that was founded in 1866. It has a total undergraduate enrollment of 21,066, its setting is urban, and the campus size is 1,000 acres.
+
+total_undergraduate_enrollment
+Candidate Sentence: We have some of the best traditions that have been going on since the university was established. I can't really think of anything I would want to change at the university.
+Candidate Sentence: University of Kansas The Basics About KU KU is a public institution that was founded in 1866. It has a total undergraduate enrollment of 21,066, its setting is urban, and the campus size is 1,000 acres.

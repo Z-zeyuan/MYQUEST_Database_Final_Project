@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "College of Mount St. Vincent", "setting": "urban", "total_undergraduate_enrollment": 1555, "university_data": null, "urban": null}}

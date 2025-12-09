@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: Converse College Converse College The Basics About Converse College Converse College is a private institution that was founded in 1889. It has a total undergraduate enrollment of 729, its setting is urban, and the campus size is 70 acres.
+Candidate Sentence: It utilizes a 4-1-4-based academic calendar. Converse College's ranking in the 2011 edition of Best Colleges is Regional Universities (South), 15
+
+year_founded
+Candidate Sentence: Converse College Converse College The Basics About Converse College Converse College is a private institution that was founded in 1889. It has a total undergraduate enrollment of 729, its setting is urban, and the campus size is 70 acres.
+Candidate Sentence: It utilizes a 4-1-4-based academic calendar. Converse College's ranking in the 2011 edition of Best Colleges is Regional Universities (South), 15
+
+rank
+Candidate Sentence: Converse College Converse College The Basics About Converse College Converse College is a private institution that was founded in 1889. It has a total undergraduate enrollment of 729, its setting is urban, and the campus size is 70 acres.
+Candidate Sentence: It utilizes a 4-1-4-based academic calendar. Converse College's ranking in the 2011 edition of Best Colleges is Regional Universities (South), 15

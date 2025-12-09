@@ -1,0 +1,7 @@
+university_name
+Candidate Sentence: Beneath Spanish moss and inside the arched doorways of Spanish-Mediterranean buildings, students experience small classes led by faculty nationally recognized for innovative teaching and scholarship. Data demonstrate that our students excel in writing, collaboration, discussion, and community-based learning
+Candidate Sentence: Unique curricula, such as Sustainable Development, Australian Studies, and language-intensive International Business, complement the traditional liberal arts. Copyright © 2011 U.S. News & World Report, L.P. All rights reserved.
+
+rank
+Candidate Sentence: Beneath Spanish moss and inside the arched doorways of Spanish-Mediterranean buildings, students experience small classes led by faculty nationally recognized for innovative teaching and scholarship. Data demonstrate that our students excel in writing, collaboration, discussion, and community-based learning
+Candidate Sentence: Unique curricula, such as Sustainable Development, Australian Studies, and language-intensive International Business, complement the traditional liberal arts. Copyright © 2011 U.S. News & World Report, L.P. All rights reserved.

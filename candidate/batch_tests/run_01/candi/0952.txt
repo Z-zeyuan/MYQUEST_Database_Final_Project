@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: College of the Atlantic The Basics About College of the Atlantic College of the Atlantic is a private institution that was founded in 1969. It has a total undergraduate enrollment of 336, its setting is rural, and the campus size is 35 acres.
+Candidate Sentence: Copyright © 2011 U.S. News & World Report, L.P. All rights reserved. Use of this Web site constitutes acceptance of our Terms and Conditions of Use and Privacy Policy.
+
+year_founded
+Candidate Sentence: College of the Atlantic The Basics About College of the Atlantic College of the Atlantic is a private institution that was founded in 1969. It has a total undergraduate enrollment of 336, its setting is rural, and the campus size is 35 acres.
+Candidate Sentence: Copyright © 2011 U.S. News & World Report, L.P. All rights reserved. Use of this Web site constitutes acceptance of our Terms and Conditions of Use and Privacy Policy.
+
+rank
+Candidate Sentence: College of the Atlantic The Basics About College of the Atlantic College of the Atlantic is a private institution that was founded in 1969. It has a total undergraduate enrollment of 336, its setting is rural, and the campus size is 35 acres.
+Candidate Sentence: Copyright © 2011 U.S. News & World Report, L.P. All rights reserved. Use of this Web site constitutes acceptance of our Terms and Conditions of Use and Privacy Policy.

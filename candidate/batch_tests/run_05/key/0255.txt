@@ -1,0 +1,11 @@
+[university_name]: Massachusetts Maritime Academy  
+Key sentence 1: "Massachusetts Maritime Academy The Basics About Mass Maritime Mass Maritime is a public institution that was founded in 1891."
+
+[academic_calendar]: 4-1-4-based  
+Key sentence 1: "It utilizes a 4-1-4-based academic calendar."
+
+[setting]: suburban  
+Key sentence 1: "Its setting is suburban, and the campus size is 55 acres."
+
+[year_founded]: 1891  
+Key sentence 1: "Mass Maritime is a public institution that was founded in 1891."

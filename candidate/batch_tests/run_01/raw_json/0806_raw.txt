@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "Wake Forest University", "year_founded": 1834, "rank": 25, "university_data": {"type": "private", "undergraduate_enrollment": 4569, "setting": "suburban", "campus_size_acres": 340, "academic_calendar": "semester-based", "tuition_fees": 39970, "ranking_year": 2011, "ranking_category": "National Universities"}}}

@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: It utilizes a semester-based academic calendar. Barnard College's ranking in the 2011 edition of Best Colleges is National Liberal Arts Colleges, 26.
+Candidate Sentence: I can't even begin to count the amount of incredible experiences I've had in New York...but to name a few: walking across the Brooklyn Bridge at sunset, going swing dancing in a club downtown with my friends, getting orchestra seat tickets to Avenue Q, Phantom of the Opera, and the Drowsy Chaperone through CAO, eating gourmet peanut butter and jelly sandwiches near NYU, exploring the huge number of incredible museums of New York, interning at an art gallery in Chelsea...and so so many more
+
+academic_calendar
+Candidate Sentence: It utilizes a semester-based academic calendar. Barnard College's ranking in the 2011 edition of Best Colleges is National Liberal Arts Colleges, 26.
+Candidate Sentence: I can't even begin to count the amount of incredible experiences I've had in New York...but to name a few: walking across the Brooklyn Bridge at sunset, going swing dancing in a club downtown with my friends, getting orchestra seat tickets to Avenue Q, Phantom of the Opera, and the Drowsy Chaperone through CAO, eating gourmet peanut butter and jelly sandwiches near NYU, exploring the huge number of incredible museums of New York, interning at an art gallery in Chelsea...and so so many more
+
+total_undergraduate_enrollment
+Candidate Sentence: It utilizes a semester-based academic calendar. Barnard College's ranking in the 2011 edition of Best Colleges is National Liberal Arts Colleges, 26.
+Candidate Sentence: I can't even begin to count the amount of incredible experiences I've had in New York...but to name a few: walking across the Brooklyn Bridge at sunset, going swing dancing in a club downtown with my friends, getting orchestra seat tickets to Avenue Q, Phantom of the Opera, and the Drowsy Chaperone through CAO, eating gourmet peanut butter and jelly sandwiches near NYU, exploring the huge number of incredible museums of New York, interning at an art gallery in Chelsea...and so so many more

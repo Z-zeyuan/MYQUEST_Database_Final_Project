@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "Lander University", "year_founded": 1872, "setting": "suburban", "university_data": null, "suburban": null}}

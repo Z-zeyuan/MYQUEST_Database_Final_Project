@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: Syracuse University The Basics About Syracuse University Syracuse University is a private institution that was founded in 1870. It has a total undergraduate enrollment of 13,736, its setting is urban, and the campus size is 200 acres.
+Candidate Sentence: It utilizes a semester-based academic calendar. Syracuse University's ranking in the 2011 edition of Best Colleges is National Universities, 55
+
+academic_calendar
+Candidate Sentence: Syracuse University The Basics About Syracuse University Syracuse University is a private institution that was founded in 1870. It has a total undergraduate enrollment of 13,736, its setting is urban, and the campus size is 200 acres.
+Candidate Sentence: It utilizes a semester-based academic calendar. Syracuse University's ranking in the 2011 edition of Best Colleges is National Universities, 55
+
+total_undergraduate_enrollment
+Candidate Sentence: Syracuse University The Basics About Syracuse University Syracuse University is a private institution that was founded in 1870. It has a total undergraduate enrollment of 13,736, its setting is urban, and the campus size is 200 acres.
+Candidate Sentence: It utilizes a semester-based academic calendar. Syracuse University's ranking in the 2011 edition of Best Colleges is National Universities, 55

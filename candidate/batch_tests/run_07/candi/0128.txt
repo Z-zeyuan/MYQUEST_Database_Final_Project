@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: Hampshire College The Basics About Hampshire College Hampshire College is a private institution that was founded in 1965. It has a total undergraduate enrollment of 1,463, its setting is rural, and the campus size is 800 acres.
+Candidate Sentence: Hampshire College is an "alternative" school. Unfortunately, most of the student body seems to think that this means the Hampshire College is politically or socially "alternative."
+
+rank
+Candidate Sentence: Hampshire College The Basics About Hampshire College Hampshire College is a private institution that was founded in 1965. It has a total undergraduate enrollment of 1,463, its setting is rural, and the campus size is 800 acres.
+Candidate Sentence: Hampshire College is an "alternative" school. Unfortunately, most of the student body seems to think that this means the Hampshire College is politically or socially "alternative."
+
+year_founded
+Candidate Sentence: Hampshire College The Basics About Hampshire College Hampshire College is a private institution that was founded in 1965. It has a total undergraduate enrollment of 1,463, its setting is rural, and the campus size is 800 acres.
+Candidate Sentence: Hampshire College is an "alternative" school. Unfortunately, most of the student body seems to think that this means the Hampshire College is politically or socially "alternative."

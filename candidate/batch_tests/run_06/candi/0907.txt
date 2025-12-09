@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: It utilizes a semester-based academic calendar. Catawba College's ranking in the 2011 edition of Best Colleges is Regional Colleges (South), 15.
+Candidate Sentence: Catawba College The Basics About Catawba College Catawba College is a private institution that was founded in 1851. It has a total undergraduate enrollment of 1,324, its setting is suburban, and the campus size is 276 acres.
+
+academic_calendar
+Candidate Sentence: It utilizes a semester-based academic calendar. Catawba College's ranking in the 2011 edition of Best Colleges is Regional Colleges (South), 15.
+Candidate Sentence: Catawba College The Basics About Catawba College Catawba College is a private institution that was founded in 1851. It has a total undergraduate enrollment of 1,324, its setting is suburban, and the campus size is 276 acres.
+
+total_undergraduate_enrollment
+Candidate Sentence: It utilizes a semester-based academic calendar. Catawba College's ranking in the 2011 edition of Best Colleges is Regional Colleges (South), 15.
+Candidate Sentence: Catawba College The Basics About Catawba College Catawba College is a private institution that was founded in 1851. It has a total undergraduate enrollment of 1,324, its setting is suburban, and the campus size is 276 acres.

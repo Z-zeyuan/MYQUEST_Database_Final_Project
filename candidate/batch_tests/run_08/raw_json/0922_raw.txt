@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "Chestnut Hill College", "setting": "suburban", "rank": 110, "university_data": null, "rural": null}}

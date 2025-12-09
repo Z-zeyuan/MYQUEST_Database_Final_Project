@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "New College of Florida", "year_founded": 2001, "setting": "suburban", "university_data": null, "suburban": null}}

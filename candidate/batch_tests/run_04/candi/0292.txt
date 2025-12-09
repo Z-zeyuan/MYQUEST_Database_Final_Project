@@ -1,0 +1,5 @@
+university_name
+Candidate Sentence: Montana State University The Basics About Montana State Montana State is a public institution that was founded in 1893. It has a total undergraduate enrollment of 10,840, its setting is urban, and the campus size is 1,780 acres.
+
+rank
+Candidate Sentence: Montana State University The Basics About Montana State Montana State is a public institution that was founded in 1893. It has a total undergraduate enrollment of 10,840, its setting is urban, and the campus size is 1,780 acres.

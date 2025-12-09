@@ -1,0 +1,7 @@
+university_name
+Candidate Sentence: Its in-state tuition and fees are $9,954; out-of-state tuition and fees are $26,404. Located in a sylvan mountain setting away from city life, the university has a well developed tradition of student involvement in almost 600 clubs, organizations, and social groups each offering leadership, service, and recreation opportunities
+Candidate Sentence: We have a tradition of strong undergraduate education with a special emphasis on professional development. As a result this large university has a small-town feel.
+
+rank
+Candidate Sentence: Its in-state tuition and fees are $9,954; out-of-state tuition and fees are $26,404. Located in a sylvan mountain setting away from city life, the university has a well developed tradition of student involvement in almost 600 clubs, organizations, and social groups each offering leadership, service, and recreation opportunities
+Candidate Sentence: We have a tradition of strong undergraduate education with a special emphasis on professional development. As a result this large university has a small-town feel.

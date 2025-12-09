@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "Freed-Hardeman University", "academic_calendar": "semester-based", "total_undergraduate_enrollment": 1496, "university_data": null, "semester": null}}

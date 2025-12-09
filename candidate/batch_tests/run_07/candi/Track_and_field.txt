@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: The modern long jump , standardised in England and the United States around 1860 , bears resemblance to the ancient event although no weights are used . Athletes sprint along a length of track that leads to a jumping board and a sandpit
+Candidate Sentence: Some countries hold many track and field championships at high school and college @-@ level , which help develop younger athletes . Some of these have gained significant exposure and prestige , such as the NCAA Track and Field Championship in the United States and the Jamaican High School Championships
+
+rank
+Candidate Sentence: The modern long jump , standardised in England and the United States around 1860 , bears resemblance to the ancient event although no weights are used . Athletes sprint along a length of track that leads to a jumping board and a sandpit
+Candidate Sentence: Some countries hold many track and field championships at high school and college @-@ level , which help develop younger athletes . Some of these have gained significant exposure and prestige , such as the NCAA Track and Field Championship in the United States and the Jamaican High School Championships
+
+year_founded
+Candidate Sentence: The modern long jump , standardised in England and the United States around 1860 , bears resemblance to the ancient event although no weights are used . Athletes sprint along a length of track that leads to a jumping board and a sandpit
+Candidate Sentence: Some countries hold many track and field championships at high school and college @-@ level , which help develop younger athletes . Some of these have gained significant exposure and prestige , such as the NCAA Track and Field Championship in the United States and the Jamaican High School Championships

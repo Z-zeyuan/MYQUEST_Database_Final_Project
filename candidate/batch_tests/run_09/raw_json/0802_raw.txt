@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "Virginia Tech", "setting": "rural", "year_founded": 1872, "university_data": null, "rural": null}}

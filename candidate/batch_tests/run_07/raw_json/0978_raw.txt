@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "Cornell College", "rank": 81, "year_founded": 1853, "university_data": {"type": "private", "undergraduate_enrollment": 1133, "setting": "rural", "campus_size_acres": 129, "academic_calendar": "other-based", "tuition_fees": 31050, "ranking_year": 2011, "ranking_category": "National Liberal Arts Colleges"}}}

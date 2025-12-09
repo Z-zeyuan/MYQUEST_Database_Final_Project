@@ -1,0 +1,8 @@
+[university_name]: 
+Key sentence 1: 
+
+[year_founded]: 1967
+Key sentence 1: "The team was originally established as the Seattle SuperSonics, an expansion team that joined the NBA for the 1967–68 season."
+
+[rank]: 
+Key sentence 1:

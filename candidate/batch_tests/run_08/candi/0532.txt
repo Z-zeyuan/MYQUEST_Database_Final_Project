@@ -1,0 +1,8 @@
+university_name
+Candidate Sentence: St. Joseph's College The Basics About St. Joseph's College St. Joseph's College is a private institution that was founded in 1889. It has a total undergraduate enrollment of 1,010, its setting is rural, and the campus size is 180 acres.
+
+setting
+Candidate Sentence: St. Joseph's College The Basics About St. Joseph's College St. Joseph's College is a private institution that was founded in 1889. It has a total undergraduate enrollment of 1,010, its setting is rural, and the campus size is 180 acres.
+
+rank
+Candidate Sentence: St. Joseph's College The Basics About St. Joseph's College St. Joseph's College is a private institution that was founded in 1889. It has a total undergraduate enrollment of 1,010, its setting is rural, and the campus size is 180 acres.

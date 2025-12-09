@@ -1,0 +1,8 @@
+[university_name]: Georgia Institute of Technology
+Key sentence 1: "By 1885, the founding of the Georgia School of Technology (now the Georgia Institute of Technology) and the Atlanta University Center, a consortium of historically Black colleges made up of units for men and women, had established Atlanta as a center for higher education."
+
+[setting]: 
+Key sentence 1: "Situated among the foothills of the Appalachian Mountains at an elevation of just over 1,000 feet (300 m) above sea level, Atlanta features unique topography that includes rolling hills, lush greenery, and the densest urban tree coverage of any major city in the United States."
+
+[year_founded]: 1885
+Key sentence 1: "By 1885, the founding of the Georgia School of Technology (now the Georgia Institute of Technology) and the Atlanta University Center, a consortium of historically Black colleges made up of units for men and women, had established Atlanta as a center for higher education."

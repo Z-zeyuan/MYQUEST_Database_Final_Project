@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: Briar Cliff University The Basics About Briar Cliff University Briar Cliff University is a private institution that was founded in 1930. It has a total undergraduate enrollment of 1,079, its setting is urban, and the campus size is 70 acres.
+Candidate Sentence: Its tuition and fees are $23,418. Copyright © 2011 U.S. News & World Report, L.P
+
+rank
+Candidate Sentence: Briar Cliff University The Basics About Briar Cliff University Briar Cliff University is a private institution that was founded in 1930. It has a total undergraduate enrollment of 1,079, its setting is urban, and the campus size is 70 acres.
+Candidate Sentence: Its tuition and fees are $23,418. Copyright © 2011 U.S. News & World Report, L.P
+
+year_founded
+Candidate Sentence: Briar Cliff University The Basics About Briar Cliff University Briar Cliff University is a private institution that was founded in 1930. It has a total undergraduate enrollment of 1,079, its setting is urban, and the campus size is 70 acres.
+Candidate Sentence: Its tuition and fees are $23,418. Copyright © 2011 U.S. News & World Report, L.P

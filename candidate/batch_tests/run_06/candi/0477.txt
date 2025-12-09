@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: Shepherd University The Basics About Shepherd University Shepherd University is a public institution that was founded in 1871. It has a total undergraduate enrollment of 4,102, its setting is rural, and the campus size is 325 acres.
+Candidate Sentence: It utilizes a semester-based academic calendar. Shepherd University's ranking in the 2011 edition of Best Colleges is Regional Colleges (South), 44.
+
+academic_calendar
+Candidate Sentence: Shepherd University The Basics About Shepherd University Shepherd University is a public institution that was founded in 1871. It has a total undergraduate enrollment of 4,102, its setting is rural, and the campus size is 325 acres.
+Candidate Sentence: It utilizes a semester-based academic calendar. Shepherd University's ranking in the 2011 edition of Best Colleges is Regional Colleges (South), 44.
+
+total_undergraduate_enrollment
+Candidate Sentence: Shepherd University The Basics About Shepherd University Shepherd University is a public institution that was founded in 1871. It has a total undergraduate enrollment of 4,102, its setting is rural, and the campus size is 325 acres.
+Candidate Sentence: It utilizes a semester-based academic calendar. Shepherd University's ranking in the 2011 edition of Best Colleges is Regional Colleges (South), 44.

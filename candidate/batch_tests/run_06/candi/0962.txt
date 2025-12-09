@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: Located in Columbia, South Carolina, the campus is within minutes of a wide variety of cultural and recreational activities in the capital city.Residents enjoy the moderate climate year-round, a vibrant metropolitan area, college and university sports, parks, rivers, Lake Murray, museums, a nationally renowned zoo, and performing arts. Copyright © 2011 U.S
+Candidate Sentence: It utilizes a semester-based academic calendar. Columbia College SC's ranking in the 2011 edition of Best Colleges is Regional Universities (South), 56
+
+academic_calendar
+Candidate Sentence: Located in Columbia, South Carolina, the campus is within minutes of a wide variety of cultural and recreational activities in the capital city.Residents enjoy the moderate climate year-round, a vibrant metropolitan area, college and university sports, parks, rivers, Lake Murray, museums, a nationally renowned zoo, and performing arts. Copyright © 2011 U.S
+Candidate Sentence: It utilizes a semester-based academic calendar. Columbia College SC's ranking in the 2011 edition of Best Colleges is Regional Universities (South), 56
+
+total_undergraduate_enrollment
+Candidate Sentence: Located in Columbia, South Carolina, the campus is within minutes of a wide variety of cultural and recreational activities in the capital city.Residents enjoy the moderate climate year-round, a vibrant metropolitan area, college and university sports, parks, rivers, Lake Murray, museums, a nationally renowned zoo, and performing arts. Copyright © 2011 U.S
+Candidate Sentence: It utilizes a semester-based academic calendar. Columbia College SC's ranking in the 2011 edition of Best Colleges is Regional Universities (South), 56

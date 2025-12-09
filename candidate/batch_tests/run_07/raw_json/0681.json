@@ -1,0 +1,23 @@
+{
+  "attributes": {
+    "university_name": "University of Kansas",
+    "rank": 104,
+    "year_founded": 1866,
+    "university_data": {
+      "total_undergraduate_enrollment": 21066,
+      "setting": "urban",
+      "campus_size_acres": 1000,
+      "academic_calendar": "semester-based",
+      "ranking_year": 2011,
+      "ranking_category": "National Universities",
+      "in_state_tuition_fees": 8732,
+      "out_of_state_tuition_fees": 21539,
+      "notable_aspect": "atmosphere",
+      "popular_sports": [
+        "football",
+        "men's basketball"
+      ],
+      "traditions": "some of the best traditions that have been going on since the university was established"
+    }
+  }
+}

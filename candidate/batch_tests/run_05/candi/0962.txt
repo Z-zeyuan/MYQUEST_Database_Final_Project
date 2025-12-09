@@ -1,0 +1,15 @@
+university_name
+Candidate Sentence: Columbia College The Basics About Columbia College SC Columbia College SC is a private institution that was founded in 1854. It has a total undergraduate enrollment of 1,189, its setting is urban, and the campus size is 53 acres.
+Candidate Sentence: It utilizes a semester-based academic calendar. Columbia College SC's ranking in the 2011 edition of Best Colleges is Regional Universities (South), 56
+
+academic_calendar
+Candidate Sentence: Columbia College The Basics About Columbia College SC Columbia College SC is a private institution that was founded in 1854. It has a total undergraduate enrollment of 1,189, its setting is urban, and the campus size is 53 acres.
+Candidate Sentence: It utilizes a semester-based academic calendar. Columbia College SC's ranking in the 2011 edition of Best Colleges is Regional Universities (South), 56
+
+setting
+Candidate Sentence: Columbia College The Basics About Columbia College SC Columbia College SC is a private institution that was founded in 1854. It has a total undergraduate enrollment of 1,189, its setting is urban, and the campus size is 53 acres.
+Candidate Sentence: It utilizes a semester-based academic calendar. Columbia College SC's ranking in the 2011 edition of Best Colleges is Regional Universities (South), 56
+
+year_founded
+Candidate Sentence: Columbia College The Basics About Columbia College SC Columbia College SC is a private institution that was founded in 1854. It has a total undergraduate enrollment of 1,189, its setting is urban, and the campus size is 53 acres.
+Candidate Sentence: It utilizes a semester-based academic calendar. Columbia College SC's ranking in the 2011 edition of Best Colleges is Regional Universities (South), 56

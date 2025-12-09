@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "United States Merchant Marine Academy", "academic_calendar": "trimester-based", "setting": "suburban", "university_data": null, "quarter": null, "based": null, "urban": null, "year_founded": 1943}}

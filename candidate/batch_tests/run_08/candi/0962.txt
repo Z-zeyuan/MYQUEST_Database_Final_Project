@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: Columbia College The Basics About Columbia College SC Columbia College SC is a private institution that was founded in 1854. It has a total undergraduate enrollment of 1,189, its setting is urban, and the campus size is 53 acres.
+Candidate Sentence: Located in Columbia, South Carolina, the campus is within minutes of a wide variety of cultural and recreational activities in the capital city.Residents enjoy the moderate climate year-round, a vibrant metropolitan area, college and university sports, parks, rivers, Lake Murray, museums, a nationally renowned zoo, and performing arts. Copyright © 2011 U.S
+
+setting
+Candidate Sentence: Columbia College The Basics About Columbia College SC Columbia College SC is a private institution that was founded in 1854. It has a total undergraduate enrollment of 1,189, its setting is urban, and the campus size is 53 acres.
+Candidate Sentence: Located in Columbia, South Carolina, the campus is within minutes of a wide variety of cultural and recreational activities in the capital city.Residents enjoy the moderate climate year-round, a vibrant metropolitan area, college and university sports, parks, rivers, Lake Murray, museums, a nationally renowned zoo, and performing arts. Copyright © 2011 U.S
+
+rank
+Candidate Sentence: Columbia College The Basics About Columbia College SC Columbia College SC is a private institution that was founded in 1854. It has a total undergraduate enrollment of 1,189, its setting is urban, and the campus size is 53 acres.
+Candidate Sentence: Located in Columbia, South Carolina, the campus is within minutes of a wide variety of cultural and recreational activities in the capital city.Residents enjoy the moderate climate year-round, a vibrant metropolitan area, college and university sports, parks, rivers, Lake Murray, museums, a nationally renowned zoo, and performing arts. Copyright © 2011 U.S

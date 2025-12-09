@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: Its in-state tuition and fees are $4,784; out-of-state tuition and fees are $26,386. Copyright © 2011 U.S. News & World Report, L.P. All rights reserved.
+Candidate Sentence: New College of Florida New College of Florida The Basics About New College of Florida New College of Florida is a public institution that was founded in 2001. It has a total undergraduate enrollment of 825, its setting is suburban, and the campus size is 114 acres.
+
+rank
+Candidate Sentence: Its in-state tuition and fees are $4,784; out-of-state tuition and fees are $26,386. Copyright © 2011 U.S. News & World Report, L.P. All rights reserved.
+Candidate Sentence: New College of Florida New College of Florida The Basics About New College of Florida New College of Florida is a public institution that was founded in 2001. It has a total undergraduate enrollment of 825, its setting is suburban, and the campus size is 114 acres.
+
+year_founded
+Candidate Sentence: Its in-state tuition and fees are $4,784; out-of-state tuition and fees are $26,386. Copyright © 2011 U.S. News & World Report, L.P. All rights reserved.
+Candidate Sentence: New College of Florida New College of Florida The Basics About New College of Florida New College of Florida is a public institution that was founded in 2001. It has a total undergraduate enrollment of 825, its setting is suburban, and the campus size is 114 acres.

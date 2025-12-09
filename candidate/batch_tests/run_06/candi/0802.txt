@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: Everyone is so happy to be here, and so proud to be a hokie. The experience I'll remember most during my time here took place during the Concert for Virginia Tech, during the fall semester following April 16th
+Candidate Sentence: The experience I'll remember most during my time here took place during the Concert for Virginia Tech, during the fall semester following April 16th. At one point, the Dave Matthews Band broke into a cover song, and without any prompting, the ENTIRE STADIUM began singing the one hook of the song over and over..
+
+academic_calendar
+Candidate Sentence: Everyone is so happy to be here, and so proud to be a hokie. The experience I'll remember most during my time here took place during the Concert for Virginia Tech, during the fall semester following April 16th
+Candidate Sentence: The experience I'll remember most during my time here took place during the Concert for Virginia Tech, during the fall semester following April 16th. At one point, the Dave Matthews Band broke into a cover song, and without any prompting, the ENTIRE STADIUM began singing the one hook of the song over and over..
+
+total_undergraduate_enrollment
+Candidate Sentence: Everyone is so happy to be here, and so proud to be a hokie. The experience I'll remember most during my time here took place during the Concert for Virginia Tech, during the fall semester following April 16th
+Candidate Sentence: The experience I'll remember most during my time here took place during the Concert for Virginia Tech, during the fall semester following April 16th. At one point, the Dave Matthews Band broke into a cover song, and without any prompting, the ENTIRE STADIUM began singing the one hook of the song over and over..

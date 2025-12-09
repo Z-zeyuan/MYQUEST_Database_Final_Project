@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "Oklahoma Baptist University", "rank": 2, "university_data": "Oklahoma Baptist is a private institution that was founded in 1910. It has a total undergraduate enrollment of 1,714, its setting is urban, and the campus size is 200 acres. It utilizes a 4-1-4-based academic calendar. Its tuition and fees are $18,670."}}

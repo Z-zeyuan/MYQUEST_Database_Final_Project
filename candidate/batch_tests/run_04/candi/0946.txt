@@ -1,0 +1,7 @@
+university_name
+Candidate Sentence: College of Our Lady of the Elms The Basics About Elms College Elms College is a private institution that was founded in 1928. It has a total undergraduate enrollment of N/A and its setting is suburban.
+Candidate Sentence: Copyright © 2011 U.S. News & World Report, L.P. All rights reserved. Use of this Web site constitutes acceptance of our Terms and Conditions of Use and Privacy Policy.
+
+rank
+Candidate Sentence: College of Our Lady of the Elms The Basics About Elms College Elms College is a private institution that was founded in 1928. It has a total undergraduate enrollment of N/A and its setting is suburban.
+Candidate Sentence: Copyright © 2011 U.S. News & World Report, L.P. All rights reserved. Use of this Web site constitutes acceptance of our Terms and Conditions of Use and Privacy Policy.

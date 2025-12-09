@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: Rensselaer Polytechnic Institute The Basics About RPI RPI is a private institution that was founded in 1824. It has a total undergraduate enrollment of 5,659, its setting is urban, and the campus size is 284 acres.
+Candidate Sentence: The administration are greedy bastards who are trying to turn this school into a pure IVY league school with a strong liberal arts program, and feel that yearly 7% increases in tuition that you never see in scholarships or school programs is a good idea. This is supposed to be a tech school.
+
+setting
+Candidate Sentence: Rensselaer Polytechnic Institute The Basics About RPI RPI is a private institution that was founded in 1824. It has a total undergraduate enrollment of 5,659, its setting is urban, and the campus size is 284 acres.
+Candidate Sentence: The administration are greedy bastards who are trying to turn this school into a pure IVY league school with a strong liberal arts program, and feel that yearly 7% increases in tuition that you never see in scholarships or school programs is a good idea. This is supposed to be a tech school.
+
+year_founded
+Candidate Sentence: Rensselaer Polytechnic Institute The Basics About RPI RPI is a private institution that was founded in 1824. It has a total undergraduate enrollment of 5,659, its setting is urban, and the campus size is 284 acres.
+Candidate Sentence: The administration are greedy bastards who are trying to turn this school into a pure IVY league school with a strong liberal arts program, and feel that yearly 7% increases in tuition that you never see in scholarships or school programs is a good idea. This is supposed to be a tech school.

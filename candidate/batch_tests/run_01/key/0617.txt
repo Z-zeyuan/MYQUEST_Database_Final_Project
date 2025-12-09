@@ -1,0 +1,8 @@
+[university_name]: [Towson University]  
+Key sentence 1: [Towson University is a public institution that was founded in 1866.]
+
+[year_founded]: [1866]  
+Key sentence 1: [Towson University is a public institution that was founded in 1866.]
+
+[rank]:   
+Key sentence 1: [Towson University's ranking in the 2011 edition of Best Colleges is Regional Universities (North), 46.]

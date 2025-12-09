@@ -1,0 +1,15 @@
+university_name
+Candidate Sentence: Lawrence University The Basics About Lawrence University Lawrence University is a private institution that was founded in 1847. It has a total undergraduate enrollment of 1,495, its setting is urban, and the campus size is 84 acres.
+Candidate Sentence: Bjorklunden, the university's 425-acre estate on more than one mile of pristine Lake Michigan shoreline (two hours north of campus), provides educational and recreational opportunities for students to enhance their on-campus learning experiences. Lawrence offers the Bachelor of Arts, Bachelor of Music, and combined, five-year Bachelor of Arts/Bachelor of Music degrees.
+
+academic_calendar
+Candidate Sentence: Lawrence University The Basics About Lawrence University Lawrence University is a private institution that was founded in 1847. It has a total undergraduate enrollment of 1,495, its setting is urban, and the campus size is 84 acres.
+Candidate Sentence: Bjorklunden, the university's 425-acre estate on more than one mile of pristine Lake Michigan shoreline (two hours north of campus), provides educational and recreational opportunities for students to enhance their on-campus learning experiences. Lawrence offers the Bachelor of Arts, Bachelor of Music, and combined, five-year Bachelor of Arts/Bachelor of Music degrees.
+
+setting
+Candidate Sentence: Lawrence University The Basics About Lawrence University Lawrence University is a private institution that was founded in 1847. It has a total undergraduate enrollment of 1,495, its setting is urban, and the campus size is 84 acres.
+Candidate Sentence: Bjorklunden, the university's 425-acre estate on more than one mile of pristine Lake Michigan shoreline (two hours north of campus), provides educational and recreational opportunities for students to enhance their on-campus learning experiences. Lawrence offers the Bachelor of Arts, Bachelor of Music, and combined, five-year Bachelor of Arts/Bachelor of Music degrees.
+
+year_founded
+Candidate Sentence: Lawrence University The Basics About Lawrence University Lawrence University is a private institution that was founded in 1847. It has a total undergraduate enrollment of 1,495, its setting is urban, and the campus size is 84 acres.
+Candidate Sentence: Bjorklunden, the university's 425-acre estate on more than one mile of pristine Lake Michigan shoreline (two hours north of campus), provides educational and recreational opportunities for students to enhance their on-campus learning experiences. Lawrence offers the Bachelor of Arts, Bachelor of Music, and combined, five-year Bachelor of Arts/Bachelor of Music degrees.

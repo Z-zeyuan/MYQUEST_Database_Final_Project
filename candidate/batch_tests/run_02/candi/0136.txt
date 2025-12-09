@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: Harvey Mudd College The Basics About Harvey Mudd College Harvey Mudd College is a private institution that was founded in 1955. It has a total undergraduate enrollment of 757, its setting is suburban, and the campus size is 33 acres.
+Candidate Sentence: People are always impressed when I tell them I go to Mudd and they have heard about the school. I recently interviewed for an internship (which I got) and the person I interviewed with was in awe of Mudd and said the smartest man he ever knew went to Mudd.
+
+setting
+Candidate Sentence: Harvey Mudd College The Basics About Harvey Mudd College Harvey Mudd College is a private institution that was founded in 1955. It has a total undergraduate enrollment of 757, its setting is suburban, and the campus size is 33 acres.
+Candidate Sentence: People are always impressed when I tell them I go to Mudd and they have heard about the school. I recently interviewed for an internship (which I got) and the person I interviewed with was in awe of Mudd and said the smartest man he ever knew went to Mudd.
+
+total_undergraduate_enrollment
+Candidate Sentence: Harvey Mudd College The Basics About Harvey Mudd College Harvey Mudd College is a private institution that was founded in 1955. It has a total undergraduate enrollment of 757, its setting is suburban, and the campus size is 33 acres.
+Candidate Sentence: People are always impressed when I tell them I go to Mudd and they have heard about the school. I recently interviewed for an internship (which I got) and the person I interviewed with was in awe of Mudd and said the smartest man he ever knew went to Mudd.

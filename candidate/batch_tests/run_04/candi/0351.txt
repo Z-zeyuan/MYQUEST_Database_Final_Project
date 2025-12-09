@@ -1,0 +1,7 @@
+university_name
+Candidate Sentence: It also provides strong student support services and encourages student development through co-curricular and extra-curricular activities. The Adult Degree program is designed for students who wish to strengthen their academic background, enhance their professional knowledge and skills, and advance their careers.
+Candidate Sentence: Students choose from a variety of majors, all of which help prepare students for rewarding personal lives, good citizenship, and productive careers. The College provides an educational environment that encourages spiritual and ethical development, but serves students of many religious backgrounds.
+
+rank
+Candidate Sentence: It also provides strong student support services and encourages student development through co-curricular and extra-curricular activities. The Adult Degree program is designed for students who wish to strengthen their academic background, enhance their professional knowledge and skills, and advance their careers.
+Candidate Sentence: Students choose from a variety of majors, all of which help prepare students for rewarding personal lives, good citizenship, and productive careers. The College provides an educational environment that encourages spiritual and ethical development, but serves students of many religious backgrounds.

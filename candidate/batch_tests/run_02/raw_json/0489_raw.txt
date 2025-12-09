@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "Southeastern University", "setting": "suburban", "total_undergraduate_enrollment": 2665, "university_data": null, "urban": null}}

@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "College of St. Scholastica", "setting": "suburban", "year_founded": 1912, "university_data": null, "rural": null}}

@@ -1,0 +1,5 @@
+university_name
+Candidate Sentence: Lewis University The Basics About Lewis University Lewis University is a private institution that was founded in 1932. It has a total undergraduate enrollment of 4,079, its setting is suburban, and the campus size is 135 acres.
+
+rank
+Candidate Sentence: Lewis University The Basics About Lewis University Lewis University is a private institution that was founded in 1932. It has a total undergraduate enrollment of 4,079, its setting is suburban, and the campus size is 135 acres.

@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "Lewis University", "academic_calendar": "semester-based", "campus_size": 135, "university_data": null, "based": null, "year_founded": 1932, "total_undergraduate_enrollment": 4079}}

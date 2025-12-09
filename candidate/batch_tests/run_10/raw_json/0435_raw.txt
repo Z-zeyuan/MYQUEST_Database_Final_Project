@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "Rhode Island College", "academic_calendar": "semester-based", "campus_size": 180, "university_data": null, "based": null, "year_founded": 1854, "total_undergraduate_enrollment": 7883}}

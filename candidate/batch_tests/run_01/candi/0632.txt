@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: United States Coast Guard Academy United States Coast Guard Academy The Basics About Coast Guard Academy Coast Guard Academy is a public institution that was founded in 1931. It has a total undergraduate enrollment of 973, its setting is suburban, and the campus size is 110 acres.
+Candidate Sentence: Copyright © 2011 U.S. News & World Report, L.P. All rights reserved. Use of this Web site constitutes acceptance of our Terms and Conditions of Use and Privacy Policy.
+
+year_founded
+Candidate Sentence: United States Coast Guard Academy United States Coast Guard Academy The Basics About Coast Guard Academy Coast Guard Academy is a public institution that was founded in 1931. It has a total undergraduate enrollment of 973, its setting is suburban, and the campus size is 110 acres.
+Candidate Sentence: Copyright © 2011 U.S. News & World Report, L.P. All rights reserved. Use of this Web site constitutes acceptance of our Terms and Conditions of Use and Privacy Policy.
+
+rank
+Candidate Sentence: United States Coast Guard Academy United States Coast Guard Academy The Basics About Coast Guard Academy Coast Guard Academy is a public institution that was founded in 1931. It has a total undergraduate enrollment of 973, its setting is suburban, and the campus size is 110 acres.
+Candidate Sentence: Copyright © 2011 U.S. News & World Report, L.P. All rights reserved. Use of this Web site constitutes acceptance of our Terms and Conditions of Use and Privacy Policy.

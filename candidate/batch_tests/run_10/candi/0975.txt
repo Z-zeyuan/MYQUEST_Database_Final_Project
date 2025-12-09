@@ -1,0 +1,19 @@
+university_name
+Candidate Sentence: Vision Statement Converse will be nationally recognized as an excellent master's university, acclaimed as a center for creative thinking and learning and a community that produces engaged citizens who effect positive change. Converse will lead in the cultivation and development of creativity across all disciplines in and out of the classroom
+Candidate Sentence: Converse College Converse College The Basics About Converse College Converse College is a private institution that was founded in 1889. It has a total undergraduate enrollment of 729, its setting is urban, and the campus size is 70 acres.
+
+academic_calendar
+Candidate Sentence: Vision Statement Converse will be nationally recognized as an excellent master's university, acclaimed as a center for creative thinking and learning and a community that produces engaged citizens who effect positive change. Converse will lead in the cultivation and development of creativity across all disciplines in and out of the classroom
+Candidate Sentence: Converse College Converse College The Basics About Converse College Converse College is a private institution that was founded in 1889. It has a total undergraduate enrollment of 729, its setting is urban, and the campus size is 70 acres.
+
+campus_size
+Candidate Sentence: Vision Statement Converse will be nationally recognized as an excellent master's university, acclaimed as a center for creative thinking and learning and a community that produces engaged citizens who effect positive change. Converse will lead in the cultivation and development of creativity across all disciplines in and out of the classroom
+Candidate Sentence: Converse College Converse College The Basics About Converse College Converse College is a private institution that was founded in 1889. It has a total undergraduate enrollment of 729, its setting is urban, and the campus size is 70 acres.
+
+year_founded
+Candidate Sentence: Vision Statement Converse will be nationally recognized as an excellent master's university, acclaimed as a center for creative thinking and learning and a community that produces engaged citizens who effect positive change. Converse will lead in the cultivation and development of creativity across all disciplines in and out of the classroom
+Candidate Sentence: Converse College Converse College The Basics About Converse College Converse College is a private institution that was founded in 1889. It has a total undergraduate enrollment of 729, its setting is urban, and the campus size is 70 acres.
+
+total_undergraduate_enrollment
+Candidate Sentence: Vision Statement Converse will be nationally recognized as an excellent master's university, acclaimed as a center for creative thinking and learning and a community that produces engaged citizens who effect positive change. Converse will lead in the cultivation and development of creativity across all disciplines in and out of the classroom
+Candidate Sentence: Converse College Converse College The Basics About Converse College Converse College is a private institution that was founded in 1889. It has a total undergraduate enrollment of 729, its setting is urban, and the campus size is 70 acres.

@@ -1,0 +1,30 @@
+(                          file  ... suburban
+0                         0031  ...     None
+1                         0046  ...     None
+2                         0072  ...     None
+3                         0092  ...     None
+4                         0101  ...     None
+..                         ...  ...      ...
+86                     Atlanta  ...     None
+87                     Thunder  ...     None
+88  Thunderbirds_(_TV_series_)  ...     None
+89                     Toronto  ...     None
+90             Track_and_field  ...     None
+
+[91 rows x 6 columns],                           university_name  year_founded   setting
+0           Auburn University--Montgomery        1967.0  suburban
+1          Fairleigh Dickinson University        1942.0  suburban
+2                 George Mason University        1972.0  suburban
+3                     Harvey Mudd College        1955.0  suburban
+4               Kennesaw State University        1963.0  suburban
+5                        Lewis University        1932.0  suburban
+6                     Monmouth University        1933.0  suburban
+7                  New College of Florida        2001.0  suburban
+8         North Carolina Wesleyan College        1956.0  suburban
+9                 Southeastern University        1935.0  suburban
+10  United States Merchant Marine Academy        1943.0  suburban
+11         University of Central Arkansas        1907.0  suburban
+12            University of South Alabama        1963.0  suburban
+13                       Westmont College        1937.0  suburban
+14                  Chestnut Hill College        1924.0  suburban
+15             College of St. Scholastica        1912.0  suburban)

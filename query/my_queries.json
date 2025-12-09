@@ -1,0 +1,42 @@
+[
+  {
+    "sql_query": "SELECT university_name, year_founded, rank FROM university_data WHERE year_founded < 1900 AND rank < 20 AND rank > 10",
+    "sql_query_description": "university_name: The name of the university\nyear_founded: The year the university was established\nrank: The university’s ranking position"
+  },
+  {
+    "sql_query": "SELECT university_name, setting, total_undergraduate_enrollment FROM university_data WHERE setting = 'urban' AND total_undergraduate_enrollment < 2000",
+    "sql_query_description": "university_name: The name of the university\nsetting: The geographic environment of the university (urban/rural/suburban)\ntotal_undergraduate_enrollment: The total number of enrolled undergraduate students"
+  },
+  {
+    "sql_query": "SELECT university_name, year_founded, setting FROM university_data WHERE year_founded >= 1900 AND setting = 'suburban'",
+    "sql_query_description": "university_name: The name of the university\nyear_founded: The year the university was founded\nsetting: The geographic environment of the university"
+  },
+  {
+    "sql_query": "SELECT university_name, rank FROM university_data WHERE rank <= 10 AND rank >= 5",
+    "sql_query_description": "university_name: The name of the university\nrank: The ranking position of the university"
+  },
+  {
+    "sql_query": "SELECT university_name, academic_calendar, setting FROM university_data WHERE academic_calendar = 'quarter-based' AND setting = 'urban' AND year_founded >= 1900",
+    "sql_query_description": "university_name: The name of the university\nacademic_calendar: The academic calendar system used by the university\nsetting: The geographic environment of the university\nyear_founded: The year the university was established"
+  },
+  {
+    "sql_query": "SELECT university_name, academic_calendar, total_undergraduate_enrollment FROM university_data WHERE academic_calendar = 'semester' AND total_undergraduate_enrollment < 2000",
+    "sql_query_description": "university_name: The name of the university\nacademic_calendar: The academic calendar system followed by the university\ntotal_undergraduate_enrollment: The number of enrolled undergraduate students"
+  },
+  {
+    "sql_query": "SELECT university_name, rank, year_founded FROM university_data WHERE rank < 5 AND year_founded >= 1800",
+    "sql_query_description": "university_name: The name of the university\nrank: The ranking position of the university\nyear_founded: The year the university was established"
+  },
+  {
+    "sql_query": "SELECT university_name, setting, rank FROM university_data WHERE setting = 'rural' AND rank <= 10",
+    "sql_query_description": "university_name: The name of the university\nsetting: The geographic environment of the university\nrank: The university’s ranking position"
+  },
+  {
+    "sql_query": "SELECT university_name, setting, year_founded FROM university_data WHERE setting = 'rural' AND year_founded >= 1950",
+    "sql_query_description": "university_name: The name of the university\nsetting: The geographic environment of the university\nyear_founded: The year the university was founded"
+  },
+  {
+    "sql_query": "SELECT university_name, academic_calendar, campus_size FROM university_data WHERE academic_calendar = '4-1-4-based' AND (year_founded < 1900 OR total_undergraduate_enrollment < 2000)",
+    "sql_query_description": "university_name: The name of the university\nacademic_calendar: The academic calendar system used by the university\ncampus_size: The physical size or acreage of the campus\nyear_founded: The year the university was established\ntotal_undergraduate_enrollment: The total number of enrolled undergraduate students"
+  }
+]

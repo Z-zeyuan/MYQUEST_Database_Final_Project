@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: While most schools require 4 classes per semester to graduate, Mudd requires 5 and a lab. All of my professors know my name and it is very easy for me to meet with them and discuss homework problems.
+Candidate Sentence: While most schools require 4 classes per semester to graduate, Mudd requires 5 and a lab. All of my professors know my name and it is very easy for me to meet with them and discuss homework problems
+
+academic_calendar
+Candidate Sentence: While most schools require 4 classes per semester to graduate, Mudd requires 5 and a lab. All of my professors know my name and it is very easy for me to meet with them and discuss homework problems.
+Candidate Sentence: While most schools require 4 classes per semester to graduate, Mudd requires 5 and a lab. All of my professors know my name and it is very easy for me to meet with them and discuss homework problems
+
+total_undergraduate_enrollment
+Candidate Sentence: While most schools require 4 classes per semester to graduate, Mudd requires 5 and a lab. All of my professors know my name and it is very easy for me to meet with them and discuss homework problems.
+Candidate Sentence: While most schools require 4 classes per semester to graduate, Mudd requires 5 and a lab. All of my professors know my name and it is very easy for me to meet with them and discuss homework problems

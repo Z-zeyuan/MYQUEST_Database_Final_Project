@@ -1,0 +1,15 @@
+university_name
+Candidate Sentence: Fairleigh Dickinson University The Basics About Fairleigh Dickinson Fairleigh Dickinson is a private institution that was founded in 1942. It has a total undergraduate enrollment of 8,524, its setting is suburban, and the campus size is 266 acres.
+Candidate Sentence: It utilizes a semester-based academic calendar. Fairleigh Dickinson's ranking in the 2011 edition of Best Colleges is Regional Universities (North), 57.
+
+academic_calendar
+Candidate Sentence: Fairleigh Dickinson University The Basics About Fairleigh Dickinson Fairleigh Dickinson is a private institution that was founded in 1942. It has a total undergraduate enrollment of 8,524, its setting is suburban, and the campus size is 266 acres.
+Candidate Sentence: It utilizes a semester-based academic calendar. Fairleigh Dickinson's ranking in the 2011 edition of Best Colleges is Regional Universities (North), 57.
+
+setting
+Candidate Sentence: Fairleigh Dickinson University The Basics About Fairleigh Dickinson Fairleigh Dickinson is a private institution that was founded in 1942. It has a total undergraduate enrollment of 8,524, its setting is suburban, and the campus size is 266 acres.
+Candidate Sentence: It utilizes a semester-based academic calendar. Fairleigh Dickinson's ranking in the 2011 edition of Best Colleges is Regional Universities (North), 57.
+
+year_founded
+Candidate Sentence: Fairleigh Dickinson University The Basics About Fairleigh Dickinson Fairleigh Dickinson is a private institution that was founded in 1942. It has a total undergraduate enrollment of 8,524, its setting is suburban, and the campus size is 266 acres.
+Candidate Sentence: It utilizes a semester-based academic calendar. Fairleigh Dickinson's ranking in the 2011 edition of Best Colleges is Regional Universities (North), 57.

@@ -1,0 +1,15 @@
+university_name
+Candidate Sentence: Drake University The Basics About Drake University Drake University is a private institution that was founded in 1881. It has a total undergraduate enrollment of 3,548, its setting is urban, and the campus size is 150 acres.
+Candidate Sentence: First and foremost, Drake University offers a quality academic experience. This is evidenced by the fact that the University is regularly rated as top in the Midwest academically.
+
+academic_calendar
+Candidate Sentence: Drake University The Basics About Drake University Drake University is a private institution that was founded in 1881. It has a total undergraduate enrollment of 3,548, its setting is urban, and the campus size is 150 acres.
+Candidate Sentence: First and foremost, Drake University offers a quality academic experience. This is evidenced by the fact that the University is regularly rated as top in the Midwest academically.
+
+setting
+Candidate Sentence: Drake University The Basics About Drake University Drake University is a private institution that was founded in 1881. It has a total undergraduate enrollment of 3,548, its setting is urban, and the campus size is 150 acres.
+Candidate Sentence: First and foremost, Drake University offers a quality academic experience. This is evidenced by the fact that the University is regularly rated as top in the Midwest academically.
+
+year_founded
+Candidate Sentence: Drake University The Basics About Drake University Drake University is a private institution that was founded in 1881. It has a total undergraduate enrollment of 3,548, its setting is urban, and the campus size is 150 acres.
+Candidate Sentence: First and foremost, Drake University offers a quality academic experience. This is evidenced by the fact that the University is regularly rated as top in the Midwest academically.

@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "College of William and Mary", "setting": "suburban", "year_founded": 1693, "university_data": null, "rural": null}}

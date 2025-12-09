@@ -1,0 +1,7 @@
+university_name
+Candidate Sentence: The college shares the town of Williamsburg with a thriving tourist industry- there's almost no "college town" to speak of. There are many tourist establishments that cater to students as well, but the main attractions for students within walking distance consist of three (3) bars, one gas-station style 24 hour convenience store, and a myriad of overpriced restaurants.
+Candidate Sentence: When I tell people I go to William and Mary they usually say "good job" or they look excited and tell me they know someone, cousin, friend, whoever, who went there who I should talk to. Honestly, with my schedule this semester, I spend a lot of time in class
+
+rank
+Candidate Sentence: The college shares the town of Williamsburg with a thriving tourist industry- there's almost no "college town" to speak of. There are many tourist establishments that cater to students as well, but the main attractions for students within walking distance consist of three (3) bars, one gas-station style 24 hour convenience store, and a myriad of overpriced restaurants.
+Candidate Sentence: When I tell people I go to William and Mary they usually say "good job" or they look excited and tell me they know someone, cousin, friend, whoever, who went there who I should talk to. Honestly, with my schedule this semester, I spend a lot of time in class

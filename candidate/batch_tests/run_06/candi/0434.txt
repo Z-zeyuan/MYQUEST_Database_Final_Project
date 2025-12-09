@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: It utilizes a semester-based academic calendar. RPI's ranking in the 2011 edition of Best Colleges is National Universities, 41
+Candidate Sentence: It utilizes a semester-based academic calendar. RPI's ranking in the 2011 edition of Best Colleges is National Universities, 41.
+
+academic_calendar
+Candidate Sentence: It utilizes a semester-based academic calendar. RPI's ranking in the 2011 edition of Best Colleges is National Universities, 41
+Candidate Sentence: It utilizes a semester-based academic calendar. RPI's ranking in the 2011 edition of Best Colleges is National Universities, 41.
+
+total_undergraduate_enrollment
+Candidate Sentence: It utilizes a semester-based academic calendar. RPI's ranking in the 2011 edition of Best Colleges is National Universities, 41
+Candidate Sentence: It utilizes a semester-based academic calendar. RPI's ranking in the 2011 edition of Best Colleges is National Universities, 41.

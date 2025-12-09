@@ -1,0 +1,8 @@
+university_name
+Candidate Sentence: Concordia University Chicago Concordia University Chicago The Basics About Concordia River Forest Concordia River Forest is a private institution that was founded in 1864. It has a total undergraduate enrollment of 1,270, its setting is suburban, and the campus size is 40 acres.
+
+setting
+Candidate Sentence: Concordia University Chicago Concordia University Chicago The Basics About Concordia River Forest Concordia River Forest is a private institution that was founded in 1864. It has a total undergraduate enrollment of 1,270, its setting is suburban, and the campus size is 40 acres.
+
+rank
+Candidate Sentence: Concordia University Chicago Concordia University Chicago The Basics About Concordia River Forest Concordia River Forest is a private institution that was founded in 1864. It has a total undergraduate enrollment of 1,270, its setting is suburban, and the campus size is 40 acres.

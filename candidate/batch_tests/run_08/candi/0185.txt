@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: Kennesaw State University The Basics About Kennesaw State University Kennesaw State University is a public institution that was founded in 1963. It has a total undergraduate enrollment of 20,304, its setting is suburban, and the campus size is 384 acres. It utilizes a semester-based academic calendar. Kennesaw State University's ranking in the 2011 edition of Best Colleges is Regional Universities (South), 69
+Candidate Sentence: It utilizes a semester-based academic calendar. Kennesaw State University's ranking in the 2011 edition of Best Colleges is Regional Universities (South), 69. Its in-state tuition and fees are $5,942; out-of-state tuition and fees are $17,918. Copyright © 2011 U.S. News & World Report, L.P. All rights reserved.
+
+setting
+Candidate Sentence: Kennesaw State University The Basics About Kennesaw State University Kennesaw State University is a public institution that was founded in 1963. It has a total undergraduate enrollment of 20,304, its setting is suburban, and the campus size is 384 acres. It utilizes a semester-based academic calendar. Kennesaw State University's ranking in the 2011 edition of Best Colleges is Regional Universities (South), 69
+Candidate Sentence: It utilizes a semester-based academic calendar. Kennesaw State University's ranking in the 2011 edition of Best Colleges is Regional Universities (South), 69. Its in-state tuition and fees are $5,942; out-of-state tuition and fees are $17,918. Copyright © 2011 U.S. News & World Report, L.P. All rights reserved.
+
+rank
+Candidate Sentence: Kennesaw State University The Basics About Kennesaw State University Kennesaw State University is a public institution that was founded in 1963. It has a total undergraduate enrollment of 20,304, its setting is suburban, and the campus size is 384 acres. It utilizes a semester-based academic calendar. Kennesaw State University's ranking in the 2011 edition of Best Colleges is Regional Universities (South), 69
+Candidate Sentence: It utilizes a semester-based academic calendar. Kennesaw State University's ranking in the 2011 edition of Best Colleges is Regional Universities (South), 69. Its in-state tuition and fees are $5,942; out-of-state tuition and fees are $17,918. Copyright © 2011 U.S. News & World Report, L.P. All rights reserved.

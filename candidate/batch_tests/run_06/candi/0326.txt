@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: It utilizes a semester-based academic calendar. Morningside's ranking in the 2011 edition of Best Colleges is Regional Colleges (Midwest), 27.
+Candidate Sentence: Morningside College The Basics About Morningside Morningside is a private institution that was founded in 1894. It has a total undergraduate enrollment of 1,239, its setting is suburban, and the campus size is 68 acres.
+
+academic_calendar
+Candidate Sentence: It utilizes a semester-based academic calendar. Morningside's ranking in the 2011 edition of Best Colleges is Regional Colleges (Midwest), 27.
+Candidate Sentence: Morningside College The Basics About Morningside Morningside is a private institution that was founded in 1894. It has a total undergraduate enrollment of 1,239, its setting is suburban, and the campus size is 68 acres.
+
+total_undergraduate_enrollment
+Candidate Sentence: It utilizes a semester-based academic calendar. Morningside's ranking in the 2011 edition of Best Colleges is Regional Colleges (Midwest), 27.
+Candidate Sentence: Morningside College The Basics About Morningside Morningside is a private institution that was founded in 1894. It has a total undergraduate enrollment of 1,239, its setting is suburban, and the campus size is 68 acres.

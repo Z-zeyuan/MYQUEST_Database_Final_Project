@@ -1,0 +1,16 @@
+(                          file  ... year_founded
+0                         0031  ...       1967.0
+1                         0046  ...       1889.0
+2                         0072  ...       1942.0
+3                         0092  ...       1869.0
+4                         0101  ...       1972.0
+..                         ...  ...          ...
+86                     Atlanta  ...       1885.0
+87                     Thunder  ...          NaN
+88  Thunderbirds_(_TV_series_)  ...          NaN
+89                     Toronto  ...          NaN
+90             Track_and_field  ...       1860.0
+
+[91 rows x 9 columns],                        university_name academic_calendar setting
+0      University of California--Davis     quarter-based   urban
+1  University of California--Riverside     quarter-based   urban)

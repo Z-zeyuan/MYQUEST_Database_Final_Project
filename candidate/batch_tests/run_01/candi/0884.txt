@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: Williams College The Basics About Williams College Williams College is a private institution that was founded in 1793. It has a total undergraduate enrollment of 2,067, its setting is rural, and the campus size is 450 acres.
+Candidate Sentence: The main street through Williamstown consists of art galleries, a few decent restaraunts, and overpriced "market" that carries mostly organic food, one clothing store, and a mediocre coffee shop (the coffee is terrible, but the espresso drinks are okay and the vegetable quiche is amazing), plus a store that sells quirky gifts, books, children's toys and costume supplies. On the plus side, there's lots of good hiking.
+
+year_founded
+Candidate Sentence: Williams College The Basics About Williams College Williams College is a private institution that was founded in 1793. It has a total undergraduate enrollment of 2,067, its setting is rural, and the campus size is 450 acres.
+Candidate Sentence: The main street through Williamstown consists of art galleries, a few decent restaraunts, and overpriced "market" that carries mostly organic food, one clothing store, and a mediocre coffee shop (the coffee is terrible, but the espresso drinks are okay and the vegetable quiche is amazing), plus a store that sells quirky gifts, books, children's toys and costume supplies. On the plus side, there's lots of good hiking.
+
+rank
+Candidate Sentence: Williams College The Basics About Williams College Williams College is a private institution that was founded in 1793. It has a total undergraduate enrollment of 2,067, its setting is rural, and the campus size is 450 acres.
+Candidate Sentence: The main street through Williamstown consists of art galleries, a few decent restaraunts, and overpriced "market" that carries mostly organic food, one clothing store, and a mediocre coffee shop (the coffee is terrible, but the espresso drinks are okay and the vegetable quiche is amazing), plus a store that sells quirky gifts, books, children's toys and costume supplies. On the plus side, there's lots of good hiking.

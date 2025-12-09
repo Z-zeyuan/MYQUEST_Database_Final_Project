@@ -1,0 +1,5 @@
+[university_name]: Georgia Institute of Technology
+Key sentence 1: "By 1885, the founding of the Georgia School of Technology (now the Georgia Institute of Technology) and the Atlanta University Center, a consortium of historically Black colleges made up of units for men and women, had established Atlanta as a center for higher education."
+
+[rank]: 
+Key sentence 1:

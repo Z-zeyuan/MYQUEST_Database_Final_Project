@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "College of the Atlantic", "rank": 131, "year_founded": 1969, "university_data": {"type": "private", "undergraduate_enrollment": 336, "setting": "rural", "campus_size_acres": 35, "academic_calendar": "trimester-based", "tuition_and_fees": 34380, "ranking_year": 2011, "ranking_category": "National Liberal Arts Colleges"}}}

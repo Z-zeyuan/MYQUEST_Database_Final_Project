@@ -1,0 +1,17 @@
+{
+  "attributes": {
+    "university_name": "Hampshire College",
+    "rank": 119,
+    "university_data": {
+      "founded": 1965,
+      "undergraduate_enrollment": 1463,
+      "setting": "rural",
+      "campus_size_acres": 800,
+      "academic_calendar": "4-1-4",
+      "ranking_edition": 2011,
+      "ranking_category": "National Liberal Arts Colleges",
+      "tuition_fees": 41604,
+      "description": "Hampshire College is a private institution. Hampshire College is an \"alternative\" school."
+    }
+  }
+}

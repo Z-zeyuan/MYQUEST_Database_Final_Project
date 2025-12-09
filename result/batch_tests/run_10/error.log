@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "C:\Users\16016\Desktop\5003FP\DocDB\Batch_test.py", line 166, in main
+    try:
+  File "C:\Users\16016\Desktop\5003FP\DocDB\my_query_opt.py", line 299, in run_pipeline
+  File "C:\Users\16016\Desktop\5003FP\DocDB\my_query_opt.py", line 173, in ask_attributes_json
+    con.unregister(table_name)
+  File "C:\Users\16016\Desktop\5003FP\DocDB\my_query_opt.py", line 49, in ask_completion_with_retry
+    if ln.lower().startswith("candidate sentence:"):
+  File "C:\Users\16016\Desktop\5003FP\DocDB\my_query_opt.py", line 49, in <listcomp>
+    if ln.lower().startswith("candidate sentence:"):
+  File "C:\Users\16016\anaconda3\envs\5003FP\lib\site-packages\pydantic\main.py", line 250, in __init__
+    validated_self = self.__pydantic_validator__.validate_python(data, self_instance=self)
+pydantic_core._pydantic_core.ValidationError: 1 validation error for Content
+parts.0
+  Input should be a valid dictionary or object to extract fields from [type=model_attributes_type, input_value='You are an expert data e... contain ONLY the JSON.', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_attributes_type

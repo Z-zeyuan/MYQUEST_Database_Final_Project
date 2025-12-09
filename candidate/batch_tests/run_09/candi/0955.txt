@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: College of William and Mary The Basics About William and Mary William and Mary is a public institution that was founded in 1693. It has a total undergraduate enrollment of 5,836, its setting is suburban, and the campus size is 1,200 acres.
+Candidate Sentence: The college shares the town of Williamsburg with a thriving tourist industry- there's almost no "college town" to speak of. There are many tourist establishments that cater to students as well, but the main attractions for students within walking distance consist of three (3) bars, one gas-station style 24 hour convenience store, and a myriad of overpriced restaurants.
+
+setting
+Candidate Sentence: College of William and Mary The Basics About William and Mary William and Mary is a public institution that was founded in 1693. It has a total undergraduate enrollment of 5,836, its setting is suburban, and the campus size is 1,200 acres.
+Candidate Sentence: The college shares the town of Williamsburg with a thriving tourist industry- there's almost no "college town" to speak of. There are many tourist establishments that cater to students as well, but the main attractions for students within walking distance consist of three (3) bars, one gas-station style 24 hour convenience store, and a myriad of overpriced restaurants.
+
+year_founded
+Candidate Sentence: College of William and Mary The Basics About William and Mary William and Mary is a public institution that was founded in 1693. It has a total undergraduate enrollment of 5,836, its setting is suburban, and the campus size is 1,200 acres.
+Candidate Sentence: The college shares the town of Williamsburg with a thriving tourist industry- there's almost no "college town" to speak of. There are many tourist establishments that cater to students as well, but the main attractions for students within walking distance consist of three (3) bars, one gas-station style 24 hour convenience store, and a myriad of overpriced restaurants.

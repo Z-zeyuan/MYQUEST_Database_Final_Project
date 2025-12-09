@@ -1,0 +1,15 @@
+university_name
+Candidate Sentence: Harvey Mudd College The Basics About Harvey Mudd College Harvey Mudd College is a private institution that was founded in 1955. It has a total undergraduate enrollment of 757, its setting is suburban, and the campus size is 33 acres.
+Candidate Sentence: It utilizes a semester-based academic calendar. Harvey Mudd College's ranking in the 2011 edition of Best Colleges is National Liberal Arts Colleges, 18.
+
+academic_calendar
+Candidate Sentence: Harvey Mudd College The Basics About Harvey Mudd College Harvey Mudd College is a private institution that was founded in 1955. It has a total undergraduate enrollment of 757, its setting is suburban, and the campus size is 33 acres.
+Candidate Sentence: It utilizes a semester-based academic calendar. Harvey Mudd College's ranking in the 2011 edition of Best Colleges is National Liberal Arts Colleges, 18.
+
+setting
+Candidate Sentence: Harvey Mudd College The Basics About Harvey Mudd College Harvey Mudd College is a private institution that was founded in 1955. It has a total undergraduate enrollment of 757, its setting is suburban, and the campus size is 33 acres.
+Candidate Sentence: It utilizes a semester-based academic calendar. Harvey Mudd College's ranking in the 2011 edition of Best Colleges is National Liberal Arts Colleges, 18.
+
+year_founded
+Candidate Sentence: Harvey Mudd College The Basics About Harvey Mudd College Harvey Mudd College is a private institution that was founded in 1955. It has a total undergraduate enrollment of 757, its setting is suburban, and the campus size is 33 acres.
+Candidate Sentence: It utilizes a semester-based academic calendar. Harvey Mudd College's ranking in the 2011 edition of Best Colleges is National Liberal Arts Colleges, 18.

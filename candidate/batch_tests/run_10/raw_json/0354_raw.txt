@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "North Dakota State University", "academic_calendar": "semester-based", "campus_size": 258, "university_data": null, "based": null, "year_founded": 1890, "total_undergraduate_enrollment": 11733}}

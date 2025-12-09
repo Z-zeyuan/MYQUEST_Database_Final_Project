@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: Its tuition and fees are $23,050. The liberal arts are the foundation of Wesleyan??
+Candidate Sentence: It also provides strong student support services and encourages student development through co-curricular and extra-curricular activities. The Adult Degree program is designed for students who wish to strengthen their academic background, enhance their professional knowledge and skills, and advance their careers.
+
+rank
+Candidate Sentence: Its tuition and fees are $23,050. The liberal arts are the foundation of Wesleyan??
+Candidate Sentence: It also provides strong student support services and encourages student development through co-curricular and extra-curricular activities. The Adult Degree program is designed for students who wish to strengthen their academic background, enhance their professional knowledge and skills, and advance their careers.
+
+year_founded
+Candidate Sentence: Its tuition and fees are $23,050. The liberal arts are the foundation of Wesleyan??
+Candidate Sentence: It also provides strong student support services and encourages student development through co-curricular and extra-curricular activities. The Adult Degree program is designed for students who wish to strengthen their academic background, enhance their professional knowledge and skills, and advance their careers.

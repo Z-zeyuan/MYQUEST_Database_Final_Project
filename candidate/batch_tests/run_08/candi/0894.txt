@@ -1,0 +1,8 @@
+university_name
+Candidate Sentence: Woodbury University The Basics About Woodbury University Woodbury University is a private institution that was founded in 1884. It has a total undergraduate enrollment of 1,301, its setting is suburban, and the campus size is 22 acres.
+
+setting
+Candidate Sentence: Woodbury University The Basics About Woodbury University Woodbury University is a private institution that was founded in 1884. It has a total undergraduate enrollment of 1,301, its setting is suburban, and the campus size is 22 acres.
+
+rank
+Candidate Sentence: Woodbury University The Basics About Woodbury University Woodbury University is a private institution that was founded in 1884. It has a total undergraduate enrollment of 1,301, its setting is suburban, and the campus size is 22 acres.

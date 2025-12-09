@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: It is also centrally located in the city, not to mention only a few hours away from Washington, D.C., Virginia Beach, and Williamsburg. So much to do and so little time to do it in.
+Candidate Sentence: Virginia Commonwealth University The Basics About VCU VCU is a public institution that was founded in 1838. It has a total undergraduate enrollment of 23,149, its setting is urban, and the campus size is 143 acres.
+
+rank
+Candidate Sentence: It is also centrally located in the city, not to mention only a few hours away from Washington, D.C., Virginia Beach, and Williamsburg. So much to do and so little time to do it in.
+Candidate Sentence: Virginia Commonwealth University The Basics About VCU VCU is a public institution that was founded in 1838. It has a total undergraduate enrollment of 23,149, its setting is urban, and the campus size is 143 acres.
+
+year_founded
+Candidate Sentence: It is also centrally located in the city, not to mention only a few hours away from Washington, D.C., Virginia Beach, and Williamsburg. So much to do and so little time to do it in.
+Candidate Sentence: Virginia Commonwealth University The Basics About VCU VCU is a public institution that was founded in 1838. It has a total undergraduate enrollment of 23,149, its setting is urban, and the campus size is 143 acres.

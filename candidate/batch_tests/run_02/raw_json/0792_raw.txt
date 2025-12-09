@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "Valparaiso University", "setting": "urban", "total_undergraduate_enrollment": 2888, "university_data": null, "urban": null}}

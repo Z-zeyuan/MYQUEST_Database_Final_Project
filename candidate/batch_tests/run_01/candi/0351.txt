@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: The College has a special commitment to the Rocky Mount area and to eastern North Carolina. Through individual faculty, staff, and alumni activity, and through its educational and cultural programs, the College promotes the development of the region
+Candidate Sentence: The College provides degree programs and other educational opportunities for residential, commuting, and adult students
+
+year_founded
+Candidate Sentence: The College has a special commitment to the Rocky Mount area and to eastern North Carolina. Through individual faculty, staff, and alumni activity, and through its educational and cultural programs, the College promotes the development of the region
+Candidate Sentence: The College provides degree programs and other educational opportunities for residential, commuting, and adult students
+
+rank
+Candidate Sentence: The College has a special commitment to the Rocky Mount area and to eastern North Carolina. Through individual faculty, staff, and alumni activity, and through its educational and cultural programs, the College promotes the development of the region
+Candidate Sentence: The College provides degree programs and other educational opportunities for residential, commuting, and adult students

@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "Union University", "setting": "urban", "total_undergraduate_enrollment": 2780, "university_data": null, "urban": null}}

@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: It utilizes a semester-based academic calendar. St. Scholastica's ranking in the 2011 edition of Best Colleges is Regional Universities (Midwest), 24.
+Candidate Sentence: College of St. Scholastica - Best College - Education - US News College of St. Scholastica The Basics About St. Scholastica St. Scholastica is a private institution that was founded in 1912. It has a total undergraduate enrollment of 2,821, its setting is suburban, and the campus size is 186 acres.
+
+academic_calendar
+Candidate Sentence: It utilizes a semester-based academic calendar. St. Scholastica's ranking in the 2011 edition of Best Colleges is Regional Universities (Midwest), 24.
+Candidate Sentence: College of St. Scholastica - Best College - Education - US News College of St. Scholastica The Basics About St. Scholastica St. Scholastica is a private institution that was founded in 1912. It has a total undergraduate enrollment of 2,821, its setting is suburban, and the campus size is 186 acres.
+
+total_undergraduate_enrollment
+Candidate Sentence: It utilizes a semester-based academic calendar. St. Scholastica's ranking in the 2011 edition of Best Colleges is Regional Universities (Midwest), 24.
+Candidate Sentence: College of St. Scholastica - Best College - Education - US News College of St. Scholastica The Basics About St. Scholastica St. Scholastica is a private institution that was founded in 1912. It has a total undergraduate enrollment of 2,821, its setting is suburban, and the campus size is 186 acres.

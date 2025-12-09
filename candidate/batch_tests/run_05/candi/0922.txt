@@ -1,0 +1,15 @@
+university_name
+Candidate Sentence: Chestnut Hill College The Basics About Chestnut Hill College Chestnut Hill College is a private institution that was founded in 1924. It has a total undergraduate enrollment of 1,480, its setting is suburban, and the campus size is 75 acres.
+Candidate Sentence: It utilizes a semester-based academic calendar. Chestnut Hill College's ranking in the 2011 edition of Best Colleges is Regional Universities (North), 110.
+
+academic_calendar
+Candidate Sentence: Chestnut Hill College The Basics About Chestnut Hill College Chestnut Hill College is a private institution that was founded in 1924. It has a total undergraduate enrollment of 1,480, its setting is suburban, and the campus size is 75 acres.
+Candidate Sentence: It utilizes a semester-based academic calendar. Chestnut Hill College's ranking in the 2011 edition of Best Colleges is Regional Universities (North), 110.
+
+setting
+Candidate Sentence: Chestnut Hill College The Basics About Chestnut Hill College Chestnut Hill College is a private institution that was founded in 1924. It has a total undergraduate enrollment of 1,480, its setting is suburban, and the campus size is 75 acres.
+Candidate Sentence: It utilizes a semester-based academic calendar. Chestnut Hill College's ranking in the 2011 edition of Best Colleges is Regional Universities (North), 110.
+
+year_founded
+Candidate Sentence: Chestnut Hill College The Basics About Chestnut Hill College Chestnut Hill College is a private institution that was founded in 1924. It has a total undergraduate enrollment of 1,480, its setting is suburban, and the campus size is 75 acres.
+Candidate Sentence: It utilizes a semester-based academic calendar. Chestnut Hill College's ranking in the 2011 edition of Best Colleges is Regional Universities (North), 110.

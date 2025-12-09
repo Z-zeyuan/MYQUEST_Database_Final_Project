@@ -1,0 +1,8 @@
+[university_name]: George Washington University  
+Key sentence 1: George Washington University is a private institution that was founded in 1821.
+
+[academic_calendar]: semester  
+Key sentence 1: It utilizes a semester-based academic calendar.
+
+[total_undergraduate_enrollment]:   
+Key sentence 1: It has a total undergraduate enrollment of 10,558.

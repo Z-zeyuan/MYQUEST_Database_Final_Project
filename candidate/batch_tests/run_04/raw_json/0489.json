@@ -1,0 +1,17 @@
+{
+  "attributes": {
+    "university_name": "Southeastern University",
+    "rank": 53,
+    "university_data": {
+      "type": "private",
+      "founded": 1935,
+      "undergraduate_enrollment": 2665,
+      "setting": "suburban",
+      "campus_size_acres": 88,
+      "academic_calendar": "semester-based",
+      "ranking_edition": 2011,
+      "ranking_category": "Regional Colleges (South)",
+      "tuition_fees": 16430
+    }
+  }
+}

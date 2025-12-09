@@ -1,0 +1,14 @@
+[university_name]: [North Dakota State University]  
+Key sentence 1: [North Dakota State University The Basics About North Dakota State]
+
+[academic_calendar]:   
+Key sentence 1: [It utilizes a semester-based academic calendar.]
+
+[campus_size]: [258 acres]  
+Key sentence 1: [It has a total undergraduate enrollment of 11,733, its setting is urban, and the campus size is 258 acres.]
+
+[year_founded]: [1890]  
+Key sentence 1: [North Dakota State is a public institution that was founded in 1890.]
+
+[total_undergraduate_enrollment]:   
+Key sentence 1: [It has a total undergraduate enrollment of 11,733, its setting is urban, and the campus size is 258 acres.]

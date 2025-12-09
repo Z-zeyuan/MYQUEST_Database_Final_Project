@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "College of Idaho", "rank": 174, "university_data": "College of Idaho is a private institution that was founded in 1891. It has a total undergraduate enrollment of 1,002, its setting is suburban, and the campus size is 50 acres. It utilizes a other-based academic calendar."}}

@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "Georgetown University", "rank": 21, "university_data": "Georgetown University is a private institution that was founded in 1789. It has a total undergraduate enrollment of 7,433, its setting is urban, and the campus size is 104 acres. It utilizes a semester-based academic calendar."}}

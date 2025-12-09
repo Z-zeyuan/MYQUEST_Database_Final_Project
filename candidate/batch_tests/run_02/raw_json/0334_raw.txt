@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "Mount Vernon Nazarene University", "setting": "rural", "total_undergraduate_enrollment": 2074, "university_data": null, "urban": null}}

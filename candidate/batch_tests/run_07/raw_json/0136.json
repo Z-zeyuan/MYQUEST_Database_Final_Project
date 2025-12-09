@@ -1,0 +1,17 @@
+{
+  "attributes": {
+    "university_name": "Harvey Mudd College",
+    "rank": 18,
+    "year_founded": 1955,
+    "university_data": {
+      "type": "private",
+      "undergraduate_enrollment": 757,
+      "setting": "suburban",
+      "campus_size_acres": 33,
+      "academic_calendar": "semester-based",
+      "ranking_year": 2011,
+      "ranking_category": "National Liberal Arts Colleges",
+      "tuition_fees": 40390
+    }
+  }
+}

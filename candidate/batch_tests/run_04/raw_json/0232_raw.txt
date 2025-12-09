@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "Macalester College", "rank": 26, "university_data": "Macalester College is a private institution that was founded in 1874. It has a total undergraduate enrollment of 1,996, its setting is urban, and the campus size is 53 acres. It utilizes a semester-based academic calendar."}}

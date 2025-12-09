@@ -1,0 +1,7 @@
+university_name
+Candidate Sentence: Drake's size allows Faculty and staff to foster close relationships with students that help them meet educational, professional and personal goals. Drake's diverse student body comes from 42 states and 43 countries.
+Candidate Sentence: Drake graduates currently reside in all 50 states and more than 60 countries around the world. Undergraduate students choose from more than 70 programs of study, can design a personal academic plan, combine majors or create their own major
+
+rank
+Candidate Sentence: Drake's size allows Faculty and staff to foster close relationships with students that help them meet educational, professional and personal goals. Drake's diverse student body comes from 42 states and 43 countries.
+Candidate Sentence: Drake graduates currently reside in all 50 states and more than 60 countries around the world. Undergraduate students choose from more than 70 programs of study, can design a personal academic plan, combine majors or create their own major

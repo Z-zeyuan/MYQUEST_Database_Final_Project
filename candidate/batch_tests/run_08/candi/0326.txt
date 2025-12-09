@@ -1,0 +1,8 @@
+university_name
+Candidate Sentence: Morningside College The Basics About Morningside Morningside is a private institution that was founded in 1894. It has a total undergraduate enrollment of 1,239, its setting is suburban, and the campus size is 68 acres.
+
+setting
+Candidate Sentence: Morningside College The Basics About Morningside Morningside is a private institution that was founded in 1894. It has a total undergraduate enrollment of 1,239, its setting is suburban, and the campus size is 68 acres.
+
+rank
+Candidate Sentence: Morningside College The Basics About Morningside Morningside is a private institution that was founded in 1894. It has a total undergraduate enrollment of 1,239, its setting is suburban, and the campus size is 68 acres.

@@ -1,0 +1,7 @@
+university_name
+Candidate Sentence: ?s two oldest programs, Marine Transportation and Marine Engineering, earn two fold credentials: a fully accredited Bachelor of Science degree, and a professional license as Third Mate or Third Assistant Engineer (both unlimited as to waters or vessel size)
+Candidate Sentence: The first graduates of the Marine Safety and Environmental Protection program received the degree in 1995
+
+rank
+Candidate Sentence: ?s two oldest programs, Marine Transportation and Marine Engineering, earn two fold credentials: a fully accredited Bachelor of Science degree, and a professional license as Third Mate or Third Assistant Engineer (both unlimited as to waters or vessel size)
+Candidate Sentence: The first graduates of the Marine Safety and Environmental Protection program received the degree in 1995

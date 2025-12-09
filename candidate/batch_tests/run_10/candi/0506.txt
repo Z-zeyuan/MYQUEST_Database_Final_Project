@@ -1,0 +1,19 @@
+university_name
+Candidate Sentence: Southwest Minnesota State University The Basics About Southwest Minnesota State Southwest Minnesota State is a public institution that was founded in 1963. It has a total undergraduate enrollment of 6,221, its setting is rural, and the campus size is 216 acres.
+Candidate Sentence: It utilizes a semester-based academic calendar. Southwest Minnesota State's ranking in the 2011 edition of Best Colleges is Regional Universities (Midwest), 104.
+
+academic_calendar
+Candidate Sentence: Southwest Minnesota State University The Basics About Southwest Minnesota State Southwest Minnesota State is a public institution that was founded in 1963. It has a total undergraduate enrollment of 6,221, its setting is rural, and the campus size is 216 acres.
+Candidate Sentence: It utilizes a semester-based academic calendar. Southwest Minnesota State's ranking in the 2011 edition of Best Colleges is Regional Universities (Midwest), 104.
+
+campus_size
+Candidate Sentence: Southwest Minnesota State University The Basics About Southwest Minnesota State Southwest Minnesota State is a public institution that was founded in 1963. It has a total undergraduate enrollment of 6,221, its setting is rural, and the campus size is 216 acres.
+Candidate Sentence: It utilizes a semester-based academic calendar. Southwest Minnesota State's ranking in the 2011 edition of Best Colleges is Regional Universities (Midwest), 104.
+
+year_founded
+Candidate Sentence: Southwest Minnesota State University The Basics About Southwest Minnesota State Southwest Minnesota State is a public institution that was founded in 1963. It has a total undergraduate enrollment of 6,221, its setting is rural, and the campus size is 216 acres.
+Candidate Sentence: It utilizes a semester-based academic calendar. Southwest Minnesota State's ranking in the 2011 edition of Best Colleges is Regional Universities (Midwest), 104.
+
+total_undergraduate_enrollment
+Candidate Sentence: Southwest Minnesota State University The Basics About Southwest Minnesota State Southwest Minnesota State is a public institution that was founded in 1963. It has a total undergraduate enrollment of 6,221, its setting is rural, and the campus size is 216 acres.
+Candidate Sentence: It utilizes a semester-based academic calendar. Southwest Minnesota State's ranking in the 2011 edition of Best Colleges is Regional Universities (Midwest), 104.

@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "Georgia Tech", "setting": "college town", "rank": null, "university_data": null, "rural": null}}

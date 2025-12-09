@@ -1,0 +1,15 @@
+university_name
+Candidate Sentence: North Carolina Wesleyan College The Basics About North Carolina Wesleyan North Carolina Wesleyan is a private institution that was founded in 1956. It has a total undergraduate enrollment of 1,449, its setting is suburban, and the campus size is 200 acres.
+Candidate Sentence: The College has a special commitment to the Rocky Mount area and to eastern North Carolina. Through individual faculty, staff, and alumni activity, and through its educational and cultural programs, the College promotes the development of the region
+
+academic_calendar
+Candidate Sentence: North Carolina Wesleyan College The Basics About North Carolina Wesleyan North Carolina Wesleyan is a private institution that was founded in 1956. It has a total undergraduate enrollment of 1,449, its setting is suburban, and the campus size is 200 acres.
+Candidate Sentence: The College has a special commitment to the Rocky Mount area and to eastern North Carolina. Through individual faculty, staff, and alumni activity, and through its educational and cultural programs, the College promotes the development of the region
+
+setting
+Candidate Sentence: North Carolina Wesleyan College The Basics About North Carolina Wesleyan North Carolina Wesleyan is a private institution that was founded in 1956. It has a total undergraduate enrollment of 1,449, its setting is suburban, and the campus size is 200 acres.
+Candidate Sentence: The College has a special commitment to the Rocky Mount area and to eastern North Carolina. Through individual faculty, staff, and alumni activity, and through its educational and cultural programs, the College promotes the development of the region
+
+year_founded
+Candidate Sentence: North Carolina Wesleyan College The Basics About North Carolina Wesleyan North Carolina Wesleyan is a private institution that was founded in 1956. It has a total undergraduate enrollment of 1,449, its setting is suburban, and the campus size is 200 acres.
+Candidate Sentence: The College has a special commitment to the Rocky Mount area and to eastern North Carolina. Through individual faculty, staff, and alumni activity, and through its educational and cultural programs, the College promotes the development of the region

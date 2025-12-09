@@ -1,0 +1,112 @@
+[
+  {
+    "run": 1,
+    "sql_snippet": "SELECT university_name, year_founded, rank FROM university_data WHERE year_founded < 1900 AND rank < 20 AND rank > 10",
+    "description_snippet": "university_name: The name of the university\nyear_founded: The year the university was established\nrank: The university’s ranking position",
+    "result_dir": "./result/batch_tests\\run_01",
+    "candidate_dir": "./candidate/batch_tests\\run_01",
+    "status": "failed",
+    "error": "1 validation error for Content\nparts.0\n  Input should be a valid dictionary or object to extract fields from [type=model_attributes_type, input_value='You are an expert data e... contain ONLY the JSON.', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.12/v/model_attributes_type",
+    "output_path": null,
+    "sampled_data_path": "./result/batch_tests\\run_01\\intermediates\\data.csv"
+  },
+  {
+    "run": 2,
+    "sql_snippet": "SELECT university_name, setting, total_undergraduate_enrollment FROM university_data WHERE setting = 'urban' AND total_undergraduate_enrollment < 2000",
+    "description_snippet": "university_name: The name of the university\nsetting: The geographic environment of the university (urban/rural/suburban)\ntotal_undergraduate_enrollment: The total number of enrolled undergraduate students",
+    "result_dir": "./result/batch_tests\\run_02",
+    "candidate_dir": "./candidate/batch_tests\\run_02",
+    "status": "failed",
+    "error": "1 validation error for Content\nparts.0\n  Input should be a valid dictionary or object to extract fields from [type=model_attributes_type, input_value='You are an expert data e... contain ONLY the JSON.', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.12/v/model_attributes_type",
+    "output_path": null,
+    "sampled_data_path": "./result/batch_tests\\run_02\\intermediates\\data.csv"
+  },
+  {
+    "run": 3,
+    "sql_snippet": "SELECT university_name, year_founded, setting FROM university_data WHERE year_founded >= 1900 AND setting = 'suburban'",
+    "description_snippet": "university_name: The name of the university\nyear_founded: The year the university was founded\nsetting: The geographic environment of the university",
+    "result_dir": "./result/batch_tests\\run_03",
+    "candidate_dir": "./candidate/batch_tests\\run_03",
+    "status": "failed",
+    "error": "1 validation error for Content\nparts.0\n  Input should be a valid dictionary or object to extract fields from [type=model_attributes_type, input_value='You are an expert data e... contain ONLY the JSON.', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.12/v/model_attributes_type",
+    "output_path": null,
+    "sampled_data_path": "./result/batch_tests\\run_03\\intermediates\\data.csv"
+  },
+  {
+    "run": 4,
+    "sql_snippet": "SELECT university_name, rank FROM university_data WHERE rank <= 10 AND rank >= 5",
+    "description_snippet": "university_name: The name of the university\nrank: The ranking position of the university",
+    "result_dir": "./result/batch_tests\\run_04",
+    "candidate_dir": "./candidate/batch_tests\\run_04",
+    "status": "failed",
+    "error": "1 validation error for Content\nparts.0\n  Input should be a valid dictionary or object to extract fields from [type=model_attributes_type, input_value='You are an expert data e... contain ONLY the JSON.', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.12/v/model_attributes_type",
+    "output_path": null,
+    "sampled_data_path": "./result/batch_tests\\run_04\\intermediates\\data.csv"
+  },
+  {
+    "run": 5,
+    "sql_snippet": "SELECT university_name, academic_calendar, setting FROM university_data WHERE academic_calendar = 'quarter-based' AND setting = 'urban' AND year_founded >= 1900",
+    "description_snippet": "university_name: The name of the university\nacademic_calendar: The academic calendar system used by the university\nsetting: The geographic environment of the university\nyear_founded: The year the university was established",
+    "result_dir": "./result/batch_tests\\run_05",
+    "candidate_dir": "./candidate/batch_tests\\run_05",
+    "status": "failed",
+    "error": "1 validation error for Content\nparts.0\n  Input should be a valid dictionary or object to extract fields from [type=model_attributes_type, input_value='You are an expert data e... contain ONLY the JSON.', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.12/v/model_attributes_type",
+    "output_path": null,
+    "sampled_data_path": "./result/batch_tests\\run_05\\intermediates\\data.csv"
+  },
+  {
+    "run": 6,
+    "sql_snippet": "SELECT university_name, academic_calendar, total_undergraduate_enrollment FROM university_data WHERE academic_calendar = 'semester' AND total_undergraduate_enrollment < 2000",
+    "description_snippet": "university_name: The name of the university\nacademic_calendar: The academic calendar system followed by the university\ntotal_undergraduate_enrollment: The number of enrolled undergraduate students",
+    "result_dir": "./result/batch_tests\\run_06",
+    "candidate_dir": "./candidate/batch_tests\\run_06",
+    "status": "failed",
+    "error": "1 validation error for Content\nparts.0\n  Input should be a valid dictionary or object to extract fields from [type=model_attributes_type, input_value='You are an expert data e... contain ONLY the JSON.', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.12/v/model_attributes_type",
+    "output_path": null,
+    "sampled_data_path": "./result/batch_tests\\run_06\\intermediates\\data.csv"
+  },
+  {
+    "run": 7,
+    "sql_snippet": "SELECT university_name, rank, year_founded FROM university_data WHERE rank < 5 AND year_founded >= 1800",
+    "description_snippet": "university_name: The name of the university\nrank: The ranking position of the university\nyear_founded: The year the university was established",
+    "result_dir": "./result/batch_tests\\run_07",
+    "candidate_dir": "./candidate/batch_tests\\run_07",
+    "status": "failed",
+    "error": "1 validation error for Content\nparts.0\n  Input should be a valid dictionary or object to extract fields from [type=model_attributes_type, input_value='You are an expert data e... contain ONLY the JSON.', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.12/v/model_attributes_type",
+    "output_path": null,
+    "sampled_data_path": "./result/batch_tests\\run_07\\intermediates\\data.csv"
+  },
+  {
+    "run": 8,
+    "sql_snippet": "SELECT university_name, setting, rank FROM university_data WHERE setting = 'rural' AND rank <= 10",
+    "description_snippet": "university_name: The name of the university\nsetting: The geographic environment of the university\nrank: The university’s ranking position",
+    "result_dir": "./result/batch_tests\\run_08",
+    "candidate_dir": "./candidate/batch_tests\\run_08",
+    "status": "failed",
+    "error": "1 validation error for Content\nparts.0\n  Input should be a valid dictionary or object to extract fields from [type=model_attributes_type, input_value='You are an expert data e... contain ONLY the JSON.', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.12/v/model_attributes_type",
+    "output_path": null,
+    "sampled_data_path": "./result/batch_tests\\run_08\\intermediates\\data.csv"
+  },
+  {
+    "run": 9,
+    "sql_snippet": "SELECT university_name, setting, year_founded FROM university_data WHERE setting = 'rural' AND year_founded >= 1950",
+    "description_snippet": "university_name: The name of the university\nsetting: The geographic environment of the university\nyear_founded: The year the university was founded",
+    "result_dir": "./result/batch_tests\\run_09",
+    "candidate_dir": "./candidate/batch_tests\\run_09",
+    "status": "failed",
+    "error": "1 validation error for Content\nparts.0\n  Input should be a valid dictionary or object to extract fields from [type=model_attributes_type, input_value='You are an expert data e... contain ONLY the JSON.', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.12/v/model_attributes_type",
+    "output_path": null,
+    "sampled_data_path": "./result/batch_tests\\run_09\\intermediates\\data.csv"
+  },
+  {
+    "run": 10,
+    "sql_snippet": "SELECT university_name, academic_calendar, campus_size FROM university_data WHERE academic_calendar = '4-1-4-based' AND (year_founded < 1900 OR total_undergraduate_enrollment < 2000)",
+    "description_snippet": "university_name: The name of the university\nacademic_calendar: The academic calendar system used by the university\ncampus_size: The physical size or acreage of the campus\nyear_founded: The year the university was established\ntotal_undergraduate_enrollment: The total number of enrolled undergraduate students",
+    "result_dir": "./result/batch_tests\\run_10",
+    "candidate_dir": "./candidate/batch_tests\\run_10",
+    "status": "failed",
+    "error": "1 validation error for Content\nparts.0\n  Input should be a valid dictionary or object to extract fields from [type=model_attributes_type, input_value='You are an expert data e... contain ONLY the JSON.', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.12/v/model_attributes_type",
+    "output_path": null,
+    "sampled_data_path": "./result/batch_tests\\run_10\\intermediates\\data.csv"
+  }
+]

@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "Virginia Commonwealth University", "setting": "urban", "year_founded": 1838, "university_data": null, "rural": null}}

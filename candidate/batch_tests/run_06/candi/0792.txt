@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: Students come from most states in the nation and more than 50 countries. The 50,000 alumni of Valparaiso University are located in all 50 states and abroad.
+Candidate Sentence: It utilizes a semester-based academic calendar. Valparaiso's ranking in the 2011 edition of Best Colleges is Regional Universities (Midwest), 5
+
+academic_calendar
+Candidate Sentence: Students come from most states in the nation and more than 50 countries. The 50,000 alumni of Valparaiso University are located in all 50 states and abroad.
+Candidate Sentence: It utilizes a semester-based academic calendar. Valparaiso's ranking in the 2011 edition of Best Colleges is Regional Universities (Midwest), 5
+
+total_undergraduate_enrollment
+Candidate Sentence: Students come from most states in the nation and more than 50 countries. The 50,000 alumni of Valparaiso University are located in all 50 states and abroad.
+Candidate Sentence: It utilizes a semester-based academic calendar. Valparaiso's ranking in the 2011 edition of Best Colleges is Regional Universities (Midwest), 5

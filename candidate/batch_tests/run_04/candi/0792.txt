@@ -1,0 +1,5 @@
+university_name
+Candidate Sentence: Students come from most states in the nation and more than 50 countries. The 50,000 alumni of Valparaiso University are located in all 50 states and abroad.
+
+rank
+Candidate Sentence: Students come from most states in the nation and more than 50 countries. The 50,000 alumni of Valparaiso University are located in all 50 states and abroad.

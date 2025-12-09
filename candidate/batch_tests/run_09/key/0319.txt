@@ -1,0 +1,8 @@
+[university_name]: Bethel University
+Key sentence 1: Bethel University The Basics About Bethel St Paul
+
+[setting]: 
+Key sentence 1: It has a total undergraduate enrollment of 3,421, its setting is suburban, and the campus size is 247 acres.
+
+[year_founded]: 
+Key sentence 1: Bethel St Paul is a private institution that was founded in 1871.

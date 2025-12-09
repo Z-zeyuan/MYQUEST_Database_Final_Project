@@ -1,0 +1,19 @@
+university_name
+Candidate Sentence: Meaning "House of Health" in Spanish, Casa de Salud is a new wellness clinic for the under served Hispanic community in St
+Candidate Sentence: St. Louis University The Basics About St. Louis University St. Louis University is a private institution that was founded in 1818. It has a total undergraduate enrollment of 8,119, its setting is urban, and the campus size is 235 acres.
+
+academic_calendar
+Candidate Sentence: Meaning "House of Health" in Spanish, Casa de Salud is a new wellness clinic for the under served Hispanic community in St
+Candidate Sentence: St. Louis University The Basics About St. Louis University St. Louis University is a private institution that was founded in 1818. It has a total undergraduate enrollment of 8,119, its setting is urban, and the campus size is 235 acres.
+
+campus_size
+Candidate Sentence: Meaning "House of Health" in Spanish, Casa de Salud is a new wellness clinic for the under served Hispanic community in St
+Candidate Sentence: St. Louis University The Basics About St. Louis University St. Louis University is a private institution that was founded in 1818. It has a total undergraduate enrollment of 8,119, its setting is urban, and the campus size is 235 acres.
+
+year_founded
+Candidate Sentence: Meaning "House of Health" in Spanish, Casa de Salud is a new wellness clinic for the under served Hispanic community in St
+Candidate Sentence: St. Louis University The Basics About St. Louis University St. Louis University is a private institution that was founded in 1818. It has a total undergraduate enrollment of 8,119, its setting is urban, and the campus size is 235 acres.
+
+total_undergraduate_enrollment
+Candidate Sentence: Meaning "House of Health" in Spanish, Casa de Salud is a new wellness clinic for the under served Hispanic community in St
+Candidate Sentence: St. Louis University The Basics About St. Louis University St. Louis University is a private institution that was founded in 1818. It has a total undergraduate enrollment of 8,119, its setting is urban, and the campus size is 235 acres.

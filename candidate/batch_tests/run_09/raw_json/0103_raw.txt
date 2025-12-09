@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "Georgetown University", "setting": "urban", "year_founded": 1789, "university_data": null, "rural": null}}

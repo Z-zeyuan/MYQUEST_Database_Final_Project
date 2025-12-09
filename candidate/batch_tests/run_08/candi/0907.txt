@@ -1,0 +1,8 @@
+university_name
+Candidate Sentence: Catawba College The Basics About Catawba College Catawba College is a private institution that was founded in 1851. It has a total undergraduate enrollment of 1,324, its setting is suburban, and the campus size is 276 acres.
+
+setting
+Candidate Sentence: Catawba College The Basics About Catawba College Catawba College is a private institution that was founded in 1851. It has a total undergraduate enrollment of 1,324, its setting is suburban, and the campus size is 276 acres.
+
+rank
+Candidate Sentence: Catawba College The Basics About Catawba College Catawba College is a private institution that was founded in 1851. It has a total undergraduate enrollment of 1,324, its setting is suburban, and the campus size is 276 acres.

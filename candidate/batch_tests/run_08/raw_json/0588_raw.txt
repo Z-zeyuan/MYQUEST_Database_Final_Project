@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "Briar Cliff University", "setting": "urban", "rank": 29, "university_data": null, "rural": null}}

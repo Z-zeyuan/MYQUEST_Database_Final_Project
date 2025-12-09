@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: It utilizes a 4-1-4-based academic calendar. Tabor College's ranking in the 2011 edition of Best Colleges is Regional Colleges (Midwest), 40.
+Candidate Sentence: Tabor College The Basics About Tabor College Tabor College is a private institution that was founded in 1908. It has a total undergraduate enrollment of 618, its setting is rural, and the campus size is 70 acres.
+
+academic_calendar
+Candidate Sentence: It utilizes a 4-1-4-based academic calendar. Tabor College's ranking in the 2011 edition of Best Colleges is Regional Colleges (Midwest), 40.
+Candidate Sentence: Tabor College The Basics About Tabor College Tabor College is a private institution that was founded in 1908. It has a total undergraduate enrollment of 618, its setting is rural, and the campus size is 70 acres.
+
+total_undergraduate_enrollment
+Candidate Sentence: It utilizes a 4-1-4-based academic calendar. Tabor College's ranking in the 2011 edition of Best Colleges is Regional Colleges (Midwest), 40.
+Candidate Sentence: Tabor College The Basics About Tabor College Tabor College is a private institution that was founded in 1908. It has a total undergraduate enrollment of 618, its setting is rural, and the campus size is 70 acres.

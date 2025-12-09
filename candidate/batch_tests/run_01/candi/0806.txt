@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: Wake Forest University Wake Forest University The Basics About Wake Forest Wake Forest is a private institution that was founded in 1834. It has a total undergraduate enrollment of 4,569, its setting is suburban, and the campus size is 340 acres.
+Candidate Sentence: But it's name is really growing across the country and employers are definitely impressed by it. A lot of the time Wake is thought of as a business/pre-med only school but the liberal arts flourish on campus and we have some of the greatest professors out there.
+
+year_founded
+Candidate Sentence: Wake Forest University Wake Forest University The Basics About Wake Forest Wake Forest is a private institution that was founded in 1834. It has a total undergraduate enrollment of 4,569, its setting is suburban, and the campus size is 340 acres.
+Candidate Sentence: But it's name is really growing across the country and employers are definitely impressed by it. A lot of the time Wake is thought of as a business/pre-med only school but the liberal arts flourish on campus and we have some of the greatest professors out there.
+
+rank
+Candidate Sentence: Wake Forest University Wake Forest University The Basics About Wake Forest Wake Forest is a private institution that was founded in 1834. It has a total undergraduate enrollment of 4,569, its setting is suburban, and the campus size is 340 acres.
+Candidate Sentence: But it's name is really growing across the country and employers are definitely impressed by it. A lot of the time Wake is thought of as a business/pre-med only school but the liberal arts flourish on campus and we have some of the greatest professors out there.

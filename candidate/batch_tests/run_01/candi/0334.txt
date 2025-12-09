@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: Mount Vernon Nazarene University The Basics About Mount Vernon Nazarene University Mount Vernon Nazarene University is a private institution that was founded in 1968. It has a total undergraduate enrollment of 2,074, its setting is rural, and the campus size is 401 acres.
+Candidate Sentence: Mount Vernon Nazarene University's ranking in the 2011 edition of Best Colleges is Regional Colleges (Midwest), 26. Its tuition and fees are $21,330.
+
+year_founded
+Candidate Sentence: Mount Vernon Nazarene University The Basics About Mount Vernon Nazarene University Mount Vernon Nazarene University is a private institution that was founded in 1968. It has a total undergraduate enrollment of 2,074, its setting is rural, and the campus size is 401 acres.
+Candidate Sentence: Mount Vernon Nazarene University's ranking in the 2011 edition of Best Colleges is Regional Colleges (Midwest), 26. Its tuition and fees are $21,330.
+
+rank
+Candidate Sentence: Mount Vernon Nazarene University The Basics About Mount Vernon Nazarene University Mount Vernon Nazarene University is a private institution that was founded in 1968. It has a total undergraduate enrollment of 2,074, its setting is rural, and the campus size is 401 acres.
+Candidate Sentence: Mount Vernon Nazarene University's ranking in the 2011 edition of Best Colleges is Regional Colleges (Midwest), 26. Its tuition and fees are $21,330.

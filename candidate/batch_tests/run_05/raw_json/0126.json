@@ -1,0 +1,12 @@
+{
+  "attributes": {
+    "university_name": "Hamline University",
+    "academic_calendar": "4-1-4-based",
+    "setting": "urban",
+    "university_data": null,
+    "quarter": null,
+    "based": "4-1-4",
+    "urban": true,
+    "year_founded": 1854
+  }
+}

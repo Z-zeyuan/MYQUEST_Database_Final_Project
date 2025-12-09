@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: Syracuse University The Basics About Syracuse University Syracuse University is a private institution that was founded in 1870. It has a total undergraduate enrollment of 13,736, its setting is urban, and the campus size is 200 acres.
+Candidate Sentence: The many options of undergraduate majors and minors, the range of courses available, opportunities to study abroad, internships, the scope of residential living opportunities, and extracurricular activities make Syracuse University attractive to those who value a diverse educational experience. Syracuse is a big school and although the campus may seem overwhelming at first, it gets smaller as you go on.
+
+year_founded
+Candidate Sentence: Syracuse University The Basics About Syracuse University Syracuse University is a private institution that was founded in 1870. It has a total undergraduate enrollment of 13,736, its setting is urban, and the campus size is 200 acres.
+Candidate Sentence: The many options of undergraduate majors and minors, the range of courses available, opportunities to study abroad, internships, the scope of residential living opportunities, and extracurricular activities make Syracuse University attractive to those who value a diverse educational experience. Syracuse is a big school and although the campus may seem overwhelming at first, it gets smaller as you go on.
+
+setting
+Candidate Sentence: Syracuse University The Basics About Syracuse University Syracuse University is a private institution that was founded in 1870. It has a total undergraduate enrollment of 13,736, its setting is urban, and the campus size is 200 acres.
+Candidate Sentence: The many options of undergraduate majors and minors, the range of courses available, opportunities to study abroad, internships, the scope of residential living opportunities, and extracurricular activities make Syracuse University attractive to those who value a diverse educational experience. Syracuse is a big school and although the campus may seem overwhelming at first, it gets smaller as you go on.

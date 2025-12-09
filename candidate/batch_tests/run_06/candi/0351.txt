@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: It utilizes a semester-based academic calendar. North Carolina Wesleyan's ranking in the 2011 edition of Best Colleges is Regional Colleges (South), 49
+Candidate Sentence: It utilizes a semester-based academic calendar. North Carolina Wesleyan's ranking in the 2011 edition of Best Colleges is Regional Colleges (South), 49.
+
+academic_calendar
+Candidate Sentence: It utilizes a semester-based academic calendar. North Carolina Wesleyan's ranking in the 2011 edition of Best Colleges is Regional Colleges (South), 49
+Candidate Sentence: It utilizes a semester-based academic calendar. North Carolina Wesleyan's ranking in the 2011 edition of Best Colleges is Regional Colleges (South), 49.
+
+total_undergraduate_enrollment
+Candidate Sentence: It utilizes a semester-based academic calendar. North Carolina Wesleyan's ranking in the 2011 edition of Best Colleges is Regional Colleges (South), 49
+Candidate Sentence: It utilizes a semester-based academic calendar. North Carolina Wesleyan's ranking in the 2011 edition of Best Colleges is Regional Colleges (South), 49.

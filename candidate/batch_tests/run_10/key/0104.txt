@@ -1,0 +1,14 @@
+[university_name]: George Washington University  
+Key sentence 1: George Washington University is a private institution that was founded in 1821.
+
+[academic_calendar]:   
+Key sentence 1: It utilizes a semester-based academic calendar.
+
+[campus_size]: 43 acres  
+Key sentence 1: It has a total undergraduate enrollment of 10,558, its setting is urban, and the campus size is 43 acres.
+
+[year_founded]: 1821  
+Key sentence 1: George Washington University is a private institution that was founded in 1821.
+
+[total_undergraduate_enrollment]: 10,558  
+Key sentence 1: It has a total undergraduate enrollment of 10,558, its setting is urban, and the campus size is 43 acres.

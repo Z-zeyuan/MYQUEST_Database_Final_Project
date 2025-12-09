@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: Its comprehensive fee is $52,329. Union is a wonderful place; it will help you grow as much as you let it
+Candidate Sentence: Its comprehensive fee is $52,329. Union is a wonderful place; it will help you grow as much as you let it.
+
+rank
+Candidate Sentence: Its comprehensive fee is $52,329. Union is a wonderful place; it will help you grow as much as you let it
+Candidate Sentence: Its comprehensive fee is $52,329. Union is a wonderful place; it will help you grow as much as you let it.
+
+year_founded
+Candidate Sentence: Its comprehensive fee is $52,329. Union is a wonderful place; it will help you grow as much as you let it
+Candidate Sentence: Its comprehensive fee is $52,329. Union is a wonderful place; it will help you grow as much as you let it.

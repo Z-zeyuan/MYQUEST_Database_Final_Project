@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: Wake Forest University Wake Forest University The Basics About Wake Forest Wake Forest is a private institution that was founded in 1834. It has a total undergraduate enrollment of 4,569, its setting is suburban, and the campus size is 340 acres.
+Candidate Sentence: Its tuition and fees are $39,970. Wake's size is just right
+
+rank
+Candidate Sentence: Wake Forest University Wake Forest University The Basics About Wake Forest Wake Forest is a private institution that was founded in 1834. It has a total undergraduate enrollment of 4,569, its setting is suburban, and the campus size is 340 acres.
+Candidate Sentence: Its tuition and fees are $39,970. Wake's size is just right
+
+year_founded
+Candidate Sentence: Wake Forest University Wake Forest University The Basics About Wake Forest Wake Forest is a private institution that was founded in 1834. It has a total undergraduate enrollment of 4,569, its setting is suburban, and the campus size is 340 acres.
+Candidate Sentence: Its tuition and fees are $39,970. Wake's size is just right

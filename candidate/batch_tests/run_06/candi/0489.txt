@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: Southeastern University The Basics About Southeastern University Southeastern University is a private institution that was founded in 1935. It has a total undergraduate enrollment of 2,665, its setting is suburban, and the campus size is 88 acres.
+Candidate Sentence: It utilizes a semester-based academic calendar. Southeastern University's ranking in the 2011 edition of Best Colleges is Regional Colleges (South), 53.
+
+academic_calendar
+Candidate Sentence: Southeastern University The Basics About Southeastern University Southeastern University is a private institution that was founded in 1935. It has a total undergraduate enrollment of 2,665, its setting is suburban, and the campus size is 88 acres.
+Candidate Sentence: It utilizes a semester-based academic calendar. Southeastern University's ranking in the 2011 edition of Best Colleges is Regional Colleges (South), 53.
+
+total_undergraduate_enrollment
+Candidate Sentence: Southeastern University The Basics About Southeastern University Southeastern University is a private institution that was founded in 1935. It has a total undergraduate enrollment of 2,665, its setting is suburban, and the campus size is 88 acres.
+Candidate Sentence: It utilizes a semester-based academic calendar. Southeastern University's ranking in the 2011 edition of Best Colleges is Regional Colleges (South), 53.

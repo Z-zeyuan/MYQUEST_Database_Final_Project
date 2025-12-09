@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: University of California--Davis The Basics About UC Davis UC Davis is a public institution that was founded in 1905. It has a total undergraduate enrollment of 24,655, its setting is urban, and the campus size is 5,200 acres.
+Candidate Sentence: Whether it's Students for Justice in Palestine holding a Die In on campus, or MEChA working to organize the annual May 1st International Workers Solidarity Day events, to lectures on what it's like to be a Jew in America today, to addressing the growing self-identifying Mixed ethnicity group, our students are on it
+
+year_founded
+Candidate Sentence: University of California--Davis The Basics About UC Davis UC Davis is a public institution that was founded in 1905. It has a total undergraduate enrollment of 24,655, its setting is urban, and the campus size is 5,200 acres.
+Candidate Sentence: Whether it's Students for Justice in Palestine holding a Die In on campus, or MEChA working to organize the annual May 1st International Workers Solidarity Day events, to lectures on what it's like to be a Jew in America today, to addressing the growing self-identifying Mixed ethnicity group, our students are on it
+
+setting
+Candidate Sentence: University of California--Davis The Basics About UC Davis UC Davis is a public institution that was founded in 1905. It has a total undergraduate enrollment of 24,655, its setting is urban, and the campus size is 5,200 acres.
+Candidate Sentence: Whether it's Students for Justice in Palestine holding a Die In on campus, or MEChA working to organize the annual May 1st International Workers Solidarity Day events, to lectures on what it's like to be a Jew in America today, to addressing the growing self-identifying Mixed ethnicity group, our students are on it

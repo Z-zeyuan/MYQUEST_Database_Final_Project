@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: Virginia Union University Virginia Union University The Basics About Virginia Union University Virginia Union University is a private institution that was founded in 1865. It has a total undergraduate enrollment of 1,307, its setting is urban, and the campus size is 100 acres.
+Candidate Sentence: Virginia Union University develops scholars, leaders, and lifelong learners who attain their maximum potential to become contributing members of a global society. Seeking to empower students, the University provides dynamic academic and support programs that help students develop strong moral values that assist in building a foundation for success
+
+year_founded
+Candidate Sentence: Virginia Union University Virginia Union University The Basics About Virginia Union University Virginia Union University is a private institution that was founded in 1865. It has a total undergraduate enrollment of 1,307, its setting is urban, and the campus size is 100 acres.
+Candidate Sentence: Virginia Union University develops scholars, leaders, and lifelong learners who attain their maximum potential to become contributing members of a global society. Seeking to empower students, the University provides dynamic academic and support programs that help students develop strong moral values that assist in building a foundation for success
+
+rank
+Candidate Sentence: Virginia Union University Virginia Union University The Basics About Virginia Union University Virginia Union University is a private institution that was founded in 1865. It has a total undergraduate enrollment of 1,307, its setting is urban, and the campus size is 100 acres.
+Candidate Sentence: Virginia Union University develops scholars, leaders, and lifelong learners who attain their maximum potential to become contributing members of a global society. Seeking to empower students, the University provides dynamic academic and support programs that help students develop strong moral values that assist in building a foundation for success

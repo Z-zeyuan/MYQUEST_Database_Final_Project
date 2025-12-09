@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: It utilizes a semester-based academic calendar. New England College's ranking in the 2011 edition of Best Colleges is Regional Colleges (North), 31.
+Candidate Sentence: New England College's ranking in the 2011 edition of Best Colleges is Regional Colleges (North), 31. Its tuition and fees are $29,054.
+
+rank
+Candidate Sentence: It utilizes a semester-based academic calendar. New England College's ranking in the 2011 edition of Best Colleges is Regional Colleges (North), 31.
+Candidate Sentence: New England College's ranking in the 2011 edition of Best Colleges is Regional Colleges (North), 31. Its tuition and fees are $29,054.
+
+year_founded
+Candidate Sentence: It utilizes a semester-based academic calendar. New England College's ranking in the 2011 edition of Best Colleges is Regional Colleges (North), 31.
+Candidate Sentence: New England College's ranking in the 2011 edition of Best Colleges is Regional Colleges (North), 31. Its tuition and fees are $29,054.

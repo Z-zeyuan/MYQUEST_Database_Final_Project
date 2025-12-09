@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: Our alums have piloted the Space Shuttle, served on the Cabinet of the President of the United States, and served as America?? ?s chief representatives in foreign countries as ambassadors and diplomats.
+Candidate Sentence: It utilizes a semester-based academic calendar. CSU Fresno's ranking in the 2011 edition of Best Colleges is Regional Universities (West), 44
+
+academic_calendar
+Candidate Sentence: Our alums have piloted the Space Shuttle, served on the Cabinet of the President of the United States, and served as America?? ?s chief representatives in foreign countries as ambassadors and diplomats.
+Candidate Sentence: It utilizes a semester-based academic calendar. CSU Fresno's ranking in the 2011 edition of Best Colleges is Regional Universities (West), 44
+
+total_undergraduate_enrollment
+Candidate Sentence: Our alums have piloted the Space Shuttle, served on the Cabinet of the President of the United States, and served as America?? ?s chief representatives in foreign countries as ambassadors and diplomats.
+Candidate Sentence: It utilizes a semester-based academic calendar. CSU Fresno's ranking in the 2011 edition of Best Colleges is Regional Universities (West), 44

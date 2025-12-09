@@ -1,0 +1,15 @@
+university_name
+Candidate Sentence: Lewis University The Basics About Lewis University Lewis University is a private institution that was founded in 1932. It has a total undergraduate enrollment of 4,079, its setting is suburban, and the campus size is 135 acres.
+Candidate Sentence: It utilizes a semester-based academic calendar. Lewis University's ranking in the 2011 edition of Best Colleges is Regional Universities (Midwest), 43.
+
+academic_calendar
+Candidate Sentence: Lewis University The Basics About Lewis University Lewis University is a private institution that was founded in 1932. It has a total undergraduate enrollment of 4,079, its setting is suburban, and the campus size is 135 acres.
+Candidate Sentence: It utilizes a semester-based academic calendar. Lewis University's ranking in the 2011 edition of Best Colleges is Regional Universities (Midwest), 43.
+
+setting
+Candidate Sentence: Lewis University The Basics About Lewis University Lewis University is a private institution that was founded in 1932. It has a total undergraduate enrollment of 4,079, its setting is suburban, and the campus size is 135 acres.
+Candidate Sentence: It utilizes a semester-based academic calendar. Lewis University's ranking in the 2011 edition of Best Colleges is Regional Universities (Midwest), 43.
+
+year_founded
+Candidate Sentence: Lewis University The Basics About Lewis University Lewis University is a private institution that was founded in 1932. It has a total undergraduate enrollment of 4,079, its setting is suburban, and the campus size is 135 acres.
+Candidate Sentence: It utilizes a semester-based academic calendar. Lewis University's ranking in the 2011 edition of Best Colleges is Regional Universities (Midwest), 43.

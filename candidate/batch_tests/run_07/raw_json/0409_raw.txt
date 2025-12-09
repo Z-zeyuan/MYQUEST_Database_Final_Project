@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "Piedmont College", "rank": 69, "year_founded": 1897, "university_data": "Piedmont College is a private institution with a total undergraduate enrollment of 1,268, its setting is rural, and the campus size is 300 acres. It utilizes a semester-based academic calendar. Tuition and fees are $18,000."}}

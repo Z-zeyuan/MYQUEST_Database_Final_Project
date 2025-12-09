@@ -1,0 +1,15 @@
+university_name
+Candidate Sentence: Barnard College The Basics About Barnard College Barnard College is a private institution that was founded in 1889. It has a total undergraduate enrollment of 2,417, its setting is urban, and the campus size is 4 acres.
+Candidate Sentence: It utilizes a semester-based academic calendar. Barnard College's ranking in the 2011 edition of Best Colleges is National Liberal Arts Colleges, 26.
+
+academic_calendar
+Candidate Sentence: Barnard College The Basics About Barnard College Barnard College is a private institution that was founded in 1889. It has a total undergraduate enrollment of 2,417, its setting is urban, and the campus size is 4 acres.
+Candidate Sentence: It utilizes a semester-based academic calendar. Barnard College's ranking in the 2011 edition of Best Colleges is National Liberal Arts Colleges, 26.
+
+setting
+Candidate Sentence: Barnard College The Basics About Barnard College Barnard College is a private institution that was founded in 1889. It has a total undergraduate enrollment of 2,417, its setting is urban, and the campus size is 4 acres.
+Candidate Sentence: It utilizes a semester-based academic calendar. Barnard College's ranking in the 2011 edition of Best Colleges is National Liberal Arts Colleges, 26.
+
+year_founded
+Candidate Sentence: Barnard College The Basics About Barnard College Barnard College is a private institution that was founded in 1889. It has a total undergraduate enrollment of 2,417, its setting is urban, and the campus size is 4 acres.
+Candidate Sentence: It utilizes a semester-based academic calendar. Barnard College's ranking in the 2011 edition of Best Colleges is National Liberal Arts Colleges, 26.

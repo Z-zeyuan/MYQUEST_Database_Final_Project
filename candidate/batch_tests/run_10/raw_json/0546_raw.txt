@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "St. Norbert College", "academic_calendar": "semester-based", "campus_size": 93, "university_data": null, "based": null, "year_founded": 1898, "total_undergraduate_enrollment": 2113}}

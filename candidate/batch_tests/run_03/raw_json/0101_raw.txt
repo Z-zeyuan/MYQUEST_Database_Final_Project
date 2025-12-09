@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "George Mason University", "year_founded": 1972, "setting": "suburban", "university_data": null, "suburban": null}}

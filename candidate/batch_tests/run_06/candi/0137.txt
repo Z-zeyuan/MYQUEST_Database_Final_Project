@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: It utilizes a 4-1-4-based academic calendar. Hastings's ranking in the 2011 edition of Best Colleges is National Liberal Arts Colleges, 174.
+Candidate Sentence: Hastings College The Basics About Hastings Hastings is a private institution that was founded in 1882. It has a total undergraduate enrollment of 1,104, its setting is suburban, and the campus size is 109 acres.
+
+academic_calendar
+Candidate Sentence: It utilizes a 4-1-4-based academic calendar. Hastings's ranking in the 2011 edition of Best Colleges is National Liberal Arts Colleges, 174.
+Candidate Sentence: Hastings College The Basics About Hastings Hastings is a private institution that was founded in 1882. It has a total undergraduate enrollment of 1,104, its setting is suburban, and the campus size is 109 acres.
+
+total_undergraduate_enrollment
+Candidate Sentence: It utilizes a 4-1-4-based academic calendar. Hastings's ranking in the 2011 edition of Best Colleges is National Liberal Arts Colleges, 174.
+Candidate Sentence: Hastings College The Basics About Hastings Hastings is a private institution that was founded in 1882. It has a total undergraduate enrollment of 1,104, its setting is suburban, and the campus size is 109 acres.

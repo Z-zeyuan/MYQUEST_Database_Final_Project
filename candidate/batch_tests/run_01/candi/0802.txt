@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: Blacksburg is DEFINITELY a college down
+Candidate Sentence: At one point, the Dave Matthews Band broke into a cover song, and without any prompting, the ENTIRE STADIUM began singing the one hook of the song over and over... "Dont' worry about a thing, 'cause every little thing is gonna be alright." The band eventually just completely stopped playing and stared in awe at the whole stadium singing and waving their hands.
+
+year_founded
+Candidate Sentence: Blacksburg is DEFINITELY a college down
+Candidate Sentence: At one point, the Dave Matthews Band broke into a cover song, and without any prompting, the ENTIRE STADIUM began singing the one hook of the song over and over... "Dont' worry about a thing, 'cause every little thing is gonna be alright." The band eventually just completely stopped playing and stared in awe at the whole stadium singing and waving their hands.
+
+rank
+Candidate Sentence: Blacksburg is DEFINITELY a college down
+Candidate Sentence: At one point, the Dave Matthews Band broke into a cover song, and without any prompting, the ENTIRE STADIUM began singing the one hook of the song over and over... "Dont' worry about a thing, 'cause every little thing is gonna be alright." The band eventually just completely stopped playing and stared in awe at the whole stadium singing and waving their hands.

@@ -1,0 +1,8 @@
+[university_name]: [North Dakota State University]  
+Key sentence 1: North Dakota State University The Basics About North Dakota State
+
+[setting]:   
+Key sentence 1: It has a total undergraduate enrollment of 11,733, its setting is urban, and the campus size is 258 acres.
+
+[rank]:   
+Key sentence 1: North Dakota State's ranking in the 2011 edition of Best Colleges is National Universities, 191.

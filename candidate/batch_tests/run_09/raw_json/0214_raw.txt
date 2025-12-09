@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "Lewis University", "setting": "suburban", "year_founded": 1932, "university_data": null, "rural": null}}

@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: University of California--Davis The Basics About UC Davis UC Davis is a public institution that was founded in 1905. It has a total undergraduate enrollment of 24,655, its setting is urban, and the campus size is 5,200 acres.
+Candidate Sentence: It utilizes a quarter-based academic calendar. UC Davis's ranking in the 2011 edition of Best Colleges is National Universities, 39
+
+rank
+Candidate Sentence: University of California--Davis The Basics About UC Davis UC Davis is a public institution that was founded in 1905. It has a total undergraduate enrollment of 24,655, its setting is urban, and the campus size is 5,200 acres.
+Candidate Sentence: It utilizes a quarter-based academic calendar. UC Davis's ranking in the 2011 edition of Best Colleges is National Universities, 39
+
+year_founded
+Candidate Sentence: University of California--Davis The Basics About UC Davis UC Davis is a public institution that was founded in 1905. It has a total undergraduate enrollment of 24,655, its setting is urban, and the campus size is 5,200 acres.
+Candidate Sentence: It utilizes a quarter-based academic calendar. UC Davis's ranking in the 2011 edition of Best Colleges is National Universities, 39

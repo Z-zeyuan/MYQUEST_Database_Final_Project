@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: Knox College The Basics About Knox College Knox College is a private institution that was founded in 1837. It has a total undergraduate enrollment of 1,407, its setting is urban, and the campus size is 82 acres.
+Candidate Sentence: Both faculty and students have been debating the issue for a while now, and it is still an ongoing discussion. While Greek life on the Knox campus is profoundly different from the stereotypical Greek system of a large university, some people don't think it's positive effects on the student body outweigh what they see as negative effects, so a lot of research is being done on what the Greek system does and does not do to make Knox a great place to get an education
+
+setting
+Candidate Sentence: Knox College The Basics About Knox College Knox College is a private institution that was founded in 1837. It has a total undergraduate enrollment of 1,407, its setting is urban, and the campus size is 82 acres.
+Candidate Sentence: Both faculty and students have been debating the issue for a while now, and it is still an ongoing discussion. While Greek life on the Knox campus is profoundly different from the stereotypical Greek system of a large university, some people don't think it's positive effects on the student body outweigh what they see as negative effects, so a lot of research is being done on what the Greek system does and does not do to make Knox a great place to get an education
+
+year_founded
+Candidate Sentence: Knox College The Basics About Knox College Knox College is a private institution that was founded in 1837. It has a total undergraduate enrollment of 1,407, its setting is urban, and the campus size is 82 acres.
+Candidate Sentence: Both faculty and students have been debating the issue for a while now, and it is still an ongoing discussion. While Greek life on the Knox campus is profoundly different from the stereotypical Greek system of a large university, some people don't think it's positive effects on the student body outweigh what they see as negative effects, so a lot of research is being done on what the Greek system does and does not do to make Knox a great place to get an education

@@ -1,0 +1,15 @@
+university_name
+Candidate Sentence: Barton College The Basics About Barton College Barton College is a private institution that was founded in 1902. It has a total undergraduate enrollment of 1,150, its setting is urban, and the campus size is 76 acres.
+Candidate Sentence: It utilizes a 4-1-4-based academic calendar. Barton College's ranking in the 2011 edition of Best Colleges is Regional Colleges (South), 42.
+
+academic_calendar
+Candidate Sentence: Barton College The Basics About Barton College Barton College is a private institution that was founded in 1902. It has a total undergraduate enrollment of 1,150, its setting is urban, and the campus size is 76 acres.
+Candidate Sentence: It utilizes a 4-1-4-based academic calendar. Barton College's ranking in the 2011 edition of Best Colleges is Regional Colleges (South), 42.
+
+setting
+Candidate Sentence: Barton College The Basics About Barton College Barton College is a private institution that was founded in 1902. It has a total undergraduate enrollment of 1,150, its setting is urban, and the campus size is 76 acres.
+Candidate Sentence: It utilizes a 4-1-4-based academic calendar. Barton College's ranking in the 2011 edition of Best Colleges is Regional Colleges (South), 42.
+
+year_founded
+Candidate Sentence: Barton College The Basics About Barton College Barton College is a private institution that was founded in 1902. It has a total undergraduate enrollment of 1,150, its setting is urban, and the campus size is 76 acres.
+Candidate Sentence: It utilizes a 4-1-4-based academic calendar. Barton College's ranking in the 2011 edition of Best Colleges is Regional Colleges (South), 42.

@@ -1,0 +1,5 @@
+university_name
+Candidate Sentence: High Point University The Basics About High Point University High Point University is a private institution that was founded in 1924. It has a total undergraduate enrollment of 3,277, its setting is suburban, and the campus size is 210 acres.
+
+rank
+Candidate Sentence: High Point University The Basics About High Point University High Point University is a private institution that was founded in 1924. It has a total undergraduate enrollment of 3,277, its setting is suburban, and the campus size is 210 acres.

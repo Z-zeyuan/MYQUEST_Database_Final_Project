@@ -1,0 +1,19 @@
+university_name
+Candidate Sentence: Crown College The Basics About Crown College Crown College is a private institution that was founded in 1916. It has a total undergraduate enrollment of 1,061, its setting is rural, and the campus size is 215 acres.
+Candidate Sentence: Crown also has a strong sense of community between faculty, students and staff, with a genuine love for each other. Crown is not a large college, yet its faculty and staff provide a high-quality education and service-oriented mentality that puts the student first.
+
+academic_calendar
+Candidate Sentence: Crown College The Basics About Crown College Crown College is a private institution that was founded in 1916. It has a total undergraduate enrollment of 1,061, its setting is rural, and the campus size is 215 acres.
+Candidate Sentence: Crown also has a strong sense of community between faculty, students and staff, with a genuine love for each other. Crown is not a large college, yet its faculty and staff provide a high-quality education and service-oriented mentality that puts the student first.
+
+campus_size
+Candidate Sentence: Crown College The Basics About Crown College Crown College is a private institution that was founded in 1916. It has a total undergraduate enrollment of 1,061, its setting is rural, and the campus size is 215 acres.
+Candidate Sentence: Crown also has a strong sense of community between faculty, students and staff, with a genuine love for each other. Crown is not a large college, yet its faculty and staff provide a high-quality education and service-oriented mentality that puts the student first.
+
+year_founded
+Candidate Sentence: Crown College The Basics About Crown College Crown College is a private institution that was founded in 1916. It has a total undergraduate enrollment of 1,061, its setting is rural, and the campus size is 215 acres.
+Candidate Sentence: Crown also has a strong sense of community between faculty, students and staff, with a genuine love for each other. Crown is not a large college, yet its faculty and staff provide a high-quality education and service-oriented mentality that puts the student first.
+
+total_undergraduate_enrollment
+Candidate Sentence: Crown College The Basics About Crown College Crown College is a private institution that was founded in 1916. It has a total undergraduate enrollment of 1,061, its setting is rural, and the campus size is 215 acres.
+Candidate Sentence: Crown also has a strong sense of community between faculty, students and staff, with a genuine love for each other. Crown is not a large college, yet its faculty and staff provide a high-quality education and service-oriented mentality that puts the student first.

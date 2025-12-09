@@ -1,0 +1,1 @@
+{"attributes": {"university_name": null, "year_founded": 1906, "rank": null, "university_data": null}}

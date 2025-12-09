@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: Montana Tech of the University of Montana Montana Tech of the University of Montana The Basics About Montana Tech Montana Tech is a public institution that was founded in 1893. It has a total undergraduate enrollment of 2,560, its setting is urban, and the campus size is 108 acres.
+Candidate Sentence: It utilizes a semester-based academic calendar. Montana Tech's ranking in the 2011 edition of Best Colleges is Regional Colleges (West), 10
+
+academic_calendar
+Candidate Sentence: Montana Tech of the University of Montana Montana Tech of the University of Montana The Basics About Montana Tech Montana Tech is a public institution that was founded in 1893. It has a total undergraduate enrollment of 2,560, its setting is urban, and the campus size is 108 acres.
+Candidate Sentence: It utilizes a semester-based academic calendar. Montana Tech's ranking in the 2011 edition of Best Colleges is Regional Colleges (West), 10
+
+total_undergraduate_enrollment
+Candidate Sentence: Montana Tech of the University of Montana Montana Tech of the University of Montana The Basics About Montana Tech Montana Tech is a public institution that was founded in 1893. It has a total undergraduate enrollment of 2,560, its setting is urban, and the campus size is 108 acres.
+Candidate Sentence: It utilizes a semester-based academic calendar. Montana Tech's ranking in the 2011 edition of Best Colleges is Regional Colleges (West), 10

@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: Jamestown College The Basics About Jamestown College Jamestown College is a private institution that was founded in 1884. It has a total undergraduate enrollment of 1,010, its setting is urban, and the campus size is 110 acres.
+Candidate Sentence: Copyright © 2011 U.S. News & World Report, L.P. All rights reserved. Use of this Web site constitutes acceptance of our Terms and Conditions of Use and Privacy Policy.
+
+setting
+Candidate Sentence: Jamestown College The Basics About Jamestown College Jamestown College is a private institution that was founded in 1884. It has a total undergraduate enrollment of 1,010, its setting is urban, and the campus size is 110 acres.
+Candidate Sentence: Copyright © 2011 U.S. News & World Report, L.P. All rights reserved. Use of this Web site constitutes acceptance of our Terms and Conditions of Use and Privacy Policy.
+
+rank
+Candidate Sentence: Jamestown College The Basics About Jamestown College Jamestown College is a private institution that was founded in 1884. It has a total undergraduate enrollment of 1,010, its setting is urban, and the campus size is 110 acres.
+Candidate Sentence: Copyright © 2011 U.S. News & World Report, L.P. All rights reserved. Use of this Web site constitutes acceptance of our Terms and Conditions of Use and Privacy Policy.

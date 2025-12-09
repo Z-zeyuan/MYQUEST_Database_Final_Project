@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: University of Science and Arts of Oklahoma The Basics About University of Science and Arts University of Science and Arts is a public institution that was founded in 1908. It has a total undergraduate enrollment of 1,087, its setting is rural, and the campus size is 75 acres.
+Candidate Sentence: It utilizes a trimester-based academic calendar. University of Science and Arts's ranking in the 2011 edition of Best Colleges is Regional Colleges (West), 14.
+
+academic_calendar
+Candidate Sentence: University of Science and Arts of Oklahoma The Basics About University of Science and Arts University of Science and Arts is a public institution that was founded in 1908. It has a total undergraduate enrollment of 1,087, its setting is rural, and the campus size is 75 acres.
+Candidate Sentence: It utilizes a trimester-based academic calendar. University of Science and Arts's ranking in the 2011 edition of Best Colleges is Regional Colleges (West), 14.
+
+total_undergraduate_enrollment
+Candidate Sentence: University of Science and Arts of Oklahoma The Basics About University of Science and Arts University of Science and Arts is a public institution that was founded in 1908. It has a total undergraduate enrollment of 1,087, its setting is rural, and the campus size is 75 acres.
+Candidate Sentence: It utilizes a trimester-based academic calendar. University of Science and Arts's ranking in the 2011 edition of Best Colleges is Regional Colleges (West), 14.

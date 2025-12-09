@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "Lewis University", "year_founded": 1932, "rank": 43, "university_data": "Lewis University is a private institution. It has a total undergraduate enrollment of 4,079, its setting is suburban, and the campus size is 135 acres. It utilizes a semester-based academic calendar. Its tuition and fees are $23,780."}}

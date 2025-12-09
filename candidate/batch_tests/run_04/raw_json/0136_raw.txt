@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "Harvey Mudd College", "rank": 18, "university_data": "Harvey Mudd College is a private institution that was founded in 1955. It has a total undergraduate enrollment of 757, its setting is suburban, and the campus size is 33 acres. It utilizes a semester-based academic calendar."}}

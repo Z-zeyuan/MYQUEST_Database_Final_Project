@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "Lawrence", "academic_calendar": null, "setting": "residential", "university_data": null, "quarter": null, "based": null, "urban": "Appleton, Wisconsin", "year_founded": null}}

@@ -1,0 +1,15 @@
+university_name
+Candidate Sentence: Concordia University Chicago Concordia University Chicago The Basics About Concordia River Forest Concordia River Forest is a private institution that was founded in 1864. It has a total undergraduate enrollment of 1,270, its setting is suburban, and the campus size is 40 acres.
+Candidate Sentence: It utilizes a semester-based academic calendar. Concordia River Forest's ranking in the 2011 edition of Best Colleges is Regional Universities (Midwest), 92.
+
+academic_calendar
+Candidate Sentence: Concordia University Chicago Concordia University Chicago The Basics About Concordia River Forest Concordia River Forest is a private institution that was founded in 1864. It has a total undergraduate enrollment of 1,270, its setting is suburban, and the campus size is 40 acres.
+Candidate Sentence: It utilizes a semester-based academic calendar. Concordia River Forest's ranking in the 2011 edition of Best Colleges is Regional Universities (Midwest), 92.
+
+setting
+Candidate Sentence: Concordia University Chicago Concordia University Chicago The Basics About Concordia River Forest Concordia River Forest is a private institution that was founded in 1864. It has a total undergraduate enrollment of 1,270, its setting is suburban, and the campus size is 40 acres.
+Candidate Sentence: It utilizes a semester-based academic calendar. Concordia River Forest's ranking in the 2011 edition of Best Colleges is Regional Universities (Midwest), 92.
+
+year_founded
+Candidate Sentence: Concordia University Chicago Concordia University Chicago The Basics About Concordia River Forest Concordia River Forest is a private institution that was founded in 1864. It has a total undergraduate enrollment of 1,270, its setting is suburban, and the campus size is 40 acres.
+Candidate Sentence: It utilizes a semester-based academic calendar. Concordia River Forest's ranking in the 2011 edition of Best Colleges is Regional Universities (Midwest), 92.

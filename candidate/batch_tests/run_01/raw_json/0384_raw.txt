@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "Oklahoma Baptist University", "year_founded": 1910, "rank": 2, "university_data": {"total_undergraduate_enrollment": 1714, "setting": "urban", "campus_size_acres": 200, "academic_calendar": "4-1-4-based", "ranking_category": "Regional Colleges (West)", "ranking_year": 2011, "tuition_and_fees": 18670}}}

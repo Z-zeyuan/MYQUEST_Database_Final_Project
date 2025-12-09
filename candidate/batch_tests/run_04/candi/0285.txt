@@ -1,0 +1,7 @@
+university_name
+Candidate Sentence: Missouri Southern State University The Basics About Missouri Southern Missouri Southern is a public institution that was founded in 1937. It has a total undergraduate enrollment of 5,639, its setting is suburban, and the campus size is 365 acres.
+Candidate Sentence: Its in-state tuition and fees are $5,116; out-of-state tuition and fees are $9,406. The University's primary goal is to offer a baccalaureate program that fosters the total education of each student
+
+rank
+Candidate Sentence: Missouri Southern State University The Basics About Missouri Southern Missouri Southern is a public institution that was founded in 1937. It has a total undergraduate enrollment of 5,639, its setting is suburban, and the campus size is 365 acres.
+Candidate Sentence: Its in-state tuition and fees are $5,116; out-of-state tuition and fees are $9,406. The University's primary goal is to offer a baccalaureate program that fosters the total education of each student

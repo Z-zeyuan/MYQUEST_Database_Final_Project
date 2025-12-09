@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: Honestly, with my schedule this semester, I spend a lot of time in class. And when it's cold, its rare to see people outside in huge numbers.
+Candidate Sentence: When I tell people I go to William and Mary they usually say "good job" or they look excited and tell me they know someone, cousin, friend, whoever, who went there who I should talk to. Honestly, with my schedule this semester, I spend a lot of time in class
+
+academic_calendar
+Candidate Sentence: Honestly, with my schedule this semester, I spend a lot of time in class. And when it's cold, its rare to see people outside in huge numbers.
+Candidate Sentence: When I tell people I go to William and Mary they usually say "good job" or they look excited and tell me they know someone, cousin, friend, whoever, who went there who I should talk to. Honestly, with my schedule this semester, I spend a lot of time in class
+
+total_undergraduate_enrollment
+Candidate Sentence: Honestly, with my schedule this semester, I spend a lot of time in class. And when it's cold, its rare to see people outside in huge numbers.
+Candidate Sentence: When I tell people I go to William and Mary they usually say "good job" or they look excited and tell me they know someone, cousin, friend, whoever, who went there who I should talk to. Honestly, with my schedule this semester, I spend a lot of time in class

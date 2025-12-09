@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "Southeastern University", "year_founded": 1935, "rank": 53, "university_data": "Southeastern University is a private institution with a total undergraduate enrollment of 2,665, its setting is suburban, and the campus size is 88 acres. It utilizes a semester-based academic calendar. Tuition and fees are $16,430."}}

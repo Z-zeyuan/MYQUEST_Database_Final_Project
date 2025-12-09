@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "California State University--Fullerton", "setting": "urban", "total_undergraduate_enrollment": 30737, "university_data": null, "urban": null}}

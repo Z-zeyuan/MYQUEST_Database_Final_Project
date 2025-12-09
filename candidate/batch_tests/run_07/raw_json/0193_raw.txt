@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "Knox College", "rank": 75, "year_founded": 1837, "university_data": {"total_undergraduate_enrollment": 1407, "setting": "urban", "campus_size_acres": 82, "academic_calendar": "trimester-based", "ranking_edition_year": 2011, "ranking_category": "National Liberal Arts Colleges", "tuition_and_fees": 33024}}}

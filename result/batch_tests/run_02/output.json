@@ -1,0 +1,26 @@
+(                          file  ... urban
+0                         0031  ...  None
+1                         0046  ...  None
+2                         0072  ...  None
+3                         0092  ...  None
+4                         0101  ...  None
+..                         ...  ...   ...
+86                     Atlanta  ...  None
+87                     Thunder  ...  None
+88  Thunderbirds_(_TV_series_)  ...  None
+89                     Toronto  ...  None
+90             Track_and_field  ...  None
+
+[91 rows x 6 columns],                          university_name  ... total_undergraduate_enrollment
+0                     Hamline University  ...                         1921.0
+1                           Knox College  ...                         1407.0
+2                     Macalester College  ...                         1996.0
+3            Oklahoma Baptist University  ...                         1714.0
+4  Santa Fe University of Art and Design  ...                          195.0
+5                 Briar Cliff University  ...                         1079.0
+6              Virginia Union University  ...                         1307.0
+7           College of Mount St. Vincent  ...                         1555.0
+8                    Columbia College SC  ...                         1189.0
+9                       Converse College  ...                          729.0
+
+[10 rows x 3 columns])

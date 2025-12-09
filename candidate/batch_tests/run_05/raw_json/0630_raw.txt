@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "Union University", "academic_calendar": "4-1-4-based", "setting": "urban", "university_data": null, "quarter": null, "based": null, "urban": null, "year_founded": 1823}}

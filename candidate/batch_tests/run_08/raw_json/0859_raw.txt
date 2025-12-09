@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "California State University--Fresno", "setting": "urban", "rank": 44, "university_data": null, "rural": null}}

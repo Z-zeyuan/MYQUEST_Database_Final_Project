@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "University of California--Davis", "academic_calendar": "quarter-based", "setting": "urban", "university_data": null, "quarter": null, "based": null, "urban": null, "year_founded": 1905}}

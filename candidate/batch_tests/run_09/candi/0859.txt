@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: Our alums have piloted the Space Shuttle, served on the Cabinet of the President of the United States, and served as America?? ?s chief representatives in foreign countries as ambassadors and diplomats.
+Candidate Sentence: California State University--Fresno California State University--Fresno The Basics About CSU Fresno CSU Fresno is a public institution that was founded in 1911. It has a total undergraduate enrollment of 18,216, its setting is urban, and the campus size is 327 acres.
+
+setting
+Candidate Sentence: Our alums have piloted the Space Shuttle, served on the Cabinet of the President of the United States, and served as America?? ?s chief representatives in foreign countries as ambassadors and diplomats.
+Candidate Sentence: California State University--Fresno California State University--Fresno The Basics About CSU Fresno CSU Fresno is a public institution that was founded in 1911. It has a total undergraduate enrollment of 18,216, its setting is urban, and the campus size is 327 acres.
+
+year_founded
+Candidate Sentence: Our alums have piloted the Space Shuttle, served on the Cabinet of the President of the United States, and served as America?? ?s chief representatives in foreign countries as ambassadors and diplomats.
+Candidate Sentence: California State University--Fresno California State University--Fresno The Basics About CSU Fresno CSU Fresno is a public institution that was founded in 1911. It has a total undergraduate enrollment of 18,216, its setting is urban, and the campus size is 327 acres.

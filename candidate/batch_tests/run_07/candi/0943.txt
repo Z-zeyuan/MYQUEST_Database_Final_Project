@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: It utilizes a semester-based academic calendar. Mount St
+Candidate Sentence: College of Mount St. Vincent - Best College - Education - US News Home > Education > Best College > College of Mount St. Vincent College of Mount St. Vincent The Basics About Mount St. Vincent College Mount St. Vincent College is a private institution that was founded in 1847. It has a total undergraduate enrollment of 1,555, its setting is urban, and the campus size is 70 acres.
+
+rank
+Candidate Sentence: It utilizes a semester-based academic calendar. Mount St
+Candidate Sentence: College of Mount St. Vincent - Best College - Education - US News Home > Education > Best College > College of Mount St. Vincent College of Mount St. Vincent The Basics About Mount St. Vincent College Mount St. Vincent College is a private institution that was founded in 1847. It has a total undergraduate enrollment of 1,555, its setting is urban, and the campus size is 70 acres.
+
+year_founded
+Candidate Sentence: It utilizes a semester-based academic calendar. Mount St
+Candidate Sentence: College of Mount St. Vincent - Best College - Education - US News Home > Education > Best College > College of Mount St. Vincent College of Mount St. Vincent The Basics About Mount St. Vincent College Mount St. Vincent College is a private institution that was founded in 1847. It has a total undergraduate enrollment of 1,555, its setting is urban, and the campus size is 70 acres.

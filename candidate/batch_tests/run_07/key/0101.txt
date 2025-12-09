@@ -1,0 +1,8 @@
+[university_name]: George Mason University  
+Key sentence 1: George Mason University is a public institution that was founded in 1972.
+
+[rank]: 143  
+Key sentence 1: George Mason University's ranking in the 2011 edition of Best Colleges is National Universities, 143.
+
+[year_founded]: 1972  
+Key sentence 1: George Mason University is a public institution that was founded in 1972.

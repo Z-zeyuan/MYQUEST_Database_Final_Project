@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "Woodbury University", "setting": "suburban", "total_undergraduate_enrollment": 1301, "university_data": null, "urban": null}}

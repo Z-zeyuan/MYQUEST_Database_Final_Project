@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "Williams College", "rank": 1, "university_data": {"type": "private", "founded": 1793, "undergraduate_enrollment": 2067, "setting": "rural", "campus_size_acres": 450, "academic_calendar": "4-1-4-based", "ranking_edition_year": 2011, "ranking_category": "National Liberal Arts Colleges", "tuition_and_fees": 41434}}}

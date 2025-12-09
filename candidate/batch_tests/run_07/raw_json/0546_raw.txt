@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "St. Norbert College", "rank": 127, "year_founded": 1898, "university_data": "private institution, total undergraduate enrollment of 2113, suburban setting, campus size 93 acres, semester-based academic calendar, tuition and fees $28043"}}

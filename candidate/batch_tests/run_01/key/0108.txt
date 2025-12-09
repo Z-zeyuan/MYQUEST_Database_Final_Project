@@ -1,0 +1,8 @@
+[university_name]: [Georgia Southwestern State University]  
+Key sentence 1: Georgia Southwestern State University The Basics About Georgia Southwestern Georgia Southwestern is a public institution that was founded in 1906.
+
+[year_founded]:   
+Key sentence 1: Georgia Southwestern State University The Basics About Georgia Southwestern Georgia Southwestern is a public institution that was founded in 1906.
+
+[rank]:   
+Key sentence 1: Georgia Southwestern's ranking in the 2011 edition of Best Colleges is Regional Universities (South), 87.

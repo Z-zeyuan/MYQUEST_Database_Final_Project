@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "Briar Cliff University", "year_founded": 1930, "rank": 29, "university_data": {"type": "private", "total_undergraduate_enrollment": 1079, "setting": "urban", "campus_size_acres": 70, "academic_calendar": "trimester-based", "ranking_category": "Regional Colleges (Midwest)", "ranking_year": 2011, "tuition_fees": 23418}}}

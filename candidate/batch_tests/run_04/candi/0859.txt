@@ -1,0 +1,5 @@
+university_name
+Candidate Sentence: Our alums have piloted the Space Shuttle, served on the Cabinet of the President of the United States, and served as America?? ?s chief representatives in foreign countries as ambassadors and diplomats.
+
+rank
+Candidate Sentence: Our alums have piloted the Space Shuttle, served on the Cabinet of the President of the United States, and served as America?? ?s chief representatives in foreign countries as ambassadors and diplomats.

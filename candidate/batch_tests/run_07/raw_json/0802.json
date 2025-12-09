@@ -1,0 +1,15 @@
+{
+  "attributes": {
+    "university_name": "Virginia Tech",
+    "rank": 69,
+    "year_founded": 1872,
+    "university_data": {
+      "total_undergraduate_enrollment": 23558,
+      "setting": "rural",
+      "campus_size_acres": 2600,
+      "academic_calendar": "semester-based",
+      "ranking_year": 2011,
+      "ranking_category": "National Universities"
+    }
+  }
+}

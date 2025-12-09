@@ -1,0 +1,20 @@
+{
+  "attributes": {
+    "university_name": "Rhode Island College",
+    "rank": 105,
+    "year_founded": 1854,
+    "university_data": {
+      "total_undergraduate_enrollment": 7883,
+      "setting": "suburban",
+      "campus_size_acres": 180,
+      "academic_calendar": "semester-based",
+      "ranking_year": 2011,
+      "ranking_category": "Regional Universities (North)",
+      "in_state_tuition_fees": 6986,
+      "out_of_state_tuition_fees": 16878,
+      "selectivity": "less selective",
+      "selectivity_year": "2010-2011",
+      "mission": "The College is dedicated to ensuring that each student experience academic life in a caring community where education is informed by serious inquiry, civic engagement, and open discourse; and, its faculty continually strive to fulfill the promise of the liberal arts education: an open and inquiring mind"
+    }
+  }
+}

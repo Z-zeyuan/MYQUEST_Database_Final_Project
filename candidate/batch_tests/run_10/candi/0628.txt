@@ -1,0 +1,19 @@
+university_name
+Candidate Sentence: Union College The Basics About Union College Union College is a private institution that was founded in 1795. It has a total undergraduate enrollment of 2,194, its setting is urban, and the campus size is 100 acres.
+Candidate Sentence: It utilizes a trimester-based academic calendar. Union College's ranking in the 2011 edition of Best Colleges is National Liberal Arts Colleges, 41.
+
+academic_calendar
+Candidate Sentence: Union College The Basics About Union College Union College is a private institution that was founded in 1795. It has a total undergraduate enrollment of 2,194, its setting is urban, and the campus size is 100 acres.
+Candidate Sentence: It utilizes a trimester-based academic calendar. Union College's ranking in the 2011 edition of Best Colleges is National Liberal Arts Colleges, 41.
+
+campus_size
+Candidate Sentence: Union College The Basics About Union College Union College is a private institution that was founded in 1795. It has a total undergraduate enrollment of 2,194, its setting is urban, and the campus size is 100 acres.
+Candidate Sentence: It utilizes a trimester-based academic calendar. Union College's ranking in the 2011 edition of Best Colleges is National Liberal Arts Colleges, 41.
+
+year_founded
+Candidate Sentence: Union College The Basics About Union College Union College is a private institution that was founded in 1795. It has a total undergraduate enrollment of 2,194, its setting is urban, and the campus size is 100 acres.
+Candidate Sentence: It utilizes a trimester-based academic calendar. Union College's ranking in the 2011 edition of Best Colleges is National Liberal Arts Colleges, 41.
+
+total_undergraduate_enrollment
+Candidate Sentence: Union College The Basics About Union College Union College is a private institution that was founded in 1795. It has a total undergraduate enrollment of 2,194, its setting is urban, and the campus size is 100 acres.
+Candidate Sentence: It utilizes a trimester-based academic calendar. Union College's ranking in the 2011 edition of Best Colleges is National Liberal Arts Colleges, 41.

@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: Its in-state tuition and fees are $12,188; out-of-state tuition and fees are $33,212. I think one of the best things about the campus is that people are not afraid, and are in fact encouraged, to state their opinions.
+Candidate Sentence: The college shares the town of Williamsburg with a thriving tourist industry- there's almost no "college town" to speak of. There are many tourist establishments that cater to students as well, but the main attractions for students within walking distance consist of three (3) bars, one gas-station style 24 hour convenience store, and a myriad of overpriced restaurants.
+
+year_founded
+Candidate Sentence: Its in-state tuition and fees are $12,188; out-of-state tuition and fees are $33,212. I think one of the best things about the campus is that people are not afraid, and are in fact encouraged, to state their opinions.
+Candidate Sentence: The college shares the town of Williamsburg with a thriving tourist industry- there's almost no "college town" to speak of. There are many tourist establishments that cater to students as well, but the main attractions for students within walking distance consist of three (3) bars, one gas-station style 24 hour convenience store, and a myriad of overpriced restaurants.
+
+rank
+Candidate Sentence: Its in-state tuition and fees are $12,188; out-of-state tuition and fees are $33,212. I think one of the best things about the campus is that people are not afraid, and are in fact encouraged, to state their opinions.
+Candidate Sentence: The college shares the town of Williamsburg with a thriving tourist industry- there's almost no "college town" to speak of. There are many tourist establishments that cater to students as well, but the main attractions for students within walking distance consist of three (3) bars, one gas-station style 24 hour convenience store, and a myriad of overpriced restaurants.

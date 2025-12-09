@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: Atlanta This article is about the capital of the U.S. state of Georgia. For other uses, see Atlanta (disambiguation). Not to be confused with Alanta or Atalanta. Atlanta Atlanta Atlanta (/ætˈlæn(t)ə/ ⓘ at-LAN-(t)ə) is the capital and most populous city in the U.S. state of Georgia.
+Candidate Sentence: Atlanta also boasts American Bar Association accredited law schools: Atlanta's John Marshall Law School, Emory University School of Law, and Georgia State University College of Law. The University of Georgia's Terry College of Business operates a satellite campus in Atlanta's Buckhead district, a major financial center in the city. This location facilitates Executive and Professional MBA programs plus executive education offerings
+
+year_founded
+Candidate Sentence: Atlanta This article is about the capital of the U.S. state of Georgia. For other uses, see Atlanta (disambiguation). Not to be confused with Alanta or Atalanta. Atlanta Atlanta Atlanta (/ætˈlæn(t)ə/ ⓘ at-LAN-(t)ə) is the capital and most populous city in the U.S. state of Georgia.
+Candidate Sentence: Atlanta also boasts American Bar Association accredited law schools: Atlanta's John Marshall Law School, Emory University School of Law, and Georgia State University College of Law. The University of Georgia's Terry College of Business operates a satellite campus in Atlanta's Buckhead district, a major financial center in the city. This location facilitates Executive and Professional MBA programs plus executive education offerings
+
+rank
+Candidate Sentence: Atlanta This article is about the capital of the U.S. state of Georgia. For other uses, see Atlanta (disambiguation). Not to be confused with Alanta or Atalanta. Atlanta Atlanta Atlanta (/ætˈlæn(t)ə/ ⓘ at-LAN-(t)ə) is the capital and most populous city in the U.S. state of Georgia.
+Candidate Sentence: Atlanta also boasts American Bar Association accredited law schools: Atlanta's John Marshall Law School, Emory University School of Law, and Georgia State University College of Law. The University of Georgia's Terry College of Business operates a satellite campus in Atlanta's Buckhead district, a major financial center in the city. This location facilitates Executive and Professional MBA programs plus executive education offerings

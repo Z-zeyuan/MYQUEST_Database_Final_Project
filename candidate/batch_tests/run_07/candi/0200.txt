@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: Lander University The Basics About Lander University Lander University is a public institution that was founded in 1872. It has a total undergraduate enrollment of N/A, its setting is suburban, and the campus size is 100 acres.
+Candidate Sentence: It utilizes a semester-based academic calendar. Lander University's ranking in the 2011 edition of Best Colleges is Regional Colleges (South), 31.
+
+rank
+Candidate Sentence: Lander University The Basics About Lander University Lander University is a public institution that was founded in 1872. It has a total undergraduate enrollment of N/A, its setting is suburban, and the campus size is 100 acres.
+Candidate Sentence: It utilizes a semester-based academic calendar. Lander University's ranking in the 2011 edition of Best Colleges is Regional Colleges (South), 31.
+
+year_founded
+Candidate Sentence: Lander University The Basics About Lander University Lander University is a public institution that was founded in 1872. It has a total undergraduate enrollment of N/A, its setting is suburban, and the campus size is 100 acres.
+Candidate Sentence: It utilizes a semester-based academic calendar. Lander University's ranking in the 2011 edition of Best Colleges is Regional Colleges (South), 31.

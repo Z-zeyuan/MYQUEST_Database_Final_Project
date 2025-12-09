@@ -1,0 +1,16 @@
+{
+  "attributes": {
+    "university_name": "Virginia Commonwealth University",
+    "rank": 167,
+    "year_founded": 1838,
+    "university_data": {
+      "type": "public institution",
+      "total_undergraduate_enrollment": 23149,
+      "setting": "urban",
+      "campus_size_acres": 143,
+      "academic_calendar": "semester-based",
+      "ranking_year": 2011,
+      "ranking_category": "National Universities"
+    }
+  }
+}

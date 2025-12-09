@@ -1,0 +1,8 @@
+[university_name]: Hampshire College  
+Key sentence 1: Hampshire College The Basics About Hampshire College Hampshire College is a private institution that was founded in 1965.
+
+[setting]: rural  
+Key sentence 1: It has a total undergraduate enrollment of 1,463, its setting is rural, and the campus size is 800 acres.
+
+[rank]:  
+Key sentence 1: Hampshire College's ranking in the 2011 edition of Best Colleges is National Liberal Arts Colleges, 119.

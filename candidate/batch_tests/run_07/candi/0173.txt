@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: Its tuition and fees are $13,870. Copyright © 2011 U.S. News & World Report, L.P
+Candidate Sentence: Jamestown College's ranking in the 2011 edition of Best Colleges is Regional Colleges (Midwest), 41. Its tuition and fees are $13,870.
+
+rank
+Candidate Sentence: Its tuition and fees are $13,870. Copyright © 2011 U.S. News & World Report, L.P
+Candidate Sentence: Jamestown College's ranking in the 2011 edition of Best Colleges is Regional Colleges (Midwest), 41. Its tuition and fees are $13,870.
+
+year_founded
+Candidate Sentence: Its tuition and fees are $13,870. Copyright © 2011 U.S. News & World Report, L.P
+Candidate Sentence: Jamestown College's ranking in the 2011 edition of Best Colleges is Regional Colleges (Midwest), 41. Its tuition and fees are $13,870.

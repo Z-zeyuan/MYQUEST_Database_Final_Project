@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "University of Central Arkansas", "setting": "suburban", "year_founded": 1907, "university_data": null, "rural": null}}

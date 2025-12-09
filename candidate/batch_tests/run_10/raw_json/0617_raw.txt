@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "Towson University", "academic_calendar": "semester-based", "campus_size": 328, "university_data": null, "based": null, "year_founded": 1866, "total_undergraduate_enrollment": 17148}}

@@ -1,0 +1,19 @@
+university_name
+Candidate Sentence: High Point University The Basics About High Point University High Point University is a private institution that was founded in 1924. It has a total undergraduate enrollment of 3,277, its setting is suburban, and the campus size is 210 acres.
+Candidate Sentence: Copyright © 2011 U.S. News & World Report, L.P. All rights reserved. Use of this Web site constitutes acceptance of our Terms and Conditions of Use and Privacy Policy.
+
+academic_calendar
+Candidate Sentence: High Point University The Basics About High Point University High Point University is a private institution that was founded in 1924. It has a total undergraduate enrollment of 3,277, its setting is suburban, and the campus size is 210 acres.
+Candidate Sentence: Copyright © 2011 U.S. News & World Report, L.P. All rights reserved. Use of this Web site constitutes acceptance of our Terms and Conditions of Use and Privacy Policy.
+
+campus_size
+Candidate Sentence: High Point University The Basics About High Point University High Point University is a private institution that was founded in 1924. It has a total undergraduate enrollment of 3,277, its setting is suburban, and the campus size is 210 acres.
+Candidate Sentence: Copyright © 2011 U.S. News & World Report, L.P. All rights reserved. Use of this Web site constitutes acceptance of our Terms and Conditions of Use and Privacy Policy.
+
+year_founded
+Candidate Sentence: High Point University The Basics About High Point University High Point University is a private institution that was founded in 1924. It has a total undergraduate enrollment of 3,277, its setting is suburban, and the campus size is 210 acres.
+Candidate Sentence: Copyright © 2011 U.S. News & World Report, L.P. All rights reserved. Use of this Web site constitutes acceptance of our Terms and Conditions of Use and Privacy Policy.
+
+total_undergraduate_enrollment
+Candidate Sentence: High Point University The Basics About High Point University High Point University is a private institution that was founded in 1924. It has a total undergraduate enrollment of 3,277, its setting is suburban, and the campus size is 210 acres.
+Candidate Sentence: Copyright © 2011 U.S. News & World Report, L.P. All rights reserved. Use of this Web site constitutes acceptance of our Terms and Conditions of Use and Privacy Policy.

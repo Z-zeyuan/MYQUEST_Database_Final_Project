@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: Tulane University The Basics About Tulane University Tulane University is a private institution that was founded in 1834. It has a total undergraduate enrollment of 7,210, its setting is urban, and the campus size is 110 acres.
+Candidate Sentence: If I weren't so busy doing schoolwork all the time, I could do something new in the city everyday and never run out of things to do. The only thing that is frustrating is that there is not a lot of student enthusiasm for the events on campus - there are lots of awesome programs everyday and hardly anyone ever goes to the programs.
+
+setting
+Candidate Sentence: Tulane University The Basics About Tulane University Tulane University is a private institution that was founded in 1834. It has a total undergraduate enrollment of 7,210, its setting is urban, and the campus size is 110 acres.
+Candidate Sentence: If I weren't so busy doing schoolwork all the time, I could do something new in the city everyday and never run out of things to do. The only thing that is frustrating is that there is not a lot of student enthusiasm for the events on campus - there are lots of awesome programs everyday and hardly anyone ever goes to the programs.
+
+year_founded
+Candidate Sentence: Tulane University The Basics About Tulane University Tulane University is a private institution that was founded in 1834. It has a total undergraduate enrollment of 7,210, its setting is urban, and the campus size is 110 acres.
+Candidate Sentence: If I weren't so busy doing schoolwork all the time, I could do something new in the city everyday and never run out of things to do. The only thing that is frustrating is that there is not a lot of student enthusiasm for the events on campus - there are lots of awesome programs everyday and hardly anyone ever goes to the programs.

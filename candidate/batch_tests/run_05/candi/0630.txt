@@ -1,0 +1,15 @@
+university_name
+Candidate Sentence: Union University The Basics About Union University Union University is a private institution that was founded in 1823. It has a total undergraduate enrollment of 2,780, its setting is urban, and the campus size is 360 acres.
+Candidate Sentence: It utilizes a 4-1-4-based academic calendar. Union University's ranking in the 2011 edition of Best Colleges is Regional Universities (South), 15.
+
+academic_calendar
+Candidate Sentence: Union University The Basics About Union University Union University is a private institution that was founded in 1823. It has a total undergraduate enrollment of 2,780, its setting is urban, and the campus size is 360 acres.
+Candidate Sentence: It utilizes a 4-1-4-based academic calendar. Union University's ranking in the 2011 edition of Best Colleges is Regional Universities (South), 15.
+
+setting
+Candidate Sentence: Union University The Basics About Union University Union University is a private institution that was founded in 1823. It has a total undergraduate enrollment of 2,780, its setting is urban, and the campus size is 360 acres.
+Candidate Sentence: It utilizes a 4-1-4-based academic calendar. Union University's ranking in the 2011 edition of Best Colleges is Regional Universities (South), 15.
+
+year_founded
+Candidate Sentence: Union University The Basics About Union University Union University is a private institution that was founded in 1823. It has a total undergraduate enrollment of 2,780, its setting is urban, and the campus size is 360 acres.
+Candidate Sentence: It utilizes a 4-1-4-based academic calendar. Union University's ranking in the 2011 edition of Best Colleges is Regional Universities (South), 15.

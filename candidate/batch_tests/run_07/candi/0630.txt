@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: Union University The Basics About Union University Union University is a private institution that was founded in 1823. It has a total undergraduate enrollment of 2,780, its setting is urban, and the campus size is 360 acres.
+Candidate Sentence: Its tuition and fees are $22,390. Copyright © 2011 U.S. News & World Report, L.P
+
+rank
+Candidate Sentence: Union University The Basics About Union University Union University is a private institution that was founded in 1823. It has a total undergraduate enrollment of 2,780, its setting is urban, and the campus size is 360 acres.
+Candidate Sentence: Its tuition and fees are $22,390. Copyright © 2011 U.S. News & World Report, L.P
+
+year_founded
+Candidate Sentence: Union University The Basics About Union University Union University is a private institution that was founded in 1823. It has a total undergraduate enrollment of 2,780, its setting is urban, and the campus size is 360 acres.
+Candidate Sentence: Its tuition and fees are $22,390. Copyright © 2011 U.S. News & World Report, L.P

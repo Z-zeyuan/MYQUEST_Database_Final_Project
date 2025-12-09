@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "VCU", "year_founded": null, "setting": "centrally located in the city", "university_data": null, "suburban": null}}

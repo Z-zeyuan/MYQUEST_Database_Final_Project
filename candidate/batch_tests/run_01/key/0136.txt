@@ -1,0 +1,8 @@
+[university_name]: [Harvey Mudd College]  
+Key sentence 1: [Harvey Mudd College is a private institution that was founded in 1955.]
+
+[year_founded]:   
+Key sentence 1: [Harvey Mudd College is a private institution that was founded in 1955.]
+
+[rank]: [18]  
+Key sentence 1: [Harvey Mudd College's ranking in the 2011 edition of Best Colleges is National Liberal Arts Colleges, 18.]

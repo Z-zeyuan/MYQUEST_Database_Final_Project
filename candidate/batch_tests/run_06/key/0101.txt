@@ -1,0 +1,8 @@
+[university_name]: George Mason University  
+Key sentence 1: George Mason University is a public institution that was founded in 1972.
+
+[academic_calendar]: semester  
+Key sentence 1: It utilizes a semester-based academic calendar.
+
+[total_undergraduate_enrollment]:   
+Key sentence 1: It has a total undergraduate enrollment of 19,702.

@@ -1,0 +1,17 @@
+{
+  "attributes": {
+    "university_name": "Wesleyan College",
+    "rank": 158,
+    "university_data": {
+      "type": "private",
+      "founded": 1836,
+      "undergraduate_enrollment": 624,
+      "setting": "suburban",
+      "campus_size_acres": 200,
+      "academic_calendar": "semester-based",
+      "tuition_fees": 18000,
+      "ranking_year": 2011,
+      "ranking_category": "National Liberal Arts Colleges"
+    }
+  }
+}

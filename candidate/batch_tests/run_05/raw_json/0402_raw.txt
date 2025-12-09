@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "Pennsylvania College of Technology", "academic_calendar": "semester-based", "setting": "urban", "university_data": null, "quarter": null, "based": null, "urban": true, "year_founded": 1941}}

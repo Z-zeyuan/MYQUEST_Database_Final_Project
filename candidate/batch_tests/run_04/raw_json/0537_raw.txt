@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "St. Louis University", "rank": 86, "university_data": "St. Louis University is a private institution that was founded in 1818. It has a total undergraduate enrollment of 8,119, its setting is urban, and the campus size is 235 acres. It utilizes a semester-based academic calendar."}}

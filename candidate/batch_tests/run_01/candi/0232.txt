@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: Macalester College Macalester College The Basics About Macalester College Macalester College is a private institution that was founded in 1874. It has a total undergraduate enrollment of 1,996, its setting is urban, and the campus size is 53 acres.
+Candidate Sentence: It inspires ambitious, committed and talented young people who have the potential to change the world and prepares them to do just that. Students come to Macalester to learn, engage, explore, invent, have fun, make friends, devise, design, discover and gain the experience, skills and knowledge needed to fulfill their dreams and their greatest ambitions.
+
+year_founded
+Candidate Sentence: Macalester College Macalester College The Basics About Macalester College Macalester College is a private institution that was founded in 1874. It has a total undergraduate enrollment of 1,996, its setting is urban, and the campus size is 53 acres.
+Candidate Sentence: It inspires ambitious, committed and talented young people who have the potential to change the world and prepares them to do just that. Students come to Macalester to learn, engage, explore, invent, have fun, make friends, devise, design, discover and gain the experience, skills and knowledge needed to fulfill their dreams and their greatest ambitions.
+
+rank
+Candidate Sentence: Macalester College Macalester College The Basics About Macalester College Macalester College is a private institution that was founded in 1874. It has a total undergraduate enrollment of 1,996, its setting is urban, and the campus size is 53 acres.
+Candidate Sentence: It inspires ambitious, committed and talented young people who have the potential to change the world and prepares them to do just that. Students come to Macalester to learn, engage, explore, invent, have fun, make friends, devise, design, discover and gain the experience, skills and knowledge needed to fulfill their dreams and their greatest ambitions.

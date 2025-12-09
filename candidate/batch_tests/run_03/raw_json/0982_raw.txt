@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "Crown College", "year_founded": 1916, "setting": "rural", "university_data": null, "suburban": null}}

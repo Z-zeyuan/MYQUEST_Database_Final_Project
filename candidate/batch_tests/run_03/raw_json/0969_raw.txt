@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "Concordia River Forest", "year_founded": 1864, "setting": "suburban", "university_data": null, "suburban": null}}

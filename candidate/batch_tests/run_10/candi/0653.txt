@@ -1,0 +1,19 @@
+university_name
+Candidate Sentence: University of Central Arkansas University of Central Arkansas The Basics About UCA UCA is a public institution that was founded in 1907. It has a total undergraduate enrollment of 10,146, its setting is suburban, and the campus size is 262 acres.
+Candidate Sentence: The UCA Honors College is designed to take an interdisciplinary approach to learning and is designed to provide some of our most creative and talented students with the opportunity to fulfill some general education requirements through small classes taught in seminar format
+
+academic_calendar
+Candidate Sentence: University of Central Arkansas University of Central Arkansas The Basics About UCA UCA is a public institution that was founded in 1907. It has a total undergraduate enrollment of 10,146, its setting is suburban, and the campus size is 262 acres.
+Candidate Sentence: The UCA Honors College is designed to take an interdisciplinary approach to learning and is designed to provide some of our most creative and talented students with the opportunity to fulfill some general education requirements through small classes taught in seminar format
+
+campus_size
+Candidate Sentence: University of Central Arkansas University of Central Arkansas The Basics About UCA UCA is a public institution that was founded in 1907. It has a total undergraduate enrollment of 10,146, its setting is suburban, and the campus size is 262 acres.
+Candidate Sentence: The UCA Honors College is designed to take an interdisciplinary approach to learning and is designed to provide some of our most creative and talented students with the opportunity to fulfill some general education requirements through small classes taught in seminar format
+
+year_founded
+Candidate Sentence: University of Central Arkansas University of Central Arkansas The Basics About UCA UCA is a public institution that was founded in 1907. It has a total undergraduate enrollment of 10,146, its setting is suburban, and the campus size is 262 acres.
+Candidate Sentence: The UCA Honors College is designed to take an interdisciplinary approach to learning and is designed to provide some of our most creative and talented students with the opportunity to fulfill some general education requirements through small classes taught in seminar format
+
+total_undergraduate_enrollment
+Candidate Sentence: University of Central Arkansas University of Central Arkansas The Basics About UCA UCA is a public institution that was founded in 1907. It has a total undergraduate enrollment of 10,146, its setting is suburban, and the campus size is 262 acres.
+Candidate Sentence: The UCA Honors College is designed to take an interdisciplinary approach to learning and is designed to provide some of our most creative and talented students with the opportunity to fulfill some general education requirements through small classes taught in seminar format

@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "Cornell College", "setting": "rural", "rank": 81, "university_data": null, "rural": null}}

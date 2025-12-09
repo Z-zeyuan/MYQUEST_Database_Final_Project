@@ -1,0 +1,8 @@
+[university_name]: Massachusetts Maritime Academy  
+Key sentence 1: "Massachusetts Maritime Academy The Basics About Mass Maritime Mass Maritime is a public institution that was founded in 1891."
+
+[rank]:   
+Key sentence 1: "Mass Maritime's ranking in the 2011 edition of Best Colleges is Regional Colleges (North), 13."
+
+[year_founded]: 1891  
+Key sentence 1: "Massachusetts Maritime Academy The Basics About Mass Maritime Mass Maritime is a public institution that was founded in 1891."

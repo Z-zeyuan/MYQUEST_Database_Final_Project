@@ -1,0 +1,5 @@
+[university_name]: [Williams College]  
+Key sentence 1: Williams College's ranking in the 2011 edition of Best Colleges is National Liberal Arts Colleges, 1.
+
+[rank]:   
+Key sentence 1: Williams College's ranking in the 2011 edition of Best Colleges is National Liberal Arts Colleges, 1.

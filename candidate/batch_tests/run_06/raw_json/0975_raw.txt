@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "Converse College", "academic_calendar": "4-1-4-based academic calendar", "total_undergraduate_enrollment": 729, "university_data": null, "semester": null}}

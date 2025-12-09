@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: Our alums have piloted the Space Shuttle, served on the Cabinet of the President of the United States, and served as America?? ?s chief representatives in foreign countries as ambassadors and diplomats.
+Candidate Sentence: If you choose Fresno State, you will receive an excellent education that will prepare you for the career of your dreams. Fresno State is proud of our graduates, who have a record of making a difference, and who actively contribute to the well being of others in our region and beyond.
+
+year_founded
+Candidate Sentence: Our alums have piloted the Space Shuttle, served on the Cabinet of the President of the United States, and served as America?? ?s chief representatives in foreign countries as ambassadors and diplomats.
+Candidate Sentence: If you choose Fresno State, you will receive an excellent education that will prepare you for the career of your dreams. Fresno State is proud of our graduates, who have a record of making a difference, and who actively contribute to the well being of others in our region and beyond.
+
+setting
+Candidate Sentence: Our alums have piloted the Space Shuttle, served on the Cabinet of the President of the United States, and served as America?? ?s chief representatives in foreign countries as ambassadors and diplomats.
+Candidate Sentence: If you choose Fresno State, you will receive an excellent education that will prepare you for the career of your dreams. Fresno State is proud of our graduates, who have a record of making a difference, and who actively contribute to the well being of others in our region and beyond.

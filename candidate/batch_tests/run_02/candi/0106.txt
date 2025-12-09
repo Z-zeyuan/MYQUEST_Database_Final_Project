@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: The best thing about Georgia Tech is the traditions! From the Budweiser song we all sing on game day, sneaking on to the football field, take a Prof to lunch, the Ramblin' Wreck, M-train jokes and video on You Tube, Lecture Crashers on You Tube, Red Jesus, the famous George P
+Candidate Sentence: Georgia Institute of Technology The Basics About Georgia Tech Georgia Tech is a public institution that was founded in 1885. It has a total undergraduate enrollment of 13,515, its setting is urban, and the campus size is 400 acres.
+
+setting
+Candidate Sentence: The best thing about Georgia Tech is the traditions! From the Budweiser song we all sing on game day, sneaking on to the football field, take a Prof to lunch, the Ramblin' Wreck, M-train jokes and video on You Tube, Lecture Crashers on You Tube, Red Jesus, the famous George P
+Candidate Sentence: Georgia Institute of Technology The Basics About Georgia Tech Georgia Tech is a public institution that was founded in 1885. It has a total undergraduate enrollment of 13,515, its setting is urban, and the campus size is 400 acres.
+
+total_undergraduate_enrollment
+Candidate Sentence: The best thing about Georgia Tech is the traditions! From the Budweiser song we all sing on game day, sneaking on to the football field, take a Prof to lunch, the Ramblin' Wreck, M-train jokes and video on You Tube, Lecture Crashers on You Tube, Red Jesus, the famous George P
+Candidate Sentence: Georgia Institute of Technology The Basics About Georgia Tech Georgia Tech is a public institution that was founded in 1885. It has a total undergraduate enrollment of 13,515, its setting is urban, and the campus size is 400 acres.

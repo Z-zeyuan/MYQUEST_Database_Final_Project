@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "Denison University", "rank": 51, "university_data": "Denison University is a private institution that was founded in 1831. It has a total undergraduate enrollment of 2,267, its setting is suburban, and the campus size is 850 acres. It utilizes a semester-based academic calendar."}}

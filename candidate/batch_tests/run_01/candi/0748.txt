@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: University of South Carolina--Upstate The Basics About USC Upstate USC Upstate is a public institution that was founded in 1967. It has a total undergraduate enrollment of 5,291, its setting is urban, and the campus size is 300 acres.
+Candidate Sentence: Its in-state tuition and fees are $9,317; out-of-state tuition and fees are $18,389. As the fastest growing university in South Carolina, USC Upstate boasts two thriving campuses- the largely resident campus in Spartanburg and the campus in Greenville for commuting junior and senior level students
+
+year_founded
+Candidate Sentence: University of South Carolina--Upstate The Basics About USC Upstate USC Upstate is a public institution that was founded in 1967. It has a total undergraduate enrollment of 5,291, its setting is urban, and the campus size is 300 acres.
+Candidate Sentence: Its in-state tuition and fees are $9,317; out-of-state tuition and fees are $18,389. As the fastest growing university in South Carolina, USC Upstate boasts two thriving campuses- the largely resident campus in Spartanburg and the campus in Greenville for commuting junior and senior level students
+
+rank
+Candidate Sentence: University of South Carolina--Upstate The Basics About USC Upstate USC Upstate is a public institution that was founded in 1967. It has a total undergraduate enrollment of 5,291, its setting is urban, and the campus size is 300 acres.
+Candidate Sentence: Its in-state tuition and fees are $9,317; out-of-state tuition and fees are $18,389. As the fastest growing university in South Carolina, USC Upstate boasts two thriving campuses- the largely resident campus in Spartanburg and the campus in Greenville for commuting junior and senior level students

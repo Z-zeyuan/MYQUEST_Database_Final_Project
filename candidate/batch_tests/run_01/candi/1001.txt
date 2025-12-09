@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: Denison University The Basics About Denison University Denison University is a private institution that was founded in 1831. It has a total undergraduate enrollment of 2,267, its setting is suburban, and the campus size is 850 acres.
+Candidate Sentence: It seems hard to get people to attend these events only because with over 150 student groups on campus there is a lot going on so people usually have their own commitments during games. Granville is a quaint college town that is nice and safe and there is plenty nearby to do as well as a good number of on campus events.
+
+year_founded
+Candidate Sentence: Denison University The Basics About Denison University Denison University is a private institution that was founded in 1831. It has a total undergraduate enrollment of 2,267, its setting is suburban, and the campus size is 850 acres.
+Candidate Sentence: It seems hard to get people to attend these events only because with over 150 student groups on campus there is a lot going on so people usually have their own commitments during games. Granville is a quaint college town that is nice and safe and there is plenty nearby to do as well as a good number of on campus events.
+
+rank
+Candidate Sentence: Denison University The Basics About Denison University Denison University is a private institution that was founded in 1831. It has a total undergraduate enrollment of 2,267, its setting is suburban, and the campus size is 850 acres.
+Candidate Sentence: It seems hard to get people to attend these events only because with over 150 student groups on campus there is a lot going on so people usually have their own commitments during games. Granville is a quaint college town that is nice and safe and there is plenty nearby to do as well as a good number of on campus events.

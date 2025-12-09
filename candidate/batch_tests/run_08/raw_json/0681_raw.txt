@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "KU", "setting": null, "rank": null, "university_data": null, "rural": null}}

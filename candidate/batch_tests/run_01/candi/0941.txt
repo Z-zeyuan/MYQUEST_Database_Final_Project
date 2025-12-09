@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: College of Idaho The Basics About College of Idaho College of Idaho is a private institution that was founded in 1891. It has a total undergraduate enrollment of 1,002, its setting is suburban, and the campus size is 50 acres.
+Candidate Sentence: Beginning in the Fall 2010, The College of Idaho will introduce a new curriculum. The PEAK Program offers a curriculum design and college experience that distinctively educates and ensures that every graduate of The College of Idaho leaves with a set of professional skills in addition to a broad and deep liberal arts education
+
+year_founded
+Candidate Sentence: College of Idaho The Basics About College of Idaho College of Idaho is a private institution that was founded in 1891. It has a total undergraduate enrollment of 1,002, its setting is suburban, and the campus size is 50 acres.
+Candidate Sentence: Beginning in the Fall 2010, The College of Idaho will introduce a new curriculum. The PEAK Program offers a curriculum design and college experience that distinctively educates and ensures that every graduate of The College of Idaho leaves with a set of professional skills in addition to a broad and deep liberal arts education
+
+rank
+Candidate Sentence: College of Idaho The Basics About College of Idaho College of Idaho is a private institution that was founded in 1891. It has a total undergraduate enrollment of 1,002, its setting is suburban, and the campus size is 50 acres.
+Candidate Sentence: Beginning in the Fall 2010, The College of Idaho will introduce a new curriculum. The PEAK Program offers a curriculum design and college experience that distinctively educates and ensures that every graduate of The College of Idaho leaves with a set of professional skills in addition to a broad and deep liberal arts education

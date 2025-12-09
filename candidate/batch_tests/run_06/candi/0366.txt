@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: Northwestern State University of Louisiana The Basics About Northwestern State Northwestern State is a public institution that was founded in 1884. It has a total undergraduate enrollment of 8,141, its setting is rural, and the campus size is 916 acres.
+Candidate Sentence: It utilizes a semester-based academic calendar. Northwestern State's ranking in the 2011 edition of Best Colleges is Regional Universities (South), 83.
+
+academic_calendar
+Candidate Sentence: Northwestern State University of Louisiana The Basics About Northwestern State Northwestern State is a public institution that was founded in 1884. It has a total undergraduate enrollment of 8,141, its setting is rural, and the campus size is 916 acres.
+Candidate Sentence: It utilizes a semester-based academic calendar. Northwestern State's ranking in the 2011 edition of Best Colleges is Regional Universities (South), 83.
+
+total_undergraduate_enrollment
+Candidate Sentence: Northwestern State University of Louisiana The Basics About Northwestern State Northwestern State is a public institution that was founded in 1884. It has a total undergraduate enrollment of 8,141, its setting is rural, and the campus size is 916 acres.
+Candidate Sentence: It utilizes a semester-based academic calendar. Northwestern State's ranking in the 2011 edition of Best Colleges is Regional Universities (South), 83.

@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "United States Merchant Marine Academy", "year_founded": 1943, "setting": "suburban", "university_data": null, "suburban": null}}

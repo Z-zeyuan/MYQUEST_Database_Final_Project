@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "UCD", "year_founded": null, "rank": "top ranked in the nation for providing school spirit", "university_data": null}}

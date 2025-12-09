@@ -1,0 +1,19 @@
+university_name
+Candidate Sentence: With 12 percent of its students and 13 percent of its faculty coming from outside the United States, Lawrence is one of the most internationally diverse colleges in the country
+Candidate Sentence: With 12 percent of its students and 13 percent of its faculty coming from outside the United States, Lawrence is one of the most internationally diverse colleges in the country. Its picturesque, residential campus is nestled on the banks of the Fox River in Appleton, Wisconsin, (metro population: 200,000), one of the fastest growing metropolitan areas in the Midwest
+
+academic_calendar
+Candidate Sentence: With 12 percent of its students and 13 percent of its faculty coming from outside the United States, Lawrence is one of the most internationally diverse colleges in the country
+Candidate Sentence: With 12 percent of its students and 13 percent of its faculty coming from outside the United States, Lawrence is one of the most internationally diverse colleges in the country. Its picturesque, residential campus is nestled on the banks of the Fox River in Appleton, Wisconsin, (metro population: 200,000), one of the fastest growing metropolitan areas in the Midwest
+
+campus_size
+Candidate Sentence: With 12 percent of its students and 13 percent of its faculty coming from outside the United States, Lawrence is one of the most internationally diverse colleges in the country
+Candidate Sentence: With 12 percent of its students and 13 percent of its faculty coming from outside the United States, Lawrence is one of the most internationally diverse colleges in the country. Its picturesque, residential campus is nestled on the banks of the Fox River in Appleton, Wisconsin, (metro population: 200,000), one of the fastest growing metropolitan areas in the Midwest
+
+year_founded
+Candidate Sentence: With 12 percent of its students and 13 percent of its faculty coming from outside the United States, Lawrence is one of the most internationally diverse colleges in the country
+Candidate Sentence: With 12 percent of its students and 13 percent of its faculty coming from outside the United States, Lawrence is one of the most internationally diverse colleges in the country. Its picturesque, residential campus is nestled on the banks of the Fox River in Appleton, Wisconsin, (metro population: 200,000), one of the fastest growing metropolitan areas in the Midwest
+
+total_undergraduate_enrollment
+Candidate Sentence: With 12 percent of its students and 13 percent of its faculty coming from outside the United States, Lawrence is one of the most internationally diverse colleges in the country
+Candidate Sentence: With 12 percent of its students and 13 percent of its faculty coming from outside the United States, Lawrence is one of the most internationally diverse colleges in the country. Its picturesque, residential campus is nestled on the banks of the Fox River in Appleton, Wisconsin, (metro population: 200,000), one of the fastest growing metropolitan areas in the Midwest

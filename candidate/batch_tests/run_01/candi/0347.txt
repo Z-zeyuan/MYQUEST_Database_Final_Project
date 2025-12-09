@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: This isn't a college town by traditional definition
+Candidate Sentence: This isn't a college town by traditional definition. To me, college towns mean that the entire city knows when there is a football game, and all the kids grow up knowing everything about the university and wanting to go there all of their lives.
+
+year_founded
+Candidate Sentence: This isn't a college town by traditional definition
+Candidate Sentence: This isn't a college town by traditional definition. To me, college towns mean that the entire city knows when there is a football game, and all the kids grow up knowing everything about the university and wanting to go there all of their lives.
+
+rank
+Candidate Sentence: This isn't a college town by traditional definition
+Candidate Sentence: This isn't a college town by traditional definition. To me, college towns mean that the entire city knows when there is a football game, and all the kids grow up knowing everything about the university and wanting to go there all of their lives.

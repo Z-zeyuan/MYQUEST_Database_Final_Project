@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: The campus, however, is right next to the subway, so if you want the fast-paced city experience, in 30 minutes you'll be downtown
+Candidate Sentence: I can't even begin to count the amount of incredible experiences I've had in New York...but to name a few: walking across the Brooklyn Bridge at sunset, going swing dancing in a club downtown with my friends, getting orchestra seat tickets to Avenue Q, Phantom of the Opera, and the Drowsy Chaperone through CAO, eating gourmet peanut butter and jelly sandwiches near NYU, exploring the huge number of incredible museums of New York, interning at an art gallery in Chelsea...and so so many more
+
+rank
+Candidate Sentence: The campus, however, is right next to the subway, so if you want the fast-paced city experience, in 30 minutes you'll be downtown
+Candidate Sentence: I can't even begin to count the amount of incredible experiences I've had in New York...but to name a few: walking across the Brooklyn Bridge at sunset, going swing dancing in a club downtown with my friends, getting orchestra seat tickets to Avenue Q, Phantom of the Opera, and the Drowsy Chaperone through CAO, eating gourmet peanut butter and jelly sandwiches near NYU, exploring the huge number of incredible museums of New York, interning at an art gallery in Chelsea...and so so many more
+
+year_founded
+Candidate Sentence: The campus, however, is right next to the subway, so if you want the fast-paced city experience, in 30 minutes you'll be downtown
+Candidate Sentence: I can't even begin to count the amount of incredible experiences I've had in New York...but to name a few: walking across the Brooklyn Bridge at sunset, going swing dancing in a club downtown with my friends, getting orchestra seat tickets to Avenue Q, Phantom of the Opera, and the Drowsy Chaperone through CAO, eating gourmet peanut butter and jelly sandwiches near NYU, exploring the huge number of incredible museums of New York, interning at an art gallery in Chelsea...and so so many more

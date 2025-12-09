@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "Lawrence", "setting": "picturesque, residential campus nestled on the banks of the Fox River in Appleton, Wisconsin, metro population 200,000", "total_undergraduate_enrollment": 1450, "university_data": null, "urban": null}}

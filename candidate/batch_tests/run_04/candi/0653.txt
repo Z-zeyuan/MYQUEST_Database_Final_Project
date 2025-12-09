@@ -1,0 +1,5 @@
+university_name
+Candidate Sentence: University of Central Arkansas University of Central Arkansas The Basics About UCA UCA is a public institution that was founded in 1907. It has a total undergraduate enrollment of 10,146, its setting is suburban, and the campus size is 262 acres.
+
+rank
+Candidate Sentence: University of Central Arkansas University of Central Arkansas The Basics About UCA UCA is a public institution that was founded in 1907. It has a total undergraduate enrollment of 10,146, its setting is suburban, and the campus size is 262 acres.

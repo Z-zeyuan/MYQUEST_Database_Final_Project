@@ -1,0 +1,15 @@
+university_name
+Candidate Sentence: Virginia Tech The Basics About Virginia Tech Virginia Tech is a public institution that was founded in 1872. It has a total undergraduate enrollment of 23,558, its setting is rural, and the campus size is 2,600 acres.
+Candidate Sentence: Blacksburg is DEFINITELY a college down
+
+academic_calendar
+Candidate Sentence: Virginia Tech The Basics About Virginia Tech Virginia Tech is a public institution that was founded in 1872. It has a total undergraduate enrollment of 23,558, its setting is rural, and the campus size is 2,600 acres.
+Candidate Sentence: Blacksburg is DEFINITELY a college down
+
+setting
+Candidate Sentence: Virginia Tech The Basics About Virginia Tech Virginia Tech is a public institution that was founded in 1872. It has a total undergraduate enrollment of 23,558, its setting is rural, and the campus size is 2,600 acres.
+Candidate Sentence: Blacksburg is DEFINITELY a college down
+
+year_founded
+Candidate Sentence: Virginia Tech The Basics About Virginia Tech Virginia Tech is a public institution that was founded in 1872. It has a total undergraduate enrollment of 23,558, its setting is rural, and the campus size is 2,600 acres.
+Candidate Sentence: Blacksburg is DEFINITELY a college down

@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "Fairleigh Dickinson University", "rank": 57, "university_data": {"founded": 1942, "undergraduate_enrollment": 8524, "setting": "suburban", "campus_size_acres": 266, "academic_calendar": "semester-based", "tuition_fees": 28976}}}

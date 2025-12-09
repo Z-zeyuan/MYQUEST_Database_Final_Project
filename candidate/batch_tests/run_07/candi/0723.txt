@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: University of North Carolina--Wilmington The Basics About UNC Wilmington UNC Wilmington is a public institution that was founded in 1947. It has a total undergraduate enrollment of 11,197, its setting is urban, and the campus size is 661 acres.
+Candidate Sentence: It utilizes a semester-based academic calendar. UNC Wilmington's ranking in the 2011 edition of Best Colleges is Regional Universities (South), 13.
+
+rank
+Candidate Sentence: University of North Carolina--Wilmington The Basics About UNC Wilmington UNC Wilmington is a public institution that was founded in 1947. It has a total undergraduate enrollment of 11,197, its setting is urban, and the campus size is 661 acres.
+Candidate Sentence: It utilizes a semester-based academic calendar. UNC Wilmington's ranking in the 2011 edition of Best Colleges is Regional Universities (South), 13.
+
+year_founded
+Candidate Sentence: University of North Carolina--Wilmington The Basics About UNC Wilmington UNC Wilmington is a public institution that was founded in 1947. It has a total undergraduate enrollment of 11,197, its setting is urban, and the campus size is 661 acres.
+Candidate Sentence: It utilizes a semester-based academic calendar. UNC Wilmington's ranking in the 2011 edition of Best Colleges is Regional Universities (South), 13.

@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "Freed-Hardeman University", "rank": 39, "year_founded": 1869, "university_data": {"total_undergraduate_enrollment": 1496, "setting": "rural", "campus_size_acres": 120, "academic_calendar": "semester-based", "ranking_year": 2011, "ranking_category": "Regional Universities (South)", "tuition_and_fees": 15922}}}

@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: United States Merchant Marine Academy The Basics About US Merchant Marine US Merchant Marine is a public institution that was founded in 1943. It has a total undergraduate enrollment of 964, its setting is suburban, and the campus size is 82 acres.
+Candidate Sentence: The nation's economic and security needs met by the U.S. merchant marine are compelling. Today, the United States imports approximately 85 percent of some 77 strategic commodities critical to America's industry and defense.
+
+setting
+Candidate Sentence: United States Merchant Marine Academy The Basics About US Merchant Marine US Merchant Marine is a public institution that was founded in 1943. It has a total undergraduate enrollment of 964, its setting is suburban, and the campus size is 82 acres.
+Candidate Sentence: The nation's economic and security needs met by the U.S. merchant marine are compelling. Today, the United States imports approximately 85 percent of some 77 strategic commodities critical to America's industry and defense.
+
+total_undergraduate_enrollment
+Candidate Sentence: United States Merchant Marine Academy The Basics About US Merchant Marine US Merchant Marine is a public institution that was founded in 1943. It has a total undergraduate enrollment of 964, its setting is suburban, and the campus size is 82 acres.
+Candidate Sentence: The nation's economic and security needs met by the U.S. merchant marine are compelling. Today, the United States imports approximately 85 percent of some 77 strategic commodities critical to America's industry and defense.

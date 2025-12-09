@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: Barnard College The Basics About Barnard College Barnard College is a private institution that was founded in 1889. It has a total undergraduate enrollment of 2,417, its setting is urban, and the campus size is 4 acres.
+Candidate Sentence: I can't even begin to count the amount of incredible experiences I've had in New York...but to name a few: walking across the Brooklyn Bridge at sunset, going swing dancing in a club downtown with my friends, getting orchestra seat tickets to Avenue Q, Phantom of the Opera, and the Drowsy Chaperone through CAO, eating gourmet peanut butter and jelly sandwiches near NYU, exploring the huge number of incredible museums of New York, interning at an art gallery in Chelsea...and so so many more
+
+year_founded
+Candidate Sentence: Barnard College The Basics About Barnard College Barnard College is a private institution that was founded in 1889. It has a total undergraduate enrollment of 2,417, its setting is urban, and the campus size is 4 acres.
+Candidate Sentence: I can't even begin to count the amount of incredible experiences I've had in New York...but to name a few: walking across the Brooklyn Bridge at sunset, going swing dancing in a club downtown with my friends, getting orchestra seat tickets to Avenue Q, Phantom of the Opera, and the Drowsy Chaperone through CAO, eating gourmet peanut butter and jelly sandwiches near NYU, exploring the huge number of incredible museums of New York, interning at an art gallery in Chelsea...and so so many more
+
+rank
+Candidate Sentence: Barnard College The Basics About Barnard College Barnard College is a private institution that was founded in 1889. It has a total undergraduate enrollment of 2,417, its setting is urban, and the campus size is 4 acres.
+Candidate Sentence: I can't even begin to count the amount of incredible experiences I've had in New York...but to name a few: walking across the Brooklyn Bridge at sunset, going swing dancing in a club downtown with my friends, getting orchestra seat tickets to Avenue Q, Phantom of the Opera, and the Drowsy Chaperone through CAO, eating gourmet peanut butter and jelly sandwiches near NYU, exploring the huge number of incredible museums of New York, interning at an art gallery in Chelsea...and so so many more

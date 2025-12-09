@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "College of the Atlantic", "year_founded": 1969, "setting": "rural", "university_data": null, "suburban": null}}

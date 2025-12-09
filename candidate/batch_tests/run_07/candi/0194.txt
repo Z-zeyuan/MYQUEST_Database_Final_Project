@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: Its in-state tuition and fees are $7,732; out-of-state tuition and fees are $16,438. Today, Kutztown University is a modern, comprehensive institution and is accredited by the Middle States Association of Colleges and Secondary Schools, PA Department of Education, NCATE, NLNAC, CSWE, NCACE, NASM and NASAD.
+Candidate Sentence: Several large cities are easily accessible, including Philadelphia, New York, Baltimore, and Washington, D.C. KU has an enrollment of approximately 10,600 full- and part-time undergraduate and graduate students. Most are Pennsylvania residents, but students from 25 states and 50 nations are represented in the student body, which consists of 59% women, and 41% men.
+
+rank
+Candidate Sentence: Its in-state tuition and fees are $7,732; out-of-state tuition and fees are $16,438. Today, Kutztown University is a modern, comprehensive institution and is accredited by the Middle States Association of Colleges and Secondary Schools, PA Department of Education, NCATE, NLNAC, CSWE, NCACE, NASM and NASAD.
+Candidate Sentence: Several large cities are easily accessible, including Philadelphia, New York, Baltimore, and Washington, D.C. KU has an enrollment of approximately 10,600 full- and part-time undergraduate and graduate students. Most are Pennsylvania residents, but students from 25 states and 50 nations are represented in the student body, which consists of 59% women, and 41% men.
+
+year_founded
+Candidate Sentence: Its in-state tuition and fees are $7,732; out-of-state tuition and fees are $16,438. Today, Kutztown University is a modern, comprehensive institution and is accredited by the Middle States Association of Colleges and Secondary Schools, PA Department of Education, NCATE, NLNAC, CSWE, NCACE, NASM and NASAD.
+Candidate Sentence: Several large cities are easily accessible, including Philadelphia, New York, Baltimore, and Washington, D.C. KU has an enrollment of approximately 10,600 full- and part-time undergraduate and graduate students. Most are Pennsylvania residents, but students from 25 states and 50 nations are represented in the student body, which consists of 59% women, and 41% men.

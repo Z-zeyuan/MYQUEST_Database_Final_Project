@@ -1,0 +1,15 @@
+university_name
+Candidate Sentence: New College of Florida New College of Florida The Basics About New College of Florida New College of Florida is a public institution that was founded in 2001. It has a total undergraduate enrollment of 825, its setting is suburban, and the campus size is 114 acres.
+Candidate Sentence: It utilizes a 4-1-4-based academic calendar. New College of Florida's ranking in the 2011 edition of Best Colleges is National Liberal Arts Colleges, 99
+
+academic_calendar
+Candidate Sentence: New College of Florida New College of Florida The Basics About New College of Florida New College of Florida is a public institution that was founded in 2001. It has a total undergraduate enrollment of 825, its setting is suburban, and the campus size is 114 acres.
+Candidate Sentence: It utilizes a 4-1-4-based academic calendar. New College of Florida's ranking in the 2011 edition of Best Colleges is National Liberal Arts Colleges, 99
+
+setting
+Candidate Sentence: New College of Florida New College of Florida The Basics About New College of Florida New College of Florida is a public institution that was founded in 2001. It has a total undergraduate enrollment of 825, its setting is suburban, and the campus size is 114 acres.
+Candidate Sentence: It utilizes a 4-1-4-based academic calendar. New College of Florida's ranking in the 2011 edition of Best Colleges is National Liberal Arts Colleges, 99
+
+year_founded
+Candidate Sentence: New College of Florida New College of Florida The Basics About New College of Florida New College of Florida is a public institution that was founded in 2001. It has a total undergraduate enrollment of 825, its setting is suburban, and the campus size is 114 acres.
+Candidate Sentence: It utilizes a 4-1-4-based academic calendar. New College of Florida's ranking in the 2011 edition of Best Colleges is National Liberal Arts Colleges, 99

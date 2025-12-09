@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "Mount Vernon Nazarene University", "setting": "rural", "year_founded": 1968, "university_data": null, "rural": null}}

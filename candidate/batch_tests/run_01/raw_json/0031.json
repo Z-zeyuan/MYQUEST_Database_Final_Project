@@ -1,0 +1,17 @@
+{
+  "attributes": {
+    "university_name": "Auburn University--Montgomery",
+    "year_founded": 1967,
+    "rank": 74,
+    "university_data": {
+      "total_undergraduate_enrollment": 4678,
+      "setting": "suburban",
+      "campus_size_acres": 500,
+      "academic_calendar": "semester-based",
+      "ranking_edition_year": 2011,
+      "ranking_category": "Regional Universities (South)",
+      "in_state_tuition_fees": 6730,
+      "out_of_state_tuition_fees": 19090
+    }
+  }
+}

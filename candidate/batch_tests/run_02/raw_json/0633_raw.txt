@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "United States Merchant Marine Academy", "setting": "suburban", "total_undergraduate_enrollment": 964, "university_data": null, "urban": null}}

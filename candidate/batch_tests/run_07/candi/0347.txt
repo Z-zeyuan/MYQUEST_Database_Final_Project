@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: New York University The Basics About NYU NYU is a private institution that was founded in 1831. It has a total undergraduate enrollment of 21,638 and its setting is urban.
+Candidate Sentence: This isn't a college town by traditional definition. To me, college towns mean that the entire city knows when there is a football game, and all the kids grow up knowing everything about the university and wanting to go there all of their lives.
+
+rank
+Candidate Sentence: New York University The Basics About NYU NYU is a private institution that was founded in 1831. It has a total undergraduate enrollment of 21,638 and its setting is urban.
+Candidate Sentence: This isn't a college town by traditional definition. To me, college towns mean that the entire city knows when there is a football game, and all the kids grow up knowing everything about the university and wanting to go there all of their lives.
+
+year_founded
+Candidate Sentence: New York University The Basics About NYU NYU is a private institution that was founded in 1831. It has a total undergraduate enrollment of 21,638 and its setting is urban.
+Candidate Sentence: This isn't a college town by traditional definition. To me, college towns mean that the entire city knows when there is a football game, and all the kids grow up knowing everything about the university and wanting to go there all of their lives.

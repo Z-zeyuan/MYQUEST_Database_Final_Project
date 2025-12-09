@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "University of California--Davis", "rank": 39, "university_data": "UC Davis is a public institution that was founded in 1905. It has a total undergraduate enrollment of 24655, its setting is urban, and the campus size is 5200 acres. It utilizes a quarter-based academic calendar."}}

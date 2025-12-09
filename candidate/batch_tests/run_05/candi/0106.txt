@@ -1,0 +1,15 @@
+university_name
+Candidate Sentence: Georgia Institute of Technology The Basics About Georgia Tech Georgia Tech is a public institution that was founded in 1885. It has a total undergraduate enrollment of 13,515, its setting is urban, and the campus size is 400 acres. It utilizes a semester-based academic calendar. Georgia Tech's ranking in the 2011 edition of Best Colleges is National Universities, 35.
+Candidate Sentence: Its in-state tuition and fees are $8,716; out-of-state tuition and fees are $26,926. Georgia Tech has an outstanding reputation. Anyone will tell you that. Most Georgia Tech students will get several job outstanding job offers upon graduation.
+
+academic_calendar
+Candidate Sentence: Georgia Institute of Technology The Basics About Georgia Tech Georgia Tech is a public institution that was founded in 1885. It has a total undergraduate enrollment of 13,515, its setting is urban, and the campus size is 400 acres. It utilizes a semester-based academic calendar. Georgia Tech's ranking in the 2011 edition of Best Colleges is National Universities, 35.
+Candidate Sentence: Its in-state tuition and fees are $8,716; out-of-state tuition and fees are $26,926. Georgia Tech has an outstanding reputation. Anyone will tell you that. Most Georgia Tech students will get several job outstanding job offers upon graduation.
+
+setting
+Candidate Sentence: Georgia Institute of Technology The Basics About Georgia Tech Georgia Tech is a public institution that was founded in 1885. It has a total undergraduate enrollment of 13,515, its setting is urban, and the campus size is 400 acres. It utilizes a semester-based academic calendar. Georgia Tech's ranking in the 2011 edition of Best Colleges is National Universities, 35.
+Candidate Sentence: Its in-state tuition and fees are $8,716; out-of-state tuition and fees are $26,926. Georgia Tech has an outstanding reputation. Anyone will tell you that. Most Georgia Tech students will get several job outstanding job offers upon graduation.
+
+year_founded
+Candidate Sentence: Georgia Institute of Technology The Basics About Georgia Tech Georgia Tech is a public institution that was founded in 1885. It has a total undergraduate enrollment of 13,515, its setting is urban, and the campus size is 400 acres. It utilizes a semester-based academic calendar. Georgia Tech's ranking in the 2011 edition of Best Colleges is National Universities, 35.
+Candidate Sentence: Its in-state tuition and fees are $8,716; out-of-state tuition and fees are $26,926. Georgia Tech has an outstanding reputation. Anyone will tell you that. Most Georgia Tech students will get several job outstanding job offers upon graduation.

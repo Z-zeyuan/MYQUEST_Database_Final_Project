@@ -1,0 +1,15 @@
+university_name
+Candidate Sentence: St. Norbert College The Basics About St. Norbert College St. Norbert College is a private institution that was founded in 1898. It has a total undergraduate enrollment of 2,113, its setting is suburban, and the campus size is 93 acres.
+Candidate Sentence: It utilizes a semester-based academic calendar. St. Norbert College's ranking in the 2011 edition of Best Colleges is National Liberal Arts Colleges, 127.
+
+academic_calendar
+Candidate Sentence: St. Norbert College The Basics About St. Norbert College St. Norbert College is a private institution that was founded in 1898. It has a total undergraduate enrollment of 2,113, its setting is suburban, and the campus size is 93 acres.
+Candidate Sentence: It utilizes a semester-based academic calendar. St. Norbert College's ranking in the 2011 edition of Best Colleges is National Liberal Arts Colleges, 127.
+
+setting
+Candidate Sentence: St. Norbert College The Basics About St. Norbert College St. Norbert College is a private institution that was founded in 1898. It has a total undergraduate enrollment of 2,113, its setting is suburban, and the campus size is 93 acres.
+Candidate Sentence: It utilizes a semester-based academic calendar. St. Norbert College's ranking in the 2011 edition of Best Colleges is National Liberal Arts Colleges, 127.
+
+year_founded
+Candidate Sentence: St. Norbert College The Basics About St. Norbert College St. Norbert College is a private institution that was founded in 1898. It has a total undergraduate enrollment of 2,113, its setting is suburban, and the campus size is 93 acres.
+Candidate Sentence: It utilizes a semester-based academic calendar. St. Norbert College's ranking in the 2011 edition of Best Colleges is National Liberal Arts Colleges, 127.

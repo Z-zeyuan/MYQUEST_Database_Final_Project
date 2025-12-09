@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: Its tuition and fees are $28,370. Copyright © 2011 U.S
+Candidate Sentence: St. Scholastica's ranking in the 2011 edition of Best Colleges is Regional Universities (Midwest), 24. Its tuition and fees are $28,370.
+
+rank
+Candidate Sentence: Its tuition and fees are $28,370. Copyright © 2011 U.S
+Candidate Sentence: St. Scholastica's ranking in the 2011 edition of Best Colleges is Regional Universities (Midwest), 24. Its tuition and fees are $28,370.
+
+year_founded
+Candidate Sentence: Its tuition and fees are $28,370. Copyright © 2011 U.S
+Candidate Sentence: St. Scholastica's ranking in the 2011 edition of Best Colleges is Regional Universities (Midwest), 24. Its tuition and fees are $28,370.

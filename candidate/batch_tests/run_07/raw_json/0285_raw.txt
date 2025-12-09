@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "Missouri Southern State University", "rank": null, "year_founded": null, "university_data": null}}

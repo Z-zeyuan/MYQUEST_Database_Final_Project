@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "New College of Florida", "academic_calendar": "4-1-4-based", "campus_size": 114, "university_data": null, "based": null, "year_founded": 2001, "total_undergraduate_enrollment": 825}}

@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "Columbia College SC", "year_founded": 1854, "setting": "urban", "university_data": null, "suburban": null}}

@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "Converse College", "year_founded": 1889, "setting": "urban", "university_data": null, "suburban": null}}

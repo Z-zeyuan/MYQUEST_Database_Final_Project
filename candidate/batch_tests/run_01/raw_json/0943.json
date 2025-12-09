@@ -1,0 +1,17 @@
+{
+  "attributes": {
+    "university_name": "College of Mount St. Vincent",
+    "year_founded": 1847,
+    "rank": 117,
+    "university_data": {
+      "type": "private",
+      "undergraduate_enrollment": 1555,
+      "setting": "urban",
+      "campus_size_acres": 70,
+      "academic_calendar": "semester-based",
+      "ranking_year": 2011,
+      "ranking_category": "Regional Universities (North)",
+      "tuition_fees": 26910
+    }
+  }
+}

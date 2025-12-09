@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: The administration are greedy bastards who are trying to turn this school into a pure IVY league school with a strong liberal arts program, and feel that yearly 7% increases in tuition that you never see in scholarships or school programs is a good idea. This is supposed to be a tech school.
+Candidate Sentence: RPI's administrators aren't helping the situation with downtown Troy and aren't doing a good job at encouraging students to go and support the town much. The best thing about RPI is that everyone is smart and usually willing to help you out for nothing in return.
+
+year_founded
+Candidate Sentence: The administration are greedy bastards who are trying to turn this school into a pure IVY league school with a strong liberal arts program, and feel that yearly 7% increases in tuition that you never see in scholarships or school programs is a good idea. This is supposed to be a tech school.
+Candidate Sentence: RPI's administrators aren't helping the situation with downtown Troy and aren't doing a good job at encouraging students to go and support the town much. The best thing about RPI is that everyone is smart and usually willing to help you out for nothing in return.
+
+setting
+Candidate Sentence: The administration are greedy bastards who are trying to turn this school into a pure IVY league school with a strong liberal arts program, and feel that yearly 7% increases in tuition that you never see in scholarships or school programs is a good idea. This is supposed to be a tech school.
+Candidate Sentence: RPI's administrators aren't helping the situation with downtown Troy and aren't doing a good job at encouraging students to go and support the town much. The best thing about RPI is that everyone is smart and usually willing to help you out for nothing in return.

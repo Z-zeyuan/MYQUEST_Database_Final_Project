@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "George Washington University", "year_founded": 1821, "setting": "urban", "university_data": null, "suburban": null}}

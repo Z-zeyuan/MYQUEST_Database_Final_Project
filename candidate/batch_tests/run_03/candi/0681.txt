@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: We have some of the best traditions that have been going on since the university was established. I can't really think of anything I would want to change at the university.
+Candidate Sentence: I can't really think of anything I would want to change at the university
+
+year_founded
+Candidate Sentence: We have some of the best traditions that have been going on since the university was established. I can't really think of anything I would want to change at the university.
+Candidate Sentence: I can't really think of anything I would want to change at the university
+
+setting
+Candidate Sentence: We have some of the best traditions that have been going on since the university was established. I can't really think of anything I would want to change at the university.
+Candidate Sentence: I can't really think of anything I would want to change at the university

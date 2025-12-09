@@ -1,0 +1,5 @@
+university_name
+Candidate Sentence: University of South Alabama The Basics About South Alabama South Alabama is a public institution that was founded in 1963. It has a total undergraduate enrollment of 11,408, its setting is suburban, and the campus size is 1,224 acres.
+
+rank
+Candidate Sentence: University of South Alabama The Basics About South Alabama South Alabama is a public institution that was founded in 1963. It has a total undergraduate enrollment of 11,408, its setting is suburban, and the campus size is 1,224 acres.

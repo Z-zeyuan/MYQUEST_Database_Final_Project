@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "University of California--Riverside", "setting": "urban", "total_undergraduate_enrollment": 16996, "university_data": null, "urban": null}}

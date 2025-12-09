@@ -1,0 +1,8 @@
+university_name
+Candidate Sentence: Chestnut Hill College The Basics About Chestnut Hill College Chestnut Hill College is a private institution that was founded in 1924. It has a total undergraduate enrollment of 1,480, its setting is suburban, and the campus size is 75 acres.
+
+setting
+Candidate Sentence: Chestnut Hill College The Basics About Chestnut Hill College Chestnut Hill College is a private institution that was founded in 1924. It has a total undergraduate enrollment of 1,480, its setting is suburban, and the campus size is 75 acres.
+
+rank
+Candidate Sentence: Chestnut Hill College The Basics About Chestnut Hill College Chestnut Hill College is a private institution that was founded in 1924. It has a total undergraduate enrollment of 1,480, its setting is suburban, and the campus size is 75 acres.

@@ -1,0 +1,26 @@
+(                          file  ... total_undergraduate_enrollment
+0                         0031  ...                         4678.0
+1                         0046  ...                         2417.0
+2                         0072  ...                         8524.0
+3                         0092  ...                         1496.0
+4                         0101  ...                        19702.0
+..                         ...  ...                            ...
+86                     Atlanta  ...                            NaN
+87                     Thunder  ...                            NaN
+88  Thunderbirds_(_TV_series_)  ...                            NaN
+89                     Toronto  ...                            NaN
+90             Track_and_field  ...                            NaN
+
+[91 rows x 8 columns],                    university_name academic_calendar  campus_size
+0               Hamline University       4-1-4-based         60.0
+1                Hampshire College       4-1-4-based        800.0
+2                 Hastings College       4-1-4-based        109.0
+3               Hollins University       4-1-4-based        475.0
+4                   Luther College       4-1-4-based        200.0
+5   Massachusetts Maritime Academy       4-1-4-based         55.0
+6                Bethel University       4-1-4-based        247.0
+7           New College of Florida       4-1-4-based        114.0
+8      Oklahoma Baptist University       4-1-4-based        200.0
+9                 Union University       4-1-4-based        360.0
+10                Williams College       4-1-4-based        450.0
+11                Converse College       4-1-4-based         70.0)

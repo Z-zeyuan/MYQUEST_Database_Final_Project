@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: St. Louis University The Basics About St. Louis University St. Louis University is a private institution that was founded in 1818. It has a total undergraduate enrollment of 8,119, its setting is urban, and the campus size is 235 acres.
+Candidate Sentence: The university continued to earn national accolades for its academic excellence
+
+setting
+Candidate Sentence: St. Louis University The Basics About St. Louis University St. Louis University is a private institution that was founded in 1818. It has a total undergraduate enrollment of 8,119, its setting is urban, and the campus size is 235 acres.
+Candidate Sentence: The university continued to earn national accolades for its academic excellence
+
+rank
+Candidate Sentence: St. Louis University The Basics About St. Louis University St. Louis University is a private institution that was founded in 1818. It has a total undergraduate enrollment of 8,119, its setting is urban, and the campus size is 235 acres.
+Candidate Sentence: The university continued to earn national accolades for its academic excellence

@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: Hastings College The Basics About Hastings Hastings is a private institution that was founded in 1882. It has a total undergraduate enrollment of 1,104, its setting is suburban, and the campus size is 109 acres.
+Candidate Sentence: Copyright © 2011 U.S. News & World Report, L.P. All rights reserved. Use of this Web site constitutes acceptance of our Terms and Conditions of Use and Privacy Policy.
+
+rank
+Candidate Sentence: Hastings College The Basics About Hastings Hastings is a private institution that was founded in 1882. It has a total undergraduate enrollment of 1,104, its setting is suburban, and the campus size is 109 acres.
+Candidate Sentence: Copyright © 2011 U.S. News & World Report, L.P. All rights reserved. Use of this Web site constitutes acceptance of our Terms and Conditions of Use and Privacy Policy.
+
+year_founded
+Candidate Sentence: Hastings College The Basics About Hastings Hastings is a private institution that was founded in 1882. It has a total undergraduate enrollment of 1,104, its setting is suburban, and the campus size is 109 acres.
+Candidate Sentence: Copyright © 2011 U.S. News & World Report, L.P. All rights reserved. Use of this Web site constitutes acceptance of our Terms and Conditions of Use and Privacy Policy.

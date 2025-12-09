@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: a few stupid students had been harassing others and we as a student body decided we wouldn't stand for it and we united together in opposition to hate
+Candidate Sentence: a few stupid students had been harassing others and we as a student body decided we wouldn't stand for it and we united together in opposition to hate. everyone seems really proud to be at Denison, we there's not as much school spirit in the traditional sense of caring a ton about our sports teams.
+
+rank
+Candidate Sentence: a few stupid students had been harassing others and we as a student body decided we wouldn't stand for it and we united together in opposition to hate
+Candidate Sentence: a few stupid students had been harassing others and we as a student body decided we wouldn't stand for it and we united together in opposition to hate. everyone seems really proud to be at Denison, we there's not as much school spirit in the traditional sense of caring a ton about our sports teams.
+
+year_founded
+Candidate Sentence: a few stupid students had been harassing others and we as a student body decided we wouldn't stand for it and we united together in opposition to hate
+Candidate Sentence: a few stupid students had been harassing others and we as a student body decided we wouldn't stand for it and we united together in opposition to hate. everyone seems really proud to be at Denison, we there's not as much school spirit in the traditional sense of caring a ton about our sports teams.

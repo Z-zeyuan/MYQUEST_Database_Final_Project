@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "University of South Alabama", "setting": "suburban", "rank": 52, "university_data": null, "rural": null}}

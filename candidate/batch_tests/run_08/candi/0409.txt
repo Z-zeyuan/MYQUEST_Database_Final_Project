@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: Piedmont College The Basics About Piedmont College Piedmont College is a private institution that was founded in 1897. It has a total undergraduate enrollment of 1,268, its setting is rural, and the campus size is 300 acres.
+Candidate Sentence: It utilizes a semester-based academic calendar. Piedmont College's ranking in the 2011 edition of Best Colleges is Regional Universities (South), 69.
+
+setting
+Candidate Sentence: Piedmont College The Basics About Piedmont College Piedmont College is a private institution that was founded in 1897. It has a total undergraduate enrollment of 1,268, its setting is rural, and the campus size is 300 acres.
+Candidate Sentence: It utilizes a semester-based academic calendar. Piedmont College's ranking in the 2011 edition of Best Colleges is Regional Universities (South), 69.
+
+rank
+Candidate Sentence: Piedmont College The Basics About Piedmont College Piedmont College is a private institution that was founded in 1897. It has a total undergraduate enrollment of 1,268, its setting is rural, and the campus size is 300 acres.
+Candidate Sentence: It utilizes a semester-based academic calendar. Piedmont College's ranking in the 2011 edition of Best Colleges is Regional Universities (South), 69.

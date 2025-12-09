@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: In one direction is the beach and a bunch of boutique shops. In the other direction is tons of restaurants, the mall, the movies, Target, and anything else that a college student would need
+Candidate Sentence: In one direction is the beach and a bunch of boutique shops. In the other direction is tons of restaurants, the mall, the movies, Target, and anything else that a college student would need.
+
+setting
+Candidate Sentence: In one direction is the beach and a bunch of boutique shops. In the other direction is tons of restaurants, the mall, the movies, Target, and anything else that a college student would need
+Candidate Sentence: In one direction is the beach and a bunch of boutique shops. In the other direction is tons of restaurants, the mall, the movies, Target, and anything else that a college student would need.
+
+total_undergraduate_enrollment
+Candidate Sentence: In one direction is the beach and a bunch of boutique shops. In the other direction is tons of restaurants, the mall, the movies, Target, and anything else that a college student would need
+Candidate Sentence: In one direction is the beach and a bunch of boutique shops. In the other direction is tons of restaurants, the mall, the movies, Target, and anything else that a college student would need.

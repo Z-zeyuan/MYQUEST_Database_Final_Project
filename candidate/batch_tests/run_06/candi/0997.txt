@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: It utilizes a 4-1-4-based academic calendar. Davis and Elkins College's ranking in the 2011 edition of Best Colleges is Regional Colleges (South), 27.
+Candidate Sentence: Davis and Elkins College The Basics About Davis and Elkins College Davis and Elkins College is a private institution that was founded in 1904. It has a total undergraduate enrollment of 710, its setting is rural, and the campus size is 170 acres.
+
+academic_calendar
+Candidate Sentence: It utilizes a 4-1-4-based academic calendar. Davis and Elkins College's ranking in the 2011 edition of Best Colleges is Regional Colleges (South), 27.
+Candidate Sentence: Davis and Elkins College The Basics About Davis and Elkins College Davis and Elkins College is a private institution that was founded in 1904. It has a total undergraduate enrollment of 710, its setting is rural, and the campus size is 170 acres.
+
+total_undergraduate_enrollment
+Candidate Sentence: It utilizes a 4-1-4-based academic calendar. Davis and Elkins College's ranking in the 2011 edition of Best Colleges is Regional Colleges (South), 27.
+Candidate Sentence: Davis and Elkins College The Basics About Davis and Elkins College Davis and Elkins College is a private institution that was founded in 1904. It has a total undergraduate enrollment of 710, its setting is rural, and the campus size is 170 acres.

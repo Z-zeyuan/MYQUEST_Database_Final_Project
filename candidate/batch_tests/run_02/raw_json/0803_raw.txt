@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "Virginia Union University", "setting": "urban", "total_undergraduate_enrollment": 1307, "university_data": null, "urban": null}}

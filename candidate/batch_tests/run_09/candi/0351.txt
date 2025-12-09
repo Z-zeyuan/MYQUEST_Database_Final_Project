@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: North Carolina Wesleyan College The Basics About North Carolina Wesleyan North Carolina Wesleyan is a private institution that was founded in 1956. It has a total undergraduate enrollment of 1,449, its setting is suburban, and the campus size is 200 acres.
+Candidate Sentence: It also provides strong student support services and encourages student development through co-curricular and extra-curricular activities. The Adult Degree program is designed for students who wish to strengthen their academic background, enhance their professional knowledge and skills, and advance their careers.
+
+setting
+Candidate Sentence: North Carolina Wesleyan College The Basics About North Carolina Wesleyan North Carolina Wesleyan is a private institution that was founded in 1956. It has a total undergraduate enrollment of 1,449, its setting is suburban, and the campus size is 200 acres.
+Candidate Sentence: It also provides strong student support services and encourages student development through co-curricular and extra-curricular activities. The Adult Degree program is designed for students who wish to strengthen their academic background, enhance their professional knowledge and skills, and advance their careers.
+
+year_founded
+Candidate Sentence: North Carolina Wesleyan College The Basics About North Carolina Wesleyan North Carolina Wesleyan is a private institution that was founded in 1956. It has a total undergraduate enrollment of 1,449, its setting is suburban, and the campus size is 200 acres.
+Candidate Sentence: It also provides strong student support services and encourages student development through co-curricular and extra-curricular activities. The Adult Degree program is designed for students who wish to strengthen their academic background, enhance their professional knowledge and skills, and advance their careers.

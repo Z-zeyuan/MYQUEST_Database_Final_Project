@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: Hamline University Hamline University The Basics About Hamline University Hamline University is a private institution that was founded in 1854. It has a total undergraduate enrollment of 1,921, its setting is urban, and the campus size is 60 acres.
+Candidate Sentence: Its tuition and fees are $30,503. Founded in 1854, Hamline also is Minnesota's first university and among the first coeducational institutions in the nation.
+
+rank
+Candidate Sentence: Hamline University Hamline University The Basics About Hamline University Hamline University is a private institution that was founded in 1854. It has a total undergraduate enrollment of 1,921, its setting is urban, and the campus size is 60 acres.
+Candidate Sentence: Its tuition and fees are $30,503. Founded in 1854, Hamline also is Minnesota's first university and among the first coeducational institutions in the nation.
+
+year_founded
+Candidate Sentence: Hamline University Hamline University The Basics About Hamline University Hamline University is a private institution that was founded in 1854. It has a total undergraduate enrollment of 1,921, its setting is urban, and the campus size is 60 acres.
+Candidate Sentence: Its tuition and fees are $30,503. Founded in 1854, Hamline also is Minnesota's first university and among the first coeducational institutions in the nation.

@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "Hollins University", "setting": "suburban", "year_founded": 1842, "university_data": null, "rural": null}}

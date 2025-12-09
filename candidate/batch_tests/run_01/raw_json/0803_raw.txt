@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "Virginia Union University", "year_founded": 1865, "rank": 64, "university_data": {"total_undergraduate_enrollment": 1307, "setting": "urban", "campus_size_acres": 100, "academic_calendar": "semester-based", "ranking_edition_year": 2011, "ranking_category": "Regional Colleges (South)"}}}

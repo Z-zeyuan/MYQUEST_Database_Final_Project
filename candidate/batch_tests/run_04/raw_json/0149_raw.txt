@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "Hollins University", "rank": 105, "university_data": {"type": "private", "founded": 1842, "undergraduate_enrollment": 796, "setting": "suburban", "campus_size_acres": 475, "academic_calendar": "4-1-4-based", "tuition_fees": 29475, "ranking_year": 2011, "ranking_category": "National Liberal Arts Colleges"}}}

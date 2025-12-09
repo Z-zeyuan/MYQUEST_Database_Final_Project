@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "University of Kansas", "academic_calendar": "semester-based", "campus_size": 1000, "university_data": null, "based": null, "year_founded": 1866, "total_undergraduate_enrollment": 21066}}

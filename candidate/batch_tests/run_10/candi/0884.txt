@@ -1,0 +1,19 @@
+university_name
+Candidate Sentence: Williams College The Basics About Williams College Williams College is a private institution that was founded in 1793. It has a total undergraduate enrollment of 2,067, its setting is rural, and the campus size is 450 acres.
+Candidate Sentence: It utilizes a 4-1-4-based academic calendar. Williams College's ranking in the 2011 edition of Best Colleges is National Liberal Arts Colleges, 1.
+
+academic_calendar
+Candidate Sentence: Williams College The Basics About Williams College Williams College is a private institution that was founded in 1793. It has a total undergraduate enrollment of 2,067, its setting is rural, and the campus size is 450 acres.
+Candidate Sentence: It utilizes a 4-1-4-based academic calendar. Williams College's ranking in the 2011 edition of Best Colleges is National Liberal Arts Colleges, 1.
+
+campus_size
+Candidate Sentence: Williams College The Basics About Williams College Williams College is a private institution that was founded in 1793. It has a total undergraduate enrollment of 2,067, its setting is rural, and the campus size is 450 acres.
+Candidate Sentence: It utilizes a 4-1-4-based academic calendar. Williams College's ranking in the 2011 edition of Best Colleges is National Liberal Arts Colleges, 1.
+
+year_founded
+Candidate Sentence: Williams College The Basics About Williams College Williams College is a private institution that was founded in 1793. It has a total undergraduate enrollment of 2,067, its setting is rural, and the campus size is 450 acres.
+Candidate Sentence: It utilizes a 4-1-4-based academic calendar. Williams College's ranking in the 2011 edition of Best Colleges is National Liberal Arts Colleges, 1.
+
+total_undergraduate_enrollment
+Candidate Sentence: Williams College The Basics About Williams College Williams College is a private institution that was founded in 1793. It has a total undergraduate enrollment of 2,067, its setting is rural, and the campus size is 450 acres.
+Candidate Sentence: It utilizes a 4-1-4-based academic calendar. Williams College's ranking in the 2011 edition of Best Colleges is National Liberal Arts Colleges, 1.

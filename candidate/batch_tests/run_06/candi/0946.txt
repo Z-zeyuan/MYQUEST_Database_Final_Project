@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: It utilizes a semester-based academic calendar. Elms College's ranking in the 2011 edition of Best Colleges is Regional Colleges (North), 36.
+Candidate Sentence: College of Our Lady of the Elms The Basics About Elms College Elms College is a private institution that was founded in 1928. It has a total undergraduate enrollment of N/A and its setting is suburban.
+
+academic_calendar
+Candidate Sentence: It utilizes a semester-based academic calendar. Elms College's ranking in the 2011 edition of Best Colleges is Regional Colleges (North), 36.
+Candidate Sentence: College of Our Lady of the Elms The Basics About Elms College Elms College is a private institution that was founded in 1928. It has a total undergraduate enrollment of N/A and its setting is suburban.
+
+total_undergraduate_enrollment
+Candidate Sentence: It utilizes a semester-based academic calendar. Elms College's ranking in the 2011 edition of Best Colleges is Regional Colleges (North), 36.
+Candidate Sentence: College of Our Lady of the Elms The Basics About Elms College Elms College is a private institution that was founded in 1928. It has a total undergraduate enrollment of N/A and its setting is suburban.

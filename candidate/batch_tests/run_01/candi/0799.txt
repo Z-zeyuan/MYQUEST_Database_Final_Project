@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: It is also centrally located in the city, not to mention only a few hours away from Washington, D.C., Virginia Beach, and Williamsburg. So much to do and so little time to do it in.
+Candidate Sentence: I will always remember the struggles of getting started, the assistance from CPC and the encouragement from the VCU faculty that helped bring this dream into a reality. It is something that has changed my life forever and I will always remember the lessons that this experience has taught me.
+
+year_founded
+Candidate Sentence: It is also centrally located in the city, not to mention only a few hours away from Washington, D.C., Virginia Beach, and Williamsburg. So much to do and so little time to do it in.
+Candidate Sentence: I will always remember the struggles of getting started, the assistance from CPC and the encouragement from the VCU faculty that helped bring this dream into a reality. It is something that has changed my life forever and I will always remember the lessons that this experience has taught me.
+
+rank
+Candidate Sentence: It is also centrally located in the city, not to mention only a few hours away from Washington, D.C., Virginia Beach, and Williamsburg. So much to do and so little time to do it in.
+Candidate Sentence: I will always remember the struggles of getting started, the assistance from CPC and the encouragement from the VCU faculty that helped bring this dream into a reality. It is something that has changed my life forever and I will always remember the lessons that this experience has taught me.

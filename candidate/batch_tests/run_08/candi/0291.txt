@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: Monmouth University The Basics About Monmouth University Monmouth University is a private institution that was founded in 1933. It has a total undergraduate enrollment of 4,681, its setting is suburban, and the campus size is 156 acres.
+Candidate Sentence: The University also provides a safe and secure environment for all students
+
+setting
+Candidate Sentence: Monmouth University The Basics About Monmouth University Monmouth University is a private institution that was founded in 1933. It has a total undergraduate enrollment of 4,681, its setting is suburban, and the campus size is 156 acres.
+Candidate Sentence: The University also provides a safe and secure environment for all students
+
+rank
+Candidate Sentence: Monmouth University The Basics About Monmouth University Monmouth University is a private institution that was founded in 1933. It has a total undergraduate enrollment of 4,681, its setting is suburban, and the campus size is 156 acres.
+Candidate Sentence: The University also provides a safe and secure environment for all students

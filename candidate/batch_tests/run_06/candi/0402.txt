@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: It utilizes a semester-based academic calendar. Penn College's ranking in the 2011 edition of Best Colleges is Regional Colleges (North), 31
+Candidate Sentence: It utilizes a semester-based academic calendar. Penn College's ranking in the 2011 edition of Best Colleges is Regional Colleges (North), 31.
+
+academic_calendar
+Candidate Sentence: It utilizes a semester-based academic calendar. Penn College's ranking in the 2011 edition of Best Colleges is Regional Colleges (North), 31
+Candidate Sentence: It utilizes a semester-based academic calendar. Penn College's ranking in the 2011 edition of Best Colleges is Regional Colleges (North), 31.
+
+total_undergraduate_enrollment
+Candidate Sentence: It utilizes a semester-based academic calendar. Penn College's ranking in the 2011 edition of Best Colleges is Regional Colleges (North), 31
+Candidate Sentence: It utilizes a semester-based academic calendar. Penn College's ranking in the 2011 edition of Best Colleges is Regional Colleges (North), 31.

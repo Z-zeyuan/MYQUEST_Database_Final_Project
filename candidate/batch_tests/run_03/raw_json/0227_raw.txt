@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "Luther College", "year_founded": 1861, "setting": "rural", "university_data": null, "suburban": null}}

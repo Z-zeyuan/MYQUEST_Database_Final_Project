@@ -1,0 +1,8 @@
+university_name
+Candidate Sentence: Davis and Elkins College The Basics About Davis and Elkins College Davis and Elkins College is a private institution that was founded in 1904. It has a total undergraduate enrollment of 710, its setting is rural, and the campus size is 170 acres.
+
+setting
+Candidate Sentence: Davis and Elkins College The Basics About Davis and Elkins College Davis and Elkins College is a private institution that was founded in 1904. It has a total undergraduate enrollment of 710, its setting is rural, and the campus size is 170 acres.
+
+rank
+Candidate Sentence: Davis and Elkins College The Basics About Davis and Elkins College Davis and Elkins College is a private institution that was founded in 1904. It has a total undergraduate enrollment of 710, its setting is rural, and the campus size is 170 acres.

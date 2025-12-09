@@ -1,0 +1,22 @@
+{
+  "attributes": {
+    "university_name": "University of South Carolina--Upstate",
+    "rank": 28,
+    "university_data": {
+      "founded": 1967,
+      "undergraduate_enrollment": 5291,
+      "setting": "urban",
+      "campus_size_acres": 300,
+      "academic_calendar": "semester-based",
+      "ranking_category": "Regional Colleges (South)",
+      "ranking_year": 2011,
+      "in_state_tuition_fees": 9317,
+      "out_of_state_tuition_fees": 18389,
+      "campuses": [
+        "largely resident campus in Spartanburg",
+        "campus in Greenville for commuting junior and senior level students"
+      ],
+      "description": "As the fastest growing university in South Carolina"
+    }
+  }
+}

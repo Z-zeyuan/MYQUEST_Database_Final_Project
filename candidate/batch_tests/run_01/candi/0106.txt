@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: Georgia Institute of Technology The Basics About Georgia Tech Georgia Tech is a public institution that was founded in 1885. It has a total undergraduate enrollment of 13,515, its setting is urban, and the campus size is 400 acres.
+Candidate Sentence: Georgia Tech is DEFINITELY a difficult school
+
+year_founded
+Candidate Sentence: Georgia Institute of Technology The Basics About Georgia Tech Georgia Tech is a public institution that was founded in 1885. It has a total undergraduate enrollment of 13,515, its setting is urban, and the campus size is 400 acres.
+Candidate Sentence: Georgia Tech is DEFINITELY a difficult school
+
+rank
+Candidate Sentence: Georgia Institute of Technology The Basics About Georgia Tech Georgia Tech is a public institution that was founded in 1885. It has a total undergraduate enrollment of 13,515, its setting is urban, and the campus size is 400 acres.
+Candidate Sentence: Georgia Tech is DEFINITELY a difficult school

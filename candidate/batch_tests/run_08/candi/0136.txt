@@ -1,0 +1,8 @@
+university_name
+Candidate Sentence: Harvey Mudd College The Basics About Harvey Mudd College Harvey Mudd College is a private institution that was founded in 1955. It has a total undergraduate enrollment of 757, its setting is suburban, and the campus size is 33 acres.
+
+setting
+Candidate Sentence: Harvey Mudd College The Basics About Harvey Mudd College Harvey Mudd College is a private institution that was founded in 1955. It has a total undergraduate enrollment of 757, its setting is suburban, and the campus size is 33 acres.
+
+rank
+Candidate Sentence: Harvey Mudd College The Basics About Harvey Mudd College Harvey Mudd College is a private institution that was founded in 1955. It has a total undergraduate enrollment of 757, its setting is suburban, and the campus size is 33 acres.

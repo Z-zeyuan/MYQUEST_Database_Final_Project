@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "Knox College", "setting": "urban", "year_founded": 1837, "university_data": null, "rural": null}}

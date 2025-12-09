@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "Hastings College", "rank": 174, "university_data": {"type": "private", "founded": 1882, "undergraduate_enrollment": 1104, "setting": "suburban", "campus_size_acres": 109, "academic_calendar": "4-1-4-based", "tuition_fees": 22620, "ranking_year": 2011, "ranking_category": "National Liberal Arts Colleges"}}}

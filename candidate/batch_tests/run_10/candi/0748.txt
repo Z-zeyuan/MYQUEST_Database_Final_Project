@@ -1,0 +1,19 @@
+university_name
+Candidate Sentence: The Spartanburg campus, located on 280 acres in the Piedmont foothills, offers exceptional facilities such as the Humanities and Performing Arts Center, Campus Life Center, Susan Jacobs Arboretum, Palmetto House and the Louis P. Howell Athletic Complex
+Candidate Sentence: University of South Carolina--Upstate The Basics About USC Upstate USC Upstate is a public institution that was founded in 1967. It has a total undergraduate enrollment of 5,291, its setting is urban, and the campus size is 300 acres.
+
+academic_calendar
+Candidate Sentence: The Spartanburg campus, located on 280 acres in the Piedmont foothills, offers exceptional facilities such as the Humanities and Performing Arts Center, Campus Life Center, Susan Jacobs Arboretum, Palmetto House and the Louis P. Howell Athletic Complex
+Candidate Sentence: University of South Carolina--Upstate The Basics About USC Upstate USC Upstate is a public institution that was founded in 1967. It has a total undergraduate enrollment of 5,291, its setting is urban, and the campus size is 300 acres.
+
+campus_size
+Candidate Sentence: The Spartanburg campus, located on 280 acres in the Piedmont foothills, offers exceptional facilities such as the Humanities and Performing Arts Center, Campus Life Center, Susan Jacobs Arboretum, Palmetto House and the Louis P. Howell Athletic Complex
+Candidate Sentence: University of South Carolina--Upstate The Basics About USC Upstate USC Upstate is a public institution that was founded in 1967. It has a total undergraduate enrollment of 5,291, its setting is urban, and the campus size is 300 acres.
+
+year_founded
+Candidate Sentence: The Spartanburg campus, located on 280 acres in the Piedmont foothills, offers exceptional facilities such as the Humanities and Performing Arts Center, Campus Life Center, Susan Jacobs Arboretum, Palmetto House and the Louis P. Howell Athletic Complex
+Candidate Sentence: University of South Carolina--Upstate The Basics About USC Upstate USC Upstate is a public institution that was founded in 1967. It has a total undergraduate enrollment of 5,291, its setting is urban, and the campus size is 300 acres.
+
+total_undergraduate_enrollment
+Candidate Sentence: The Spartanburg campus, located on 280 acres in the Piedmont foothills, offers exceptional facilities such as the Humanities and Performing Arts Center, Campus Life Center, Susan Jacobs Arboretum, Palmetto House and the Louis P. Howell Athletic Complex
+Candidate Sentence: University of South Carolina--Upstate The Basics About USC Upstate USC Upstate is a public institution that was founded in 1967. It has a total undergraduate enrollment of 5,291, its setting is urban, and the campus size is 300 acres.

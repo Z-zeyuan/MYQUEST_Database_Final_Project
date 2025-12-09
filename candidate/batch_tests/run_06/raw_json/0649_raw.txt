@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "UCR", "academic_calendar": "quarter-based", "total_undergraduate_enrollment": null, "university_data": null, "semester": null}}

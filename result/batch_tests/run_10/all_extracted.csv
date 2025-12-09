@@ -1,0 +1,92 @@
+file,university_name,academic_calendar,campus_size,university_data,based,year_founded,total_undergraduate_enrollment
+0031,Auburn University--Montgomery,semester-based,500.0,,,1967.0,4678.0
+0046,Barnard College,semester-based,4.0,,,1889.0,2417.0
+0072,Fairleigh Dickinson University,semester-based,266.0,,,1942.0,8524.0
+0092,Freed-Hardeman University,semester-based,120.0,,,1869.0,1496.0
+0101,George Mason University,semester-based,806.0,,,1972.0,19702.0
+0103,Georgetown University,semester-based,104.0,,,1789.0,7433.0
+0104,George Washington University,semester-based,43.0,,,1821.0,10558.0
+0106,Georgia Tech,,,,,,
+0108,Georgia Southwestern State University,semester-based,325.0,,,1906.0,2659.0
+0126,Hamline University,4-1-4-based,60.0,,,1854.0,1921.0
+0128,Hampshire College,4-1-4-based,800.0,,,1965.0,1463.0
+0136,Harvey Mudd College,semester-based,33.0,,,1955.0,757.0
+0137,Hastings College,4-1-4-based,109.0,,,1882.0,1104.0
+0149,Hollins University,4-1-4-based,475.0,,,1842.0,796.0
+0185,Kennesaw State University,semester-based,384.0,,,1963.0,20304.0
+0193,Knox College,trimester-based,82.0,,,1837.0,1407.0
+0194,Kutztown University of Pennsylvania,semester-based academic calendar,325.0,,,1866.0,9614.0
+0200,Lander University,semester-based,100.0,,,1872.0,
+0204,Lawrence,,,,"Appleton, Wisconsin",,1450.0
+0214,Lewis University,semester-based,135.0,,,1932.0,4079.0
+0227,Luther College,4-1-4-based,200.0,,,1861.0,2519.0
+0232,Macalester College,semester-based,53.0,,urban,1874.0,1996.0
+0255,Massachusetts Maritime Academy,4-1-4-based,55.0,,,1891.0,1185.0
+0285,Missouri Southern State University,,,,,,
+0291,Monmouth University,semester-based,156.0,,,1933.0,4681.0
+0292,Montana State University,semester-based,1780.0,,,1893.0,10840.0
+0295,Montana Tech of the University of Montana,semester-based,108.0,,,1893.0,2560.0
+0319,Bethel University,4-1-4-based,247.0,,,1871.0,3421.0
+0334,Mount Vernon Nazarene University,4-1-4-based,401.0,,,1968.0,2074.0
+0341,New College of Florida,4-1-4-based,114.0,,,2001.0,825.0
+0347,New York University,semester-based,,,urban,1831.0,21638.0
+0351,North Carolina Wesleyan College,semester-based,200.0,,,1956.0,1449.0
+0354,North Dakota State University,semester-based,258.0,,,1890.0,11733.0
+0366,Northwestern State University of Louisiana,semester-based,916.0,,,1884.0,8141.0
+0384,Oklahoma Baptist University,4-1-4-based,200.0,,,1910.0,1714.0
+0402,Pennsylvania College of Technology,semester-based,996.0,,,1941.0,6409.0
+0409,Piedmont College,semester-based,300.0,,,1897.0,1268.0
+0434,Rensselaer Polytechnic Institute,semester-based,284.0,,,1824.0,5659.0
+0435,Rhode Island College,semester-based,180.0,,,1854.0,7883.0
+0450,Rollins College,semester-based,70.0,,,1885.0,1773.0
+0467,Santa Fe University of Art and Design,semester-based,60.0,,,1874.0,195.0
+0477,Shepherd University,semester-based,325.0,,,1871.0,4102.0
+0489,Southeastern University,semester-based,88.0,,,1935.0,2665.0
+0506,Southwest Minnesota State University,semester-based,216.0,,,1963.0,6221.0
+0537,St. Louis University,semester-based,235.0,,,1818.0,8119.0
+0546,St. Norbert College,semester-based,93.0,,,1898.0,2113.0
+0573,Syracuse University,semester-based,200.0,,,1870.0,13736.0
+0588,Briar Cliff University,trimester-based,70.0,,,1930.0,1079.0
+0617,Towson University,semester-based,328.0,,,1866.0,17148.0
+0626,Tulane University,semester-based,110.0,,,1834.0,7210.0
+0630,Union University,4-1-4-based,360.0,,,1823.0,2780.0
+0633,United States Merchant Marine Academy,trimester-based,82.0,,,1943.0,964.0
+0646,University of California--Davis,quarter-based,5200.0,,,1905.0,24655.0
+0649,University of California--Riverside,quarter-based,1200.0,,,1954.0,16996.0
+0653,University of Central Arkansas,semester-based,262.0,,,1907.0,10146.0
+0681,University of Kansas,semester-based,1000.0,,,1866.0,21066.0
+0723,University of North Carolina--Wilmington,semester-based,661.0,,,1947.0,11197.0
+0742,University of Science and Arts of Oklahoma,trimester-based,75.0,,,1908.0,1087.0
+0745,University of South Alabama,semester-based,1224.0,,,1963.0,11408.0
+0748,University of South Carolina--Upstate,semester-based,300.0,,,1967.0,5291.0
+0792,Valparaiso University,semester-based,320.0,,,1859.0,2888.0
+0799,Virginia Commonwealth University,semester-based,143.0,,,1838.0,23149.0
+0802,Virginia Tech,semester-based,2600.0,,,1872.0,23558.0
+0803,Virginia Union University,semester-based,100.0,,,1865.0,1307.0
+0806,Wake Forest University,semester-based,340.0,,,1834.0,4569.0
+0826,Wesleyan College,semester-based,200.0,,,1836.0,624.0
+0842,Westmont College,semester-based,130.0,,,1937.0,1304.0
+0859,California State University--Fresno,semester-based,327.0,,,1911.0,18216.0
+0860,California State University--Fullerton,semester-based,236.0,,,1957.0,30737.0
+0884,Williams College,4-1-4-based,450.0,,,1793.0,2067.0
+0894,Woodbury University,semester-based,22.0,,,1884.0,1301.0
+0922,Chestnut Hill College,semester-based,75.0,,,1924.0,1480.0
+0941,College of Idaho,other-based,50.0,,,1891.0,1002.0
+0943,College of Mount St. Vincent,semester-based,70.0,,,1847.0,1555.0
+0951,College of St. Scholastica,semester-based,186.0,,,1912.0,2821.0
+0952,College of the Atlantic,trimester-based,35.0,,,1969.0,336.0
+0955,College of William and Mary,semester-based,1200.0,,,1693.0,5836.0
+0962,Columbia College SC,semester-based,53.0,,,1854.0,1189.0
+0965,Concordia College--Moorhead,semester-based,113.0,,,1891.0,2788.0
+0969,Concordia University Chicago,semester-based,40.0,,,1864.0,1270.0
+0975,Converse College,4-1-4-based,70.0,,,1889.0,729.0
+0978,Cornell College,other-based,129.0,,,1853.0,1133.0
+0982,Crown College,semester-based,215.0,,,1916.0,1061.0
+1001,Denison University,semester-based,850.0,,,1831.0,2267.0
+1011,Drake University,semester-based,150.0,,,1881.0,3548.0
+American_Beauty_(_1999_film_),,,,,,,
+Atlanta,,,,,,,
+Thunder,,,,,,,
+Thunderbirds_(_TV_series_),,,,,,,
+Toronto,,,,,,,
+Track_and_field,,,,,,,

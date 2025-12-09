@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "Westmont College", "academic_calendar": "semester-based", "setting": "suburban", "university_data": null, "quarter": null, "based": null, "urban": null, "year_founded": 1937}}

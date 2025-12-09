@@ -1,0 +1,5 @@
+university_name
+Candidate Sentence: University of Science and Arts of Oklahoma The Basics About University of Science and Arts University of Science and Arts is a public institution that was founded in 1908. It has a total undergraduate enrollment of 1,087, its setting is rural, and the campus size is 75 acres.
+
+rank
+Candidate Sentence: University of Science and Arts of Oklahoma The Basics About University of Science and Arts University of Science and Arts is a public institution that was founded in 1908. It has a total undergraduate enrollment of 1,087, its setting is rural, and the campus size is 75 acres.

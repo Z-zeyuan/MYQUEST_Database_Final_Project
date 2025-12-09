@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "Chestnut Hill College", "academic_calendar": "semester-based", "total_undergraduate_enrollment": 1480, "university_data": null, "semester": null}}

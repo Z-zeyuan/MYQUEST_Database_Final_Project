@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: Touro College The Basics About Touro College Touro College is a private institution that was founded in 1971. It has a total undergraduate enrollment of 8,222 and its setting is urban.
+Candidate Sentence: Copyright © 2011 U.S. News & World Report, L.P. All rights reserved. Use of this Web site constitutes acceptance of our Terms and Conditions of Use and Privacy Policy.
+
+year_founded
+Candidate Sentence: Touro College The Basics About Touro College Touro College is a private institution that was founded in 1971. It has a total undergraduate enrollment of 8,222 and its setting is urban.
+Candidate Sentence: Copyright © 2011 U.S. News & World Report, L.P. All rights reserved. Use of this Web site constitutes acceptance of our Terms and Conditions of Use and Privacy Policy.
+
+setting
+Candidate Sentence: Touro College The Basics About Touro College Touro College is a private institution that was founded in 1971. It has a total undergraduate enrollment of 8,222 and its setting is urban.
+Candidate Sentence: Copyright © 2011 U.S. News & World Report, L.P. All rights reserved. Use of this Web site constitutes acceptance of our Terms and Conditions of Use and Privacy Policy.

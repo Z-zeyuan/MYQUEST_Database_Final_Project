@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "Macalester College", "year_founded": 1874, "setting": "urban", "university_data": null, "suburban": null}}

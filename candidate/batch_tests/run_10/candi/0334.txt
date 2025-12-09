@@ -1,0 +1,19 @@
+university_name
+Candidate Sentence: Mount Vernon Nazarene University The Basics About Mount Vernon Nazarene University Mount Vernon Nazarene University is a private institution that was founded in 1968. It has a total undergraduate enrollment of 2,074, its setting is rural, and the campus size is 401 acres.
+Candidate Sentence: It utilizes a 4-1-4-based academic calendar. Mount Vernon Nazarene University's ranking in the 2011 edition of Best Colleges is Regional Colleges (Midwest), 26.
+
+academic_calendar
+Candidate Sentence: Mount Vernon Nazarene University The Basics About Mount Vernon Nazarene University Mount Vernon Nazarene University is a private institution that was founded in 1968. It has a total undergraduate enrollment of 2,074, its setting is rural, and the campus size is 401 acres.
+Candidate Sentence: It utilizes a 4-1-4-based academic calendar. Mount Vernon Nazarene University's ranking in the 2011 edition of Best Colleges is Regional Colleges (Midwest), 26.
+
+campus_size
+Candidate Sentence: Mount Vernon Nazarene University The Basics About Mount Vernon Nazarene University Mount Vernon Nazarene University is a private institution that was founded in 1968. It has a total undergraduate enrollment of 2,074, its setting is rural, and the campus size is 401 acres.
+Candidate Sentence: It utilizes a 4-1-4-based academic calendar. Mount Vernon Nazarene University's ranking in the 2011 edition of Best Colleges is Regional Colleges (Midwest), 26.
+
+year_founded
+Candidate Sentence: Mount Vernon Nazarene University The Basics About Mount Vernon Nazarene University Mount Vernon Nazarene University is a private institution that was founded in 1968. It has a total undergraduate enrollment of 2,074, its setting is rural, and the campus size is 401 acres.
+Candidate Sentence: It utilizes a 4-1-4-based academic calendar. Mount Vernon Nazarene University's ranking in the 2011 edition of Best Colleges is Regional Colleges (Midwest), 26.
+
+total_undergraduate_enrollment
+Candidate Sentence: Mount Vernon Nazarene University The Basics About Mount Vernon Nazarene University Mount Vernon Nazarene University is a private institution that was founded in 1968. It has a total undergraduate enrollment of 2,074, its setting is rural, and the campus size is 401 acres.
+Candidate Sentence: It utilizes a 4-1-4-based academic calendar. Mount Vernon Nazarene University's ranking in the 2011 edition of Best Colleges is Regional Colleges (Midwest), 26.

@@ -1,0 +1,17 @@
+{
+  "attributes": {
+    "university_name": "North Dakota State University",
+    "rank": 191,
+    "university_data": {
+      "founded": 1890,
+      "undergraduate_enrollment": 11733,
+      "setting": "urban",
+      "campus_size_acres": 258,
+      "academic_calendar": "semester-based",
+      "ranking_year": 2011,
+      "ranking_category": "National Universities",
+      "in_state_tuition_fees": 6661,
+      "out_of_state_tuition_fees": 16077
+    }
+  }
+}

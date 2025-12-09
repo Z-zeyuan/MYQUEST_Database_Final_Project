@@ -1,0 +1,5 @@
+university_name
+Candidate Sentence: Freed-Hardeman University The Basics About Freed Hardeman University Freed Hardeman University is a private institution that was founded in 1869. It has a total undergraduate enrollment of 1,496, its setting is rural, and the campus size is 120 acres.
+
+rank
+Candidate Sentence: Freed-Hardeman University The Basics About Freed Hardeman University Freed Hardeman University is a private institution that was founded in 1869. It has a total undergraduate enrollment of 1,496, its setting is rural, and the campus size is 120 acres.

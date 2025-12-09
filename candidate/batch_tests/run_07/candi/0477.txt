@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: Shepherd University The Basics About Shepherd University Shepherd University is a public institution that was founded in 1871. It has a total undergraduate enrollment of 4,102, its setting is rural, and the campus size is 325 acres.
+Candidate Sentence: Its in-state tuition and fees are $5,234; out-of-state tuition and fees are $14,046. Copyright © 2011 U.S
+
+rank
+Candidate Sentence: Shepherd University The Basics About Shepherd University Shepherd University is a public institution that was founded in 1871. It has a total undergraduate enrollment of 4,102, its setting is rural, and the campus size is 325 acres.
+Candidate Sentence: Its in-state tuition and fees are $5,234; out-of-state tuition and fees are $14,046. Copyright © 2011 U.S
+
+year_founded
+Candidate Sentence: Shepherd University The Basics About Shepherd University Shepherd University is a public institution that was founded in 1871. It has a total undergraduate enrollment of 4,102, its setting is rural, and the campus size is 325 acres.
+Candidate Sentence: Its in-state tuition and fees are $5,234; out-of-state tuition and fees are $14,046. Copyright © 2011 U.S

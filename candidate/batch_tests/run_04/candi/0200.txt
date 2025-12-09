@@ -1,0 +1,5 @@
+university_name
+Candidate Sentence: Lander University The Basics About Lander University Lander University is a public institution that was founded in 1872. It has a total undergraduate enrollment of N/A, its setting is suburban, and the campus size is 100 acres.
+
+rank
+Candidate Sentence: Lander University The Basics About Lander University Lander University is a public institution that was founded in 1872. It has a total undergraduate enrollment of N/A, its setting is suburban, and the campus size is 100 acres.

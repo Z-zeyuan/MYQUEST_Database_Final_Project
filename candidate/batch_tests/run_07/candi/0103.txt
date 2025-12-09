@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: Georgetown University The Basics About Georgetown University Georgetown University is a private institution that was founded in 1789. It has a total undergraduate enrollment of 7,433, its setting is urban, and the campus size is 104 acres.
+Candidate Sentence: Its tuition and fees are $40,203. It's the non-Ivy Ivy school.
+
+rank
+Candidate Sentence: Georgetown University The Basics About Georgetown University Georgetown University is a private institution that was founded in 1789. It has a total undergraduate enrollment of 7,433, its setting is urban, and the campus size is 104 acres.
+Candidate Sentence: Its tuition and fees are $40,203. It's the non-Ivy Ivy school.
+
+year_founded
+Candidate Sentence: Georgetown University The Basics About Georgetown University Georgetown University is a private institution that was founded in 1789. It has a total undergraduate enrollment of 7,433, its setting is urban, and the campus size is 104 acres.
+Candidate Sentence: Its tuition and fees are $40,203. It's the non-Ivy Ivy school.

@@ -1,0 +1,19 @@
+university_name
+Candidate Sentence: Massachusetts Maritime Academy The Basics About Mass Maritime Mass Maritime is a public institution that was founded in 1891. It has a total undergraduate enrollment of 1,185, its setting is suburban, and the campus size is 55 acres.
+Candidate Sentence: In April 2007, the Massachusetts Board of Higher Education approved the Master of Science in Emergency Management, and the first cohort began in October 2007. The first graduates of the Bachelor of Science in Emergency Management will receive their degrees in June 2009
+
+academic_calendar
+Candidate Sentence: Massachusetts Maritime Academy The Basics About Mass Maritime Mass Maritime is a public institution that was founded in 1891. It has a total undergraduate enrollment of 1,185, its setting is suburban, and the campus size is 55 acres.
+Candidate Sentence: In April 2007, the Massachusetts Board of Higher Education approved the Master of Science in Emergency Management, and the first cohort began in October 2007. The first graduates of the Bachelor of Science in Emergency Management will receive their degrees in June 2009
+
+campus_size
+Candidate Sentence: Massachusetts Maritime Academy The Basics About Mass Maritime Mass Maritime is a public institution that was founded in 1891. It has a total undergraduate enrollment of 1,185, its setting is suburban, and the campus size is 55 acres.
+Candidate Sentence: In April 2007, the Massachusetts Board of Higher Education approved the Master of Science in Emergency Management, and the first cohort began in October 2007. The first graduates of the Bachelor of Science in Emergency Management will receive their degrees in June 2009
+
+year_founded
+Candidate Sentence: Massachusetts Maritime Academy The Basics About Mass Maritime Mass Maritime is a public institution that was founded in 1891. It has a total undergraduate enrollment of 1,185, its setting is suburban, and the campus size is 55 acres.
+Candidate Sentence: In April 2007, the Massachusetts Board of Higher Education approved the Master of Science in Emergency Management, and the first cohort began in October 2007. The first graduates of the Bachelor of Science in Emergency Management will receive their degrees in June 2009
+
+total_undergraduate_enrollment
+Candidate Sentence: Massachusetts Maritime Academy The Basics About Mass Maritime Mass Maritime is a public institution that was founded in 1891. It has a total undergraduate enrollment of 1,185, its setting is suburban, and the campus size is 55 acres.
+Candidate Sentence: In April 2007, the Massachusetts Board of Higher Education approved the Master of Science in Emergency Management, and the first cohort began in October 2007. The first graduates of the Bachelor of Science in Emergency Management will receive their degrees in June 2009

@@ -1,0 +1,17 @@
+{
+  "attributes": {
+    "university_name": "Shepherd University",
+    "rank": 44,
+    "year_founded": 1871,
+    "university_data": {
+      "total_undergraduate_enrollment": 4102,
+      "setting": "rural",
+      "campus_size_acres": 325,
+      "academic_calendar": "semester-based",
+      "ranking_edition_year": 2011,
+      "ranking_category": "Regional Colleges (South)",
+      "in_state_tuition_fees": 5234,
+      "out_of_state_tuition_fees": 14046
+    }
+  }
+}

@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "University of Science and Arts of Oklahoma", "setting": "rural", "year_founded": 1908, "university_data": null, "rural": null}}

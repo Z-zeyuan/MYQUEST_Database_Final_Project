@@ -1,0 +1,8 @@
+[university_name]: [Northwestern State University of Louisiana]  
+Key sentence 1: [Northwestern State University of Louisiana The Basics About Northwestern State]
+
+[year_founded]: [1884]  
+Key sentence 1: [Northwestern State is a public institution that was founded in 1884.]
+
+[rank]:   
+Key sentence 1: [Northwestern State's ranking in the 2011 edition of Best Colleges is Regional Universities (South), 83.]

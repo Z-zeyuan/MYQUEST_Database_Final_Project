@@ -1,0 +1,8 @@
+[university_name]: Massachusetts Maritime Academy  
+Key sentence 1: Massachusetts Maritime Academy The Basics About Mass Maritime Mass Maritime is a public institution that was founded in 1891.
+
+[year_founded]:   
+Key sentence 1: Massachusetts Maritime Academy The Basics About Mass Maritime Mass Maritime is a public institution that was founded in 1891.
+
+[setting]: suburban  
+Key sentence 1: It has a total undergraduate enrollment of 1,185, its setting is suburban, and the campus size is 55 acres.

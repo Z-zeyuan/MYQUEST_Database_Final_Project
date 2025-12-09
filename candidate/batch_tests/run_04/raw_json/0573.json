@@ -1,0 +1,16 @@
+{
+  "attributes": {
+    "university_name": "Syracuse University",
+    "rank": 55,
+    "university_data": {
+      "type": "private",
+      "founded": 1870,
+      "undergraduate_enrollment": 13736,
+      "setting": "urban",
+      "campus_size_acres": 200,
+      "academic_calendar": "semester-based",
+      "ranking_year": 2011,
+      "ranking_category": "National Universities"
+    }
+  }
+}

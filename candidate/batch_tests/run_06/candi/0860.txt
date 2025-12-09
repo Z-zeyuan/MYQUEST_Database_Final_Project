@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: California State University--Fullerton The Basics About Cal State Fullerton Cal State Fullerton is a public institution that was founded in 1957. It has a total undergraduate enrollment of 30,737, its setting is urban, and the campus size is 236 acres.
+Candidate Sentence: It utilizes a semester-based academic calendar. Cal State Fullerton's ranking in the 2011 edition of Best Colleges is Regional Universities (West), 37.
+
+academic_calendar
+Candidate Sentence: California State University--Fullerton The Basics About Cal State Fullerton Cal State Fullerton is a public institution that was founded in 1957. It has a total undergraduate enrollment of 30,737, its setting is urban, and the campus size is 236 acres.
+Candidate Sentence: It utilizes a semester-based academic calendar. Cal State Fullerton's ranking in the 2011 edition of Best Colleges is Regional Universities (West), 37.
+
+total_undergraduate_enrollment
+Candidate Sentence: California State University--Fullerton The Basics About Cal State Fullerton Cal State Fullerton is a public institution that was founded in 1957. It has a total undergraduate enrollment of 30,737, its setting is urban, and the campus size is 236 acres.
+Candidate Sentence: It utilizes a semester-based academic calendar. Cal State Fullerton's ranking in the 2011 edition of Best Colleges is Regional Universities (West), 37.

@@ -1,0 +1,7 @@
+university_name
+Candidate Sentence: Macalester's location in a vibrant residential neighborhood is ideal...minutes from downtown St. Paul and Minneapolis
+Candidate Sentence: Paul and Minneapolis. It offers students a wealth of research and internship opportunities in business, finance, medicine, science, government, law, the arts and more.
+
+rank
+Candidate Sentence: Macalester's location in a vibrant residential neighborhood is ideal...minutes from downtown St. Paul and Minneapolis
+Candidate Sentence: Paul and Minneapolis. It offers students a wealth of research and internship opportunities in business, finance, medicine, science, government, law, the arts and more.

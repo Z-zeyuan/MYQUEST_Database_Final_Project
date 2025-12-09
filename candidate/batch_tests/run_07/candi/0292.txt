@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: Montana State University The Basics About Montana State Montana State is a public institution that was founded in 1893. It has a total undergraduate enrollment of 10,840, its setting is urban, and the campus size is 1,780 acres.
+Candidate Sentence: It utilizes a semester-based academic calendar. Montana State's ranking in the 2011 edition of Best Colleges is National Universities, 183.
+
+rank
+Candidate Sentence: Montana State University The Basics About Montana State Montana State is a public institution that was founded in 1893. It has a total undergraduate enrollment of 10,840, its setting is urban, and the campus size is 1,780 acres.
+Candidate Sentence: It utilizes a semester-based academic calendar. Montana State's ranking in the 2011 edition of Best Colleges is National Universities, 183.
+
+year_founded
+Candidate Sentence: Montana State University The Basics About Montana State Montana State is a public institution that was founded in 1893. It has a total undergraduate enrollment of 10,840, its setting is urban, and the campus size is 1,780 acres.
+Candidate Sentence: It utilizes a semester-based academic calendar. Montana State's ranking in the 2011 edition of Best Colleges is National Universities, 183.

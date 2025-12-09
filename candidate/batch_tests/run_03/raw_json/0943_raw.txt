@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "College of Mount St. Vincent", "year_founded": 1847, "setting": "urban", "university_data": null, "suburban": null}}

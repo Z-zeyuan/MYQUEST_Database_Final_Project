@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "Harvey Mudd College", "setting": "suburban", "rank": 18, "university_data": null, "rural": null}}

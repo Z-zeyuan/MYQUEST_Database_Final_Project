@@ -1,0 +1,19 @@
+university_name
+Candidate Sentence: Georgia Southwestern State University The Basics About Georgia Southwestern Georgia Southwestern is a public institution that was founded in 1906. It has a total undergraduate enrollment of 2,659, its setting is rural, and the campus size is 325 acres.
+Candidate Sentence: It utilizes a semester-based academic calendar. Georgia Southwestern's ranking in the 2011 edition of Best Colleges is Regional Universities (South), 87.
+
+academic_calendar
+Candidate Sentence: Georgia Southwestern State University The Basics About Georgia Southwestern Georgia Southwestern is a public institution that was founded in 1906. It has a total undergraduate enrollment of 2,659, its setting is rural, and the campus size is 325 acres.
+Candidate Sentence: It utilizes a semester-based academic calendar. Georgia Southwestern's ranking in the 2011 edition of Best Colleges is Regional Universities (South), 87.
+
+campus_size
+Candidate Sentence: Georgia Southwestern State University The Basics About Georgia Southwestern Georgia Southwestern is a public institution that was founded in 1906. It has a total undergraduate enrollment of 2,659, its setting is rural, and the campus size is 325 acres.
+Candidate Sentence: It utilizes a semester-based academic calendar. Georgia Southwestern's ranking in the 2011 edition of Best Colleges is Regional Universities (South), 87.
+
+year_founded
+Candidate Sentence: Georgia Southwestern State University The Basics About Georgia Southwestern Georgia Southwestern is a public institution that was founded in 1906. It has a total undergraduate enrollment of 2,659, its setting is rural, and the campus size is 325 acres.
+Candidate Sentence: It utilizes a semester-based academic calendar. Georgia Southwestern's ranking in the 2011 edition of Best Colleges is Regional Universities (South), 87.
+
+total_undergraduate_enrollment
+Candidate Sentence: Georgia Southwestern State University The Basics About Georgia Southwestern Georgia Southwestern is a public institution that was founded in 1906. It has a total undergraduate enrollment of 2,659, its setting is rural, and the campus size is 325 acres.
+Candidate Sentence: It utilizes a semester-based academic calendar. Georgia Southwestern's ranking in the 2011 edition of Best Colleges is Regional Universities (South), 87.

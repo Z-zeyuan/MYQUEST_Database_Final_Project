@@ -1,0 +1,19 @@
+university_name
+Candidate Sentence: Hollins University The Basics About Hollins University Hollins University is a private institution that was founded in 1842. It has a total undergraduate enrollment of 796, its setting is suburban, and the campus size is 475 acres.
+Candidate Sentence: It utilizes a 4-1-4-based academic calendar. Hollins University's ranking in the 2011 edition of Best Colleges is National Liberal Arts Colleges, 105.
+
+academic_calendar
+Candidate Sentence: Hollins University The Basics About Hollins University Hollins University is a private institution that was founded in 1842. It has a total undergraduate enrollment of 796, its setting is suburban, and the campus size is 475 acres.
+Candidate Sentence: It utilizes a 4-1-4-based academic calendar. Hollins University's ranking in the 2011 edition of Best Colleges is National Liberal Arts Colleges, 105.
+
+campus_size
+Candidate Sentence: Hollins University The Basics About Hollins University Hollins University is a private institution that was founded in 1842. It has a total undergraduate enrollment of 796, its setting is suburban, and the campus size is 475 acres.
+Candidate Sentence: It utilizes a 4-1-4-based academic calendar. Hollins University's ranking in the 2011 edition of Best Colleges is National Liberal Arts Colleges, 105.
+
+year_founded
+Candidate Sentence: Hollins University The Basics About Hollins University Hollins University is a private institution that was founded in 1842. It has a total undergraduate enrollment of 796, its setting is suburban, and the campus size is 475 acres.
+Candidate Sentence: It utilizes a 4-1-4-based academic calendar. Hollins University's ranking in the 2011 edition of Best Colleges is National Liberal Arts Colleges, 105.
+
+total_undergraduate_enrollment
+Candidate Sentence: Hollins University The Basics About Hollins University Hollins University is a private institution that was founded in 1842. It has a total undergraduate enrollment of 796, its setting is suburban, and the campus size is 475 acres.
+Candidate Sentence: It utilizes a 4-1-4-based academic calendar. Hollins University's ranking in the 2011 edition of Best Colleges is National Liberal Arts Colleges, 105.

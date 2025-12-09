@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "Mount Vernon Nazarene University", "rank": 26, "year_founded": 1968, "university_data": {"type": "private", "total_undergraduate_enrollment": 2074, "setting": "rural", "campus_size_acres": 401, "academic_calendar": "4-1-4-based", "ranking_edition_year": 2011, "ranking_category": "Regional Colleges (Midwest)", "tuition_and_fees": 21330}}}

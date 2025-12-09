@@ -1,0 +1,17 @@
+{
+  "attributes": {
+    "university_name": "Westmont College",
+    "year_founded": 1937,
+    "rank": 99,
+    "university_data": {
+      "type": "private",
+      "total_undergraduate_enrollment": 1304,
+      "setting": "suburban",
+      "campus_size_acres": 130,
+      "academic_calendar": "semester-based",
+      "tuition_and_fees": 34460,
+      "ranking_year": 2011,
+      "ranking_category": "National Liberal Arts Colleges"
+    }
+  }
+}

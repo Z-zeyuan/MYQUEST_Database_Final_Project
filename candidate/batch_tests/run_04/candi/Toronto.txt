@@ -1,0 +1,7 @@
+university_name
+Candidate Sentence: Simcoe decided to move the Upper Canada capital from Newark (Niagara-on-the-Lake) to York, believing the new site would be less vulnerable to attack by the United States. The York garrison was built at the entrance of the town's natural harbour, sheltered by a long sand-bar peninsula
+Candidate Sentence: They won their first NBA title in 2019. The Raptors are the only NBA team with their own television channel, NBA TV Canada. They play their home games at Scotiabank Arena, which is shared with the Maple Leafs. In 2016, Toronto hosted the 65th NBA All-Star game, the first to be held outside the United States.
+
+rank
+Candidate Sentence: Simcoe decided to move the Upper Canada capital from Newark (Niagara-on-the-Lake) to York, believing the new site would be less vulnerable to attack by the United States. The York garrison was built at the entrance of the town's natural harbour, sheltered by a long sand-bar peninsula
+Candidate Sentence: They won their first NBA title in 2019. The Raptors are the only NBA team with their own television channel, NBA TV Canada. They play their home games at Scotiabank Arena, which is shared with the Maple Leafs. In 2016, Toronto hosted the 65th NBA All-Star game, the first to be held outside the United States.

@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "North Carolina Wesleyan College", "setting": "suburban", "year_founded": 1956, "university_data": null, "rural": null}}

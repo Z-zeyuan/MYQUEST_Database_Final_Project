@@ -1,0 +1,7 @@
+university_name
+Candidate Sentence: Crown also has a strong sense of community between faculty, students and staff, with a genuine love for each other. Crown is not a large college, yet its faculty and staff provide a high-quality education and service-oriented mentality that puts the student first.
+Candidate Sentence: Many spend their own time developing meaningful relationships, which allow them to mentor and encourage students in life inside and outside the classroom. There is a team spirit and unity in making the college work in light of a budget crunch
+
+rank
+Candidate Sentence: Crown also has a strong sense of community between faculty, students and staff, with a genuine love for each other. Crown is not a large college, yet its faculty and staff provide a high-quality education and service-oriented mentality that puts the student first.
+Candidate Sentence: Many spend their own time developing meaningful relationships, which allow them to mentor and encourage students in life inside and outside the classroom. There is a team spirit and unity in making the college work in light of a budget crunch

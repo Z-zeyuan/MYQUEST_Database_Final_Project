@@ -1,0 +1,11 @@
+university_name
+Candidate Sentence: Students come from most states in the nation and more than 50 countries. The 50,000 alumni of Valparaiso University are located in all 50 states and abroad.
+Candidate Sentence: Valparaiso University The Basics About Valparaiso Valparaiso is a private institution that was founded in 1859. It has a total undergraduate enrollment of 2,888, its setting is urban, and the campus size is 320 acres.
+
+setting
+Candidate Sentence: Students come from most states in the nation and more than 50 countries. The 50,000 alumni of Valparaiso University are located in all 50 states and abroad.
+Candidate Sentence: Valparaiso University The Basics About Valparaiso Valparaiso is a private institution that was founded in 1859. It has a total undergraduate enrollment of 2,888, its setting is urban, and the campus size is 320 acres.
+
+total_undergraduate_enrollment
+Candidate Sentence: Students come from most states in the nation and more than 50 countries. The 50,000 alumni of Valparaiso University are located in all 50 states and abroad.
+Candidate Sentence: Valparaiso University The Basics About Valparaiso Valparaiso is a private institution that was founded in 1859. It has a total undergraduate enrollment of 2,888, its setting is urban, and the campus size is 320 acres.

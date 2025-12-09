@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "Rhode Island College", "setting": "suburban", "year_founded": 1854, "university_data": null, "rural": null}}

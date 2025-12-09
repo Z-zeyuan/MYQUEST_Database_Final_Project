@@ -1,0 +1,8 @@
+[university_name]: [North Dakota State University]  
+Key sentence 1: [North Dakota State University The Basics About North Dakota State]
+
+[academic_calendar]: [semester]  
+Key sentence 1: [It utilizes a semester-based academic calendar.]
+
+[total_undergraduate_enrollment]:   
+Key sentence 1: [It has a total undergraduate enrollment of 11,733.]

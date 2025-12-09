@@ -1,0 +1,1 @@
+{"attributes": {"university_name": "Kutztown University of Pennsylvania", "setting": "rural", "total_undergraduate_enrollment": 9614, "university_data": null, "urban": null}}
